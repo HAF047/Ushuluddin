@@ -1,0 +1,440 @@
+{
+  "kitabName": "Al-Khithabah",
+  "darsList": [
+    {
+      "bab": "Al-Madkhal",
+      "judul": "Mafhum al-Khithabah dan Ahdafnya",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Secara bahasa, kata الخَطَابَة adalah mashdar dari fi'il tsulatsi apa?",
+          "options": [
+            "خَاطَبَ",
+            "اِخْتَطَبَ",
+            "خَطَبَ",
+            "تَخَاطَبَ"
+          ],
+          "answer": "2",
+          "explanation": "Kitab menyebut al-khathabah mashdar fi'il tsulatsi (خَطَبَ), misalnya خَطَبَ النَّاسَ dan خَطَبَ فِيهِمْ. (hal. 18)"
+        },
+        {
+          "type": "pg",
+          "question": "Apa arti الْخُطْبَة dengan dhammah pada kha' menurut kitab?",
+          "options": [
+            "Pidato yang dibaca dari teks tertulis saja",
+            "Surat resmi kepada raja",
+            "Meminang perempuan untuk menikah",
+            "Kalam yang diucapkan khathib untuk mengajak sekelompok manusia dan meyakinkan mereka"
+          ],
+          "answer": "3",
+          "explanation": "Al-khuthbah adalah nama bagi kalam yang dipakai khathib berbicara kepada sekelompok manusia untuk meyakinkan mereka. (hal. 18)"
+        },
+        {
+          "type": "pg",
+          "question": "Apa arti الْخِطْبَة dengan kasrah pada kha'?",
+          "options": [
+            "Seni berpidato",
+            "Meminta/memining perempuan untuk menikah",
+            "Kumpulan khuthbah",
+            "Khuthbah Jumat"
+          ],
+          "answer": "1",
+          "explanation": "Al-khithbah dengan kasrah berarti thalab al-mar'ah liz-zawaj, meminang perempuan untuk menikah, seperti dalam QS al-Baqarah 235. (hal. 18)"
+        },
+        {
+          "type": "pg",
+          "question": "Definisi al-khithabah yang paling jelas menurut Dr. Abdul Jalil Syalabi yang dikutip kitab adalah...",
+          "options": [
+            "حِدَّةُ التَّصَوُّرِ وَقُوَّةُ التَّصْوِيرِ",
+            "فَنُّ الِاسْتِمَالَةِ — seni mengambil hati",
+            "فَنُّ الْكَلَامِ — seni berbicara",
+            "فَنُّ مُخَاطَبَةِ الْجَمَاهِيرِ بِطَرِيقَةٍ إِلْقَائِيَّةٍ تَشْتَمِلُ عَلَى الْإِقْنَاعِ وَالِاسْتِمَالَةِ"
+          ],
+          "answer": "3",
+          "explanation": "Definisi itu: seni mengajak massa dengan cara penyampaian yang mengandung iqna' (meyakinkan) dan istimalah (mengambil hati). Tiga pilihan lain adalah definisi yang dinilai kitab kurang lengkap. (hal. 19)"
+        },
+        {
+          "type": "pg",
+          "question": "Unsur pertama definisi itu: pembicaraan harus berupa mukhathabah kepada jumhur. Apa konsekuensinya?",
+          "options": [
+            "Pendengar harus lebih dari seratus orang",
+            "Khathib tidak boleh melihat pendengar",
+            "Khuthbah harus selalu di masjid",
+            "Berbicara kepada satu-dua orang dengan suara tenang seperti percakapan biasa bukan khuthbah"
+          ],
+          "answer": "3",
+          "explanation": "Bicara kepada satu-dua orang biasanya tidak butuh lahjah khithabiyah; cukup menjelaskan makna dengan suara tenang, dan itu bukan khuthbah. (hal. 19-20)"
+        },
+        {
+          "type": "pg",
+          "question": "Yang dimaksud بِطَرِيقَةٍ إِلْقَائِيَّةٍ dalam definisi al-khithabah adalah...",
+          "options": [
+            "Membaca teks tanpa mengangkat kepala",
+            "Menghafal seluruh khuthbah kata demi kata",
+            "Berbicara sangat cepat agar pendengar terkesan",
+            "Kelantangan suara dan penyesuaian nada, menampakkan makna dan pengaruhnya, dilengkapi isyarat tangan"
+          ],
+          "answer": "3",
+          "explanation": "Thariqah ilqa'iyah berarti jaharah ash-shawt, penyesuaian nada, penampakan makna, dan isyarat tangan atau selainnya yang menunjukkan emosi khathib. (hal. 20)"
+        },
+        {
+          "type": "pg",
+          "question": "Mengapa khuthbah yang kosong dari dalil dan burhan dinilai gagal menurut kitab?",
+          "options": [
+            "Karena ia hanya menjadi penyampaian pendapat (إِبْدَاءُ رَأْيٍ) yang tidak mencapai tujuan",
+            "Karena dalil harus dari al-Qur'an saja",
+            "Karena khuthbah wajib memakai sajak",
+            "Karena pendengar akan mengantuk"
+          ],
+          "answer": "0",
+          "explanation": "Unsur iqna' menuntut dalil dan burhan yang membuktikan kebenaran gagasan; tanpa itu khuthbah hanya ibda' ra'y dan fasyilah. (hal. 20)"
+        },
+        {
+          "type": "pg",
+          "question": "Mengapa al-iqna' saja tidak cukup untuk keberhasilan khuthbah?",
+          "options": [
+            "Karena khathib harus membuat pendengar menangis",
+            "Karena dalil yang kuat membuat khuthbah terlalu panjang",
+            "Karena pendengar bisa yakin pada gagasan tetapi belum tentu melaksanakannya; perlu istimalah yang menggerakkan hati untuk beramal",
+            "Karena iqna' hanya untuk orang awam"
+          ],
+          "answer": "2",
+          "explanation": "Kitab mencontohkan pencuri dan pendusta yang tahu buruknya perbuatan mereka tetapi tetap melakukannya; istimalah adalah unsur terpenting yang mewujudkan tujuan khuthbah. (hal. 20)"
+        },
+        {
+          "type": "pg",
+          "question": "Tiga tujuan (أَهْدَاف) al-khithabah menurut kitab adalah...",
+          "options": [
+            "نَقْلُ الْأَفْكَارِ إِلَى الْآخَرِينَ، إِقْنَاعُهُمْ مَنْطِقِيًّا بِهَا، جَذْبُ قُلُوبِهِمْ إِلَيْهَا لِيَعْمَلُوا بِمُقْتَضَاهَا",
+            "Menulis, membaca, dan menghafal",
+            "Menghibur, memuji, dan mencela",
+            "Mengumpulkan massa, mengumpulkan dana, dan membangun masjid"
+          ],
+          "answer": "0",
+          "explanation": "Tujuannya: memindahkan gagasan kepada orang lain, meyakinkan mereka secara logis, dan menarik hati mereka agar beramal sesuai tuntutannya. (hal. 26)"
+        },
+        {
+          "type": "flashcard",
+          "question": "فَنُّ مُخَاطَبَةِ الْجَمَاهِيرِ بِطَرِيقَةٍ إِلْقَائِيَّةٍ تَشْتَمِلُ عَلَى الْإِقْنَاعِ وَالِاسْتِمَالَةِ",
+          "answer": "Seni mengajak massa dengan cara penyampaian (ilqa') yang mengandung al-iqna' (meyakinkan dengan dalil) dan al-istimalah (mengambil hati). Definisi Dr. Abdul Jalil Syalabi.",
+          "explanation": "Empat unsurnya: mukhathabah kepada jumhur, thariqah ilqa'iyah, iqna', dan istimalah. (hal. 19-20)"
+        },
+        {
+          "type": "flashcard",
+          "question": "أَهْدَافُ الْخِطَابَةِ الثَّلَاثَة",
+          "answer": "1) Naql al-afkar ila al-akharin (memindahkan gagasan), 2) iqna'uhum manthiqiyyan biha (meyakinkan secara logis), 3) jadzab qulubihim ilaiha liya'malu bi-muqtadhaha (menarik hati agar beramal).",
+          "explanation": "Urutan ini penting: gagasan sampai, akal yakin, hati bergerak untuk beramal. (hal. 26)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Bedanya al-khithabah dengan al-kitabah dan an-natsr al-fanni",
+          "answer": "Al-kitabah dan natsr fanni tidak mensyaratkan iqna' dan istimalah; bisa berupa deskripsi pemandangan atau keadaan jiwa penulis. Khuthbah pada dasarnya bukan natsr fanni yang bertumpu pada keindahan ungkapan, karena itu sering tidak sejalan dengan iqna' dan istimalah.",
+          "explanation": "Khuthbah boleh memakai sajak dan thibaq untuk memperkuat pengaruh, tetapi hakikatnya berdiri di atas iqna' dan istimalah. (hal. 26)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi definisi: الْخِطَابَةُ فَنُّ مُخَاطَبَةِ الْجَمَاهِيرِ بِطَرِيقَةٍ إِلْقَائِيَّةٍ تَشْتَمِلُ عَلَى ... وَ...",
+          "answer": "الْإِقْنَاعِ وَالِاسْتِمَالَةِ (al-iqna' wa al-istimalah)",
+          "explanation": "Dua unsur penutup definisi Syalabi: meyakinkan dan mengambil hati. (hal. 19)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi tujuan ketiga al-khithabah: جَذْبُ قُلُوبِهِمْ إِلَيْهَا لِيَعْمَلُوا بِ...",
+          "answer": "مُقْتَضَاهَا (muqtadhaha — tuntutan gagasan itu)",
+          "explanation": "Tujuan akhir bukan sekadar yakin, tetapi hati tertarik lalu beramal sesuai tuntutannya. (hal. 26)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Madkhal",
+      "judul": "Lamhah Tarikhiyah dan Manzilat al-Khithabah fil-Islam",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Menurut lamhah tarikhiyah kitab, al-khithabah sebagai praktik lahir bersama siapa, dan siapa pelopor besarnya sepanjang sejarah?",
+          "options": [
+            "Bersama Islam; pelopornya para khalifah",
+            "Bersama peradaban Yunani; pelopornya para filsuf",
+            "Bersama manusia sejak ia ada di bumi; pelopor besarnya para nabi dan rasul",
+            "Bersama bangsa Arab jahiliyah; pelopornya para penyair"
+          ],
+          "answer": "2",
+          "explanation": "Khithabah sebagai mumarasah lahir bersama manusia, dan ruwwad agungnya sepanjang sejarah adalah al-anbiya' wa al-mursalin. (hal. 28)"
+        },
+        {
+          "type": "pg",
+          "question": "Syaikh Ali Mahfuzh berkata al-khithabah itu qadimah al-'ahd. Maksudnya?",
+          "options": [
+            "Sudah ada sejak zaman Yunani saja",
+            "Kesiapan berkhithabah diciptakan bersama manusia yang butuh menjelaskan isi hatinya dan meyakinkan orang lain",
+            "Khithabah hanya milik bangsa Arab",
+            "Khuthbah tertua tertulis di Mesir kuno"
+          ],
+          "answer": "1",
+          "explanation": "Al-isti'dad laha makhluq ma'a al-insan: manusia tidak lepas dari kebutuhan menjelaskan apa yang dalam hatinya dan meyakinkan orang lain akan kebenaran ucapannya. (hal. 28)"
+        },
+        {
+          "type": "pg",
+          "question": "Bukti kuno al-khithabah yang disebut kitab dari Asyur dan Mesir kuno adalah...",
+          "options": [
+            "Undang-undang tertulis para raja",
+            "Khuthab ta'dibiyah dalam tulisan paku Asyur dan hieroglif Mesir, umumnya di lisan tuhan dan raja mereka",
+            "Surat-surat dagang para saudagar",
+            "Puisi perang di dinding kuil"
+          ],
+          "answer": "1",
+          "explanation": "Ditemukan dalam kitabah al-asyuriyyin al-mismariyah dan atsar qudama' al-mishriyyin al-hirughlifiyah khuthab ta'dibiyah. (hal. 28)"
+        },
+        {
+          "type": "pg",
+          "question": "Mengapa al-khithabah berkembang pesat pada peradaban Yunani menurut kitab?",
+          "options": [
+            "Karena adanya peperangan, perselisihan politik dan kepartaian, serta perbedaan pemikiran",
+            "Karena pengaruh Mesir dan Asyur",
+            "Karena mereka tidak mengenal tulisan",
+            "Karena raja mewajibkan khuthbah tiap pekan"
+          ],
+          "answer": "0",
+          "explanation": "Al-hurub, al-munaza'at as-siyasiyah wa al-hizbiyah, dan al-madzhahib al-fikriyah adalah pendorong terpenting menggerakkan lisan khithabah. (hal. 28)"
+        },
+        {
+          "type": "pg",
+          "question": "Sumbangan khas bangsa Yunani bagi al-khithabah adalah...",
+          "options": [
+            "Menjadikannya khusus untuk raja",
+            "Menghapusnya dari kehidupan politik",
+            "Menjadikannya syiar ibadah",
+            "Menambah praktik ilmiah-teoretis: mereka yang pertama membukukan ushul al-khithabah dan merumuskan qawa'id-nya"
+          ],
+          "answer": "3",
+          "explanation": "Al-yunaniyyun menambahkan al-mumarasah al-'ilmiyah an-nazhariyah; merekalah yang pertama tadwin ushul al-khithabah wa taq'id qawa'idiha. (hal. 28)"
+        },
+        {
+          "type": "pg",
+          "question": "Bagaimana perhatian bangsa Romawi terhadap al-khithabah menurut catatan kaki kitab?",
+          "options": [
+            "Mereka menggantinya dengan puisi",
+            "Mereka melarangnya di majelis senat",
+            "Mereka hanya memakainya untuk upacara keagamaan",
+            "Mereka mendirikan sekolah khusus dan mendatangkan guru Yunani; pendidikan tinggi terpusat pada 'ilm al-khithabah dan khithabah menjadi jalan menuju peradilan dan jabatan besar"
+          ],
+          "answer": "3",
+          "explanation": "Romawi mendirikan madaris khashshah, mendatangkan asatidzah Yunani, dan menjadikan khithabah jalan menuju al-qadha' wa al-muhamah dan jabatan-jabatan besar. (hal. 29)"
+        },
+        {
+          "type": "pg",
+          "question": "Khithabah Arab pada masa jahiliyah menurut kitab berlangsung...",
+          "options": [
+            "Sepuluh abad sebelum Islam",
+            "Setelah pengaruh Yunani masuk",
+            "Sekitar satu setengah abad (qarn wa nishf) dan berakhir dengan munculnya Islam",
+            "Hanya pada musim haji"
+          ],
+          "answer": "2",
+          "explanation": "Muddat 'ashr al-jahiliyah qarn wa nishf wa yantahi bi-zhuhur al-Islam; khithabah adabiyah terkenal pada masa itu. (hal. 29)"
+        },
+        {
+          "type": "pg",
+          "question": "Di antara pemakaian khithabah Arab jahiliyah yang paling banyak disebut kitab adalah...",
+          "options": [
+            "Khuthbah Jumat dan dua hari raya",
+            "At-tahridh 'ala al-qital, at-tahkim fi al-khushumat, tahammul ad-diyat, ishlah dzat al-bain, al-munafarat, al-washaya, dan al-wifadah kepada raja dan amir",
+            "Iklan dagang di pasar",
+            "Kuliah di madrasah"
+          ],
+          "answer": "1",
+          "explanation": "Itulah mawadhi' pemakaian terbanyak khithabah pada Arab jahiliyah menurut kitab. (hal. 30)"
+        },
+        {
+          "type": "pg",
+          "question": "Kedudukan al-khithabah dalam Islam ditunjukkan kitab antara lain dengan menjadikannya syiar dalam...",
+          "options": [
+            "Al-jum'ah, al-'idain, mawsim al-hajj al-akbar, dan saat menyiapkan bekal jihad",
+            "Pesta pernikahan saja",
+            "Pasar dan musim dagang saja",
+            "Majelis sastra para penyair"
+          ],
+          "answer": "0",
+          "explanation": "Asy-syari' menjadikannya syi'ar setiap imam dalam acara keagamaan atau politik: jum'ah, 'idain, hajj akbar, dan i'dad al-'uddah lil-jihad. (hal. 31)"
+        },
+        {
+          "type": "flashcard",
+          "question": "رُوَّادُ الْخِطَابَةِ الْعِظَام",
+          "answer": "Para nabi dan rasul. Mereka mendapat bagian terbesar dan kedudukan tertinggi dalam khithabah untuk dakwah kepada ketaatan dan tauhid Allah serta membimbing manusia ke jalan yang lurus.",
+          "explanation": "Khuthbah para nabi dalam at-Taurah kepada Bani Israil disebut kitab masih tersisa jejaknya. (hal. 28)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Sumbangan Yunani: at-tadwin wa at-taq'id",
+          "answer": "Bangsa Yunani menambahkan sisi teoretis-ilmiah pada praktik khithabah dan menjadi yang pertama membukukan ushul-nya serta merumuskan qawa'id-nya.",
+          "explanation": "Ini berbeda dari praktik khithabah yang sudah ada sejak manusia pertama. (hal. 28)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Keistimewaan khithabah masa Islam dibanding jahiliyah (sebutkan dari kitab)",
+          "answer": "Antara lain: mengambil arah keagamaan (khuthbah jum'ah, a'yad, hajj, wa'zh, irsyad); shafa' alfazh dan kemudahan ungkapan serta menjauhi saj' al-kuhhan; kekuatan pengaruh sampai ke lubuk hati; meniru uslub al-Qur'an dalam iqna' dan mengambil darinya; dibuka dengan hamd Allah dan shalawat atas Nabi.",
+          "explanation": "Kitab menyebut lima keistimewaan pada hal. 33. (hal. 33)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi: وَخُطَبُ الْعَرَبِ ضَرْبَانِ: طِوَالٌ وَافِيَةٌ، وَقِصَارٌ ...",
+          "answer": "كَافِيَةٌ (kafiyah) — dan setiap maqam ada yang layak baginya",
+          "explanation": "Orang Arab memuji ithalah pada tempatnya sebagaimana memuji ijaz pada tempatnya. (hal. 30)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi keistimewaan khithabah Islam: بَدَاءَتُهَا بِحَمْدِ اللهِ عَزَّ وَجَلَّ، وَالثَّنَاءِ عَلَيْهِ، وَالصَّلَاةِ وَالسَّلَامِ عَلَى ...",
+          "answer": "النَّبِيِّ وَآلِهِ وَصَحْبِهِ (an-Nabi wa alihi wa shahbihi)",
+          "explanation": "Pembuka hamdalah dan shalawat adalah keistimewaan kelima yang disebut kitab. (hal. 33)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Madkhal",
+      "judul": "Ahammiyat al-Khithabah dan Fawa'id Dirasatiha",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Hubungan ad-da'iyah dan al-khathib menurut kitab adalah...",
+          "options": [
+            "Al-khathib lebih umum dari ad-da'iyah",
+            "Ad-da'iyah lebih umum (a'amm) dan al-khathib lebih khusus (akhassh): setiap khathib adalah da'iyah, tetapi tidak setiap da'iyah adalah khathib",
+            "Keduanya sama persis",
+            "Tidak ada hubungan keduanya"
+          ],
+          "answer": "1",
+          "explanation": "Al-farq al-jawhari dari sisi al-'umum wa al-khushush: ad-da'iyah a'amm wa al-khathib akhassh; fa-kullu khathib da'iyah wa laysa kullu da'iyah khathiban. (hal. 35)"
+        },
+        {
+          "type": "pg",
+          "question": "Bentuk dakwah dengan lisan yang disebut kitab meliputi...",
+          "options": [
+            "Pemilik harta dan jabatan saja",
+            "Khathib, muhadhir, mudarris, mutahaddits, muhawir, dan munazhir",
+            "Penulis buku dan wartawan saja",
+            "Hanya khathib di mimbar Jumat"
+          ],
+          "answer": "1",
+          "explanation": "Kitab membagi du'at: yang berdakwah dengan lisannya sebagai khathib, muhadhir, mudarris, mutahaddits, muhawir, atau munazhir; yang dengan penanya; yang dengan perilakunya; dan yang dengan harta atau jabatannya. (hal. 33-34)"
+        },
+        {
+          "type": "pg",
+          "question": "Pentingnya al-khithabah dalam tabligh ad-da'wah yang pertama disebut kitab adalah...",
+          "options": [
+            "Ia hanya berguna untuk politik",
+            "Ia menggantikan al-Qur'an dan as-Sunnah",
+            "Ia sarana terbaru hasil teknologi",
+            "Ia wasilah ashilah (sarana otentik) menyampaikan dakwah yang dipakai para nabi, rasul, dan pengikut mereka dari para du'at dan mushlihin"
+          ],
+          "answer": "3",
+          "explanation": "An-nuqthah pertama: annaha wasilah ashilah fi tabligh ad-da'wah istakhdamaha al-anbiya' wa al-mursalin wa at-tabi'un lahum. (hal. 36)"
+        },
+        {
+          "type": "pg",
+          "question": "Kitab menyebut al-khithabah sebagai silah (senjata) dakwah karena...",
+          "options": [
+            "Allah menegakkan kebenaran dan membatalkan kebatilan dengannya; khathib termasuk yang menghadapi kejahatan ketika para pembatal kebenaran menyebar",
+            "Ia dipakai dalam peperangan saja",
+            "Khathib selalu membawa senjata",
+            "Ia membuat pendengar takut"
+          ],
+          "answer": "0",
+          "explanation": "As-silah min aslihah ad-da'wah, yuhiqqullahu bihi al-haqq wa yubthilu al-bathil. (hal. 36)"
+        },
+        {
+          "type": "pg",
+          "question": "Al-khithabah berputar dalam orbit (falak) apa menurut kitab?",
+          "options": [
+            "Al-amr bil-ma'ruf wa an-nahy 'an al-munkar, dalam bingkai dakwah kepada Allah dengan al-hikmah, al-maw'izhah al-hasanah, dan al-jidal billati hiya ahsan",
+            "Persaingan antarpartai",
+            "Hiburan dan sastra",
+            "Pujian kepada penguasa"
+          ],
+          "answer": "0",
+          "explanation": "Kitab mengutip QS Fushshilat 33 dan Ali 'Imran 110 untuk poin ini. (hal. 37)"
+        },
+        {
+          "type": "pg",
+          "question": "Mengapa keterkaitan al-khithabah dengan manusia disebut kitab sebagai keterkaitan dakwah yang mendasar?",
+          "options": [
+            "Karena pendengar selalu banyak",
+            "Karena ia menyentuh bagian manusia yang paling mulia: akalnya dan hatinya",
+            "Karena khuthbah disampaikan di masjid",
+            "Karena manusia suka berkumpul"
+          ],
+          "answer": "1",
+          "explanation": "Annaha tata'allaq bi-asyraf ajza' al-insan: 'aqlihi wa qalbihi, wa hadza ta'alluq da'wi asasi. (hal. 37)"
+        },
+        {
+          "type": "pg",
+          "question": "Bagaimana agama berpindah melalui al-khithabah menurut kitab?",
+          "options": [
+            "Melintasi zaman dan tempat: dari generasi ke generasi, tempat ke tempat, dan pemikiran ke pemikiran, dengan pengaruh yang bertambah karena kontak langsung tanpa penghalang",
+            "Melalui warisan keluarga saja",
+            "Hanya dalam satu generasi",
+            "Hanya melalui buku-buku tertulis"
+          ],
+          "answer": "0",
+          "explanation": "Yantaqilu biha ad-din min jil ila jil wa min makan ila makan wa min fikr ila fikr; pengaruhnya bertambah sebab al-ittishal al-khithabi al-mubasyir. (hal. 37)"
+        },
+        {
+          "type": "pg",
+          "question": "Definisi 'ilm al-khithabah menurut Syaikh Muhammad Abu Zahrah yang dikutip kitab adalah...",
+          "options": [
+            "Ilmu tentang suara dan lagu",
+            "Ilmu tentang sejarah para khathib",
+            "مَجْمُوعُ قَوَانِينَ تُعَرِّفُ الدَّارِسَ طُرُقَ التَّأْثِيرِ بِالْكَلَامِ، وَحُسْنَ الْإِقْنَاعِ بِالْخِطَابِ",
+            "Ilmu menghafal khuthbah-khuthbah terkenal"
+          ],
+          "answer": "2",
+          "explanation": "Majmu' qawanin yang mengenalkan kepada pelajar cara-cara memengaruhi dengan kalam dan kebaikan meyakinkan dengan khithab. (hal. 38)"
+        },
+        {
+          "type": "pg",
+          "question": "Ghayat (tujuan akhir) 'ilm al-khithabah menurut kitab adalah...",
+          "options": [
+            "Mengumpulkan ijazah dan gelar",
+            "Menjadi terkenal sebagai penceramah",
+            "Memperoleh kekuatan menguasai iqna' dan istimalah; ilmu ini memberi alat yang menumbuhkan bakat dan meluruskan keinginan sampai mampu meyakinkan dan mengambil hati massa",
+            "Menghafal qawa'id tanpa praktik"
+          ],
+          "answer": "2",
+          "explanation": "Al-hushul 'ala quwwah at-tamakkun min al-iqna' wa al-istimalah; 'ilm al-khithabah memberi al-adawat yang menumbuhkan mawhibah. (hal. 42)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Fawa'id dirasat 'ilm al-khithabah ringkasan Abu Zahrah",
+          "answer": "Ilmu ini memperhatikan: 1) dirasat thuruq at-ta'tsir wa wasa'il al-iqna'; 2) sifat dan adab yang harus dimiliki khathib serta pemahaman kecenderungan pendengar dan makna yang dituju pada berbagai tema; 3) alfazh, ashalib, dan tartib khuthbah.",
+          "explanation": "Tiga hal yang diringkas Syaikh Muhammad Abu Zahrah. (hal. 42)"
+        },
+        {
+          "type": "flashcard",
+          "question": "هَلْ عِلْمُ الْخِطَابَةِ يَصْنَعُ خَطِيبًا نَاجِحًا بِالضَّرُورَةِ؟",
+          "answer": "Tidak dengan sendirinya. Ilmu ini menerangi jalan bagi yang punya isti'dad, menumbuhkan malakah-nya, menunjukkan aibnya, dan membimbingnya memperbaiki diri; tetapi ilmu menerangi jalan, tidak memikul seseorang berjalan di atasnya. Ia memberi lampu, tidak menjamin melihat bila mata sakit.",
+          "explanation": "Kitab menganalogikan dengan ilmu nahwu, akhlak, 'arudh, dan manthiq yang tidak menjamin hasil tanpa latihan diri. (hal. 42-43)"
+        },
+        {
+          "type": "flashcard",
+          "question": "فَكُلُّ خَطِيبٍ دَاعِيَةٌ، وَلَيْسَ كُلُّ دَاعِيَةٍ خَطِيبًا",
+          "answer": "Setiap khathib adalah da'iyah, tetapi tidak setiap da'iyah adalah khathib. Khathib adalah da'iyah yang paling menonjol dan berpengaruh, tetapi ia mengkhususkan diri pada khithabah yang menuntut kualifikasi beragam yang tidak dimiliki semua orang.",
+          "explanation": "Karena itu penulis kitab yang hebat bisa saja gagap saat berhadapan langsung dengan manusia. (hal. 35)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi fawa'id pertama Abu Zahrah: بِدِرَاسَةِ طُرُقِ التَّأْثِيرِ، وَوَسَائِلِ ...",
+          "answer": "الْإِقْنَاعِ (al-iqna')",
+          "explanation": "Poin pertama ringkasan Abu Zahrah tentang hal yang diperhatikan 'ilm al-khithabah. (hal. 42)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi: هَذَا الْعِلْمُ يُنِيرُ الطَّرِيقَ، وَلَا يَحْمِلُ عَلَى ...",
+          "answer": "السُّلُوكِ (as-suluk) — ia membimbing kepada manhaj dan jalan, tidak memikul pelajar berjalan di atasnya",
+          "explanation": "Ilmu memberi al-mishbah (lampu), tetapi tidak menjamin melihat bagi yang matanya sakit. (hal. 43)"
+        }
+      ]
+    }
+  ]
+}
