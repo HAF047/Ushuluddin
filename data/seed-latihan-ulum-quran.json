@@ -1,0 +1,1039 @@
+{
+ "kitabName": "✍️ Latihan — Ulum al-Quran",
+ "darsList": [
+  {
+   "bab": "Asbab an-Nuzul",
+   "judul": "Ta'rif, Fawa'id, Thariq al-Ma'rifah wa Shiyagh ar-Ruwah",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "كيف نزل القرآن الكريم من حيث سبب النزول؟",
+     "options": [
+      "نزل كله مرتبطًا بأسباب خاصة",
+      "معظم آياته نزلت ابتداءً من غير سبب خاص، وقليل منها ارتبط بحادثة أو سؤال",
+      "نزل كله جوابًا عن أسئلة اليهود",
+      "نزل كله عقب حوادث وقعت للصحابة"
+     ],
+     "answer": "1",
+     "explanation": "Mayoritas ayat turun ibtida'an tanpa sebab khusus; sebagian terkait peristiwa atau pertanyaan. (Kitab hlm. 4–5)"
+    },
+    {
+     "type": "pg",
+     "question": "ما تعريف سبب النزول؟",
+     "options": [
+      "ما نزلت الآية أو الآيات متحدثةً عنه أو مبينةً لحكمه أيام وقوعه",
+      "كل قصة أخبرت عنها آية من قصص الأمم السابقة",
+      "كل تفسير يذكره الصحابي لمعنى الآية",
+      "الحكمة الباعثة على تشريع الحكم"
+     ],
+     "answer": "0",
+     "explanation": "Definisi sebab nuzul: yang ayat turun membicarakannya atau menjelaskan hukumnya pada masa terjadinya. (Kitab hlm. 6)"
+    },
+    {
+     "type": "pg",
+     "question": "أيٌّ مما يأتي لا يدخل في سبب النزول؟",
+     "options": [
+      "خصومة وقعت بين جماعة من الأوس والخزرج",
+      "سؤال عن الروح وُجه إلى النبي ﷺ",
+      "قصص الأمم السابقة التي أخبرت عنها الآيات",
+      "تمني عمر بن الخطاب أن يوافقه ربه في أمور"
+     ],
+     "answer": "2",
+     "explanation": "Kisah umat terdahulu bukan sebab nuzul karena tidak terjadi pada masa turunnya wahyu. (Kitab hlm. 6)"
+    },
+    {
+     "type": "pg",
+     "question": "السؤال عن ذي القرنين مثال على سؤال عن أمر...",
+     "options": [
+      "حاضر",
+      "مستقبل",
+      "غيبي لم يقع بعد",
+      "ماضٍ"
+     ],
+     "answer": "3",
+     "explanation": "Dalam rangkuman: Dzulqarnain = perkara lampau, ruh = sekarang, sa'ah = masa depan. (Kitab hlm. 6)"
+    },
+    {
+     "type": "pg",
+     "question": "ما فائدة معرفة سبب نزول قوله تعالى: ﴿فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا﴾؟",
+     "options": [
+      "إثبات أن السعي كان عبادة جاهلية",
+      "دفع ظن أن السعي ليس بواجب؛ فقد نزلت لرفع تحرج الصحابة من صنمي إساف ونائلة",
+      "بيان أن الصفا والمروة من شعائر الجاهلية",
+      "تخصيص الحكم بالصحابة دون غيرهم"
+     ],
+     "answer": "1",
+     "explanation": "Aisyah menjelaskan ayat turun mengangkat keberatan sahabat karena Isaf dan Nailah; penafian dosa bukan penafian wajib. (Kitab hlm. 10)"
+    },
+    {
+     "type": "pg",
+     "question": "قوله تعالى: ﴿قُل لَّا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا... إِلَّا أَن يَكُونَ مَيْتَةً﴾ مثال على فائدة...",
+     "options": [
+      "دفع توهم الحصر",
+      "تخصيص الحكم بالسبب",
+      "معرفة اسم من نزلت فيه الآية",
+      "تيسير الحفظ فقط"
+     ],
+     "answer": "0",
+     "explanation": "Ayat tampak membatasi yang haram, padahal turun membantah orang kafir yang mengharamkan/menghalalkan menurut hawa nafsu. (Kitab hlm. 10)"
+    },
+    {
+     "type": "pg",
+     "question": "ما طريق معرفة سبب النزول؟",
+     "options": [
+      "الاجتهاد والرأي",
+      "القياس على الحوادث المشابهة",
+      "النقل الصحيح ممن شاهدوا التنزيل",
+      "النظر في سياق الآية وحده"
+     ],
+     "answer": "2",
+     "explanation": "Sebab nuzul perkara historis, hanya diketahui lewat riwayat sahih dari saksi turunnya wahyu. (Kitab hlm. 16)"
+    },
+    {
+     "type": "pg",
+     "question": "عبارة «نزلت هذه الآية في كذا» حكمها أنها...",
+     "options": [
+      "نص في السببية لا تحتمل غيرها",
+      "محتملة للسببية وبيان معنى الآية",
+      "لا تفيد شيئًا في التفسير",
+      "من كلام التابعين قطعًا"
+     ],
+     "answer": "1",
+     "explanation": "Yang nash dalam sababiyah: «سبب نزول هذه الآية كذا» atau «فأنزل الله» setelah peristiwa. (Kitab hlm. 17)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر ثلاثًا من فوائد معرفة سبب النزول.",
+     "answer": "الوقوف على المعنى الصحيح ودفع الإشكال؛ معرفة وجه الحكمة الباعثة على التشريع؛ دفع توهم الحصر؛ معرفة اسم من نزلت فيه الآية؛ تيسير الحفظ وتثبيته؛ حسن فهم مقام الخطاب الإلهي.",
+     "explanation": "Sebutkan tiga saja sudah cukup; daftar lengkapnya tujuh faidah dalam rangkuman. (Kitab hlm. 10)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما حكم قول الصحابي الصريح في سبب النزول؟ ولماذا؟",
+     "answer": "مقبول وله حكم الحديث المرفوع؛ لأنه إخبار عما شاهده من التنزيل وملابساته، ولا يقوله من عند نفسه.",
+     "explanation": "Ucapan sahabat yang sharih tentang sebab nuzul berhukum marfu'. (Kitab hlm. 16)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما معنى قولهم في تعريف سبب النزول: «أيام وقوعه»؟",
+     "answer": "أن نزول الآية كان في زمن وقوع الحادثة أو السؤال، سواء عقبه مباشرة أم تأخر مدة لحكمة، كآيات الإفك وسورة الكهف.",
+     "explanation": "Tidak harus langsung; boleh tertunda karena hikmah. (Kitab hlm. 6)"
+    },
+    {
+     "type": "flashcard",
+     "question": "من أشهر من أفرد أسباب النزول بالتأليف؟ اذكر كتبهم.",
+     "answer": "الواحدي في «أسباب النزول»، واختصره الجعبري، والسيوطي في «لباب النقول في أسباب النزول».",
+     "explanation": "Al-Wahidi, ringkasannya oleh al-Ja'bari, dan as-Suyuthi. (Kitab hlm. 6)"
+    },
+    {
+     "type": "isian",
+     "question": "ألّف السيوطي في أسباب النزول كتاب ______ في أسباب النزول.",
+     "answer": "لباب النقول",
+     "explanation": "Kitab as-Suyuthi: Lubab an-Nuqul fi Asbab an-Nuzul. (Kitab hlm. 6)"
+    },
+    {
+     "type": "isian",
+     "question": "من فوائد معرفة سبب النزول دفع توهم ______، ومعرفة وجه ______ الباعثة على تشريع الحكم.",
+     "answer": "الحصر — الحكمة",
+     "explanation": "Dua faidah: daf' tawhum al-hashr dan ma'rifat wajh al-hikmah. (Kitab hlm. 10)"
+    }
+   ]
+  },
+  {
+   "bab": "Asbab an-Nuzul",
+   "judul": "Ta'addud ar-Riwayat, al-'Ibrah bi 'Umum al-Lafzh wa Awqat an-Nuzul",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "إذا تعددت روايات سبب النزول وكانت كلها صريحة وإسناد إحداها صحيح دون غيرها، فالمعتمد...",
+     "options": [
+      "الرواية الصحيحة الإسناد",
+      "أطول الروايات",
+      "رواية من تأخرت وفاته",
+      "الجمع بينها دائمًا"
+     ],
+     "answer": "0",
+     "explanation": "Bila semua sharih, yang dipegang riwayat yang sanadnya sahih. (Kitab hlm. 18)"
+    },
+    {
+     "type": "pg",
+     "question": "لماذا قُدمت رواية جندب بن سفيان في سبب نزول سورة الضحى على رواية الجرو الميت تحت السرير؟",
+     "options": [
+      "لأنها أطول منها",
+      "لأن جندب أكبر سنًّا",
+      "لأنها في الصحيحين، والأخرى في إسنادها من لا يُعرف",
+      "لأنها توافق رواية ابن عباس"
+     ],
+     "answer": "2",
+     "explanation": "Riwayat Jundub dalam Shahihain didahulukan atas riwayat anjing mati yang sanadnya ada perawi majhul. (Kitab hlm. 18)"
+    },
+    {
+     "type": "pg",
+     "question": "لماذا قُدمت رواية ابن مسعود في سبب نزول آية الروح على رواية ابن عباس؟",
+     "options": [
+      "لأنه من المهاجرين الأولين",
+      "لأنه حضر القصة وشاهدها، وروايته في الصحيح",
+      "لأنه سأل اليهود بنفسه",
+      "لأن روايته أطول"
+     ],
+     "answer": "1",
+     "explanation": "Ibn Mas'ud hadir menyaksikan peristiwa di Madinah; riwayatnya dalam Shahih al-Bukhari. (Kitab hlm. 18)"
+    },
+    {
+     "type": "pg",
+     "question": "إذا تساوت روايات السبب في الصحة ولم يوجد مرجح وتقارب الزمن، فالحكم...",
+     "options": [
+      "رد الروايات كلها",
+      "ترجيح رواية الأكبر سنًّا",
+      "الحكم بنسخ إحداهما",
+      "الجمع بينها بأن الآية نزلت بعد السببين"
+     ],
+     "answer": "3",
+     "explanation": "Bila sama sahih, tanpa murajjih, dan waktunya berdekatan: dijama'. (Kitab hlm. 18)"
+    },
+    {
+     "type": "pg",
+     "question": "قوله تعالى: ﴿وَإِنْ عَاقَبْتُمْ فَعَاقِبُوا بِمِثْلِ مَا عُوقِبْتُم بِهِ﴾ مثال على...",
+     "options": [
+      "تعدد الأسباب والمنزل واحد",
+      "تكرار النزول",
+      "العبرة بخصوص السبب",
+      "النزول على الفور"
+     ],
+     "answer": "1",
+     "explanation": "Ayat an-Nahl 126 turun pada Uhud dan Fath Makkah yang berjauhan, maka dihukumi takrar an-nuzul. (Kitab hlm. 26)"
+    },
+    {
+     "type": "pg",
+     "question": "قول أم سلمة: «لا أسمع الله ذكر النساء في الهجرة بشيء» مثال على...",
+     "options": [
+      "تعدد المنزَّل والسبب واحد",
+      "تعدد الأسباب والمنزل واحد",
+      "تكرار النزول",
+      "دفع توهم الحصر"
+     ],
+     "answer": "0",
+     "explanation": "Satu pertanyaan Ummu Salamah menjadi sebab turunnya beberapa ayat di tempat berbeda. (Kitab hlm. 26)"
+    },
+    {
+     "type": "pg",
+     "question": "ما القاعدة عند جمهور العلماء إذا نزلت الآية بلفظ عام وسببها خاص؟",
+     "options": [
+      "العبرة بخصوص السبب لا بعموم اللفظ",
+      "العبرة بالقياس وحده",
+      "العبرة بعموم اللفظ لا بخصوص السبب",
+      "يتوقف الحكم حتى يرد نص آخر"
+     ],
+     "answer": "2",
+     "explanation": "Jumhur: al-'ibrah bi 'umum al-lafzh la bi khushush as-sabab. (Kitab hlm. 27)"
+    },
+    {
+     "type": "pg",
+     "question": "قول النبي ﷺ للرجل الذي نزلت فيه آية هود 114: «لجميع أمتي كلهم» يدل على أن العبرة بـ...",
+     "options": [
+      "خصوص السبب",
+      "عموم اللفظ",
+      "القياس",
+      "صورة السبب فقط"
+     ],
+     "answer": "1",
+     "explanation": "Hadits Ibn Mas'ud ini dalil jumhur bahwa hukumnya umum bagi seluruh umat. (Kitab hlm. 27)"
+    },
+    {
+     "type": "pg",
+     "question": "تأخر الوحي في سؤال أهل الكهف وذي القرنين مدة...",
+     "options": [
+      "يومًا واحدًا",
+      "شهرًا كاملًا",
+      "أربعين يومًا",
+      "خمسة عشر يومًا"
+     ],
+     "answer": "3",
+     "explanation": "Tertunda 15 hari karena Nabi ﷺ tidak mengucapkan insya Allah. (Kitab hlm. 37)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما الفرق بين تعدد الأسباب والمنزَّل واحد، وتعدد المنزَّل والسبب واحد؟",
+     "answer": "الأول: حوادث أو أسئلة متعددة تنزل بسببها آية واحدة. الثاني: سبب واحد تنزل بسببه آيات متعددة في مواضع مختلفة.",
+     "explanation": "Bedakan arahnya: banyak sebab satu ayat, vs satu sebab banyak ayat. (Kitab hlm. 26)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر وجهي ثمرة الخلاف في العبرة بعموم اللفظ أو خصوص السبب.",
+     "answer": "عند الجمهور دلالة النص على غير صورة السبب قطعية بالنص ويتناول الحكم الأفراد مباشرة؛ وعند غيرهم ثابتة بالقياس الظني ولا يسري الحكم إلا بشروط القياس.",
+     "explanation": "Buah khilaf: dalalah qath'iyah vs qiyas zhanni, dan langsung vs syarat qiyas. (Kitab hlm. 27–30)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما مثال النزول على الفور، وما مثال النزول على التراخي؟",
+     "answer": "الفور: آيات الظهار نزلت وخولة بنت ثعلبة تجادل النبي ﷺ في مجلسه. التراخي: آيات الإفك تأخرت شهرًا، وسؤال الكهف وذي القرنين خمسة عشر يومًا.",
+     "explanation": "Zhihar = faur; ifk dan Kahfi = tarakhi. (Kitab hlm. 37)"
+    },
+    {
+     "type": "isian",
+     "question": "نزلت آيات الظهار على ______، وتأخر نزول آيات الإفك على ______.",
+     "answer": "الفور — التراخي",
+     "explanation": "Zhihar turun segera, ayat ifk tertunda sebulan. (Kitab hlm. 37)"
+    },
+    {
+     "type": "isian",
+     "question": "القاعدة عند الجمهور: العبرة بعموم ______ لا بخصوص ______.",
+     "answer": "اللفظ — السبب",
+     "explanation": "Al-'ibrah bi 'umum al-lafzh la bi khushush as-sabab. (Kitab hlm. 27)"
+    }
+   ]
+  },
+  {
+   "bab": "Jam' al-Qur'an",
+   "judul": "Al-Marhalah al-Ula wa ats-Tsaniyah: 'Ahd an-Nabi wa Abi Bakr",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "ما ركنا جمع القرآن اصطلاحًا؟",
+     "options": [
+      "النسخ في المصاحف وإحراق ما سواها",
+      "الحفظ في الصدور والكتابة في السطور",
+      "التلقي والسماع فقط",
+      "ترتيب الآيات وترتيب السور"
+     ],
+     "answer": "1",
+     "explanation": "Jam' al-Qur'an: al-hifzh fi ash-shudur wa al-kitabah fi as-suthur. (Kitab hlm. 42)"
+    },
+    {
+     "type": "pg",
+     "question": "كم مرة عارض جبريل النبي ﷺ بالقرآن في عام وفاته؟",
+     "options": [
+      "مرتين",
+      "مرة واحدة",
+      "ثلاث مرات",
+      "لم يعارضه في ذلك العام"
+     ],
+     "answer": "0",
+     "explanation": "Jibril mengkhatamkan bersama Nabi ﷺ dua kali pada tahun wafatnya. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "كيف كان حال القرآن المكتوب في عهد النبي ﷺ؟",
+     "options": [
+      "جُمع في مصحف واحد مرتب السور",
+      "لم يُكتب منه شيء أصلًا",
+      "كُتب كله مفرقًا في صحائف وأدوات كالرقاع والأكتاف والعسب واللخاف، ولم يُجمع بين دفتين",
+      "كُتب على حرف قريش وحده"
+     ],
+     "answer": "2",
+     "explanation": "Sudah ditulis lengkap, tetapi terpencar di berbagai media, belum satu mushaf. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "لماذا لم يُجمع القرآن في مصحف واحد في عهد النبي ﷺ؟",
+     "options": [
+      "لعدم وجود كتاب وحي",
+      "لأن الصحابة لم يحفظوه",
+      "لأن أدوات الكتابة كانت ميسورة جدًّا",
+      "لأنه كان ينزل منجمًا وترتيبه توقيفي لا على ترتيب النزول"
+     ],
+     "answer": "3",
+     "explanation": "Wahyu masih turun bertahap dan urutannya tawqifi, sehingga mushaf tunggal akan berubah-ubah. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "من صاحب فكرة جمع القرآن في عهد أبي بكر؟",
+     "options": [
+      "زيد بن ثابت",
+      "عمر بن الخطاب رضي الله عنه",
+      "حذيفة بن اليمان",
+      "عثمان بن عفان"
+     ],
+     "answer": "1",
+     "explanation": "Umar mengusulkan setelah banyak penghafal gugur di Yamamah. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "ما الدافع إلى جمع القرآن في عهد أبي بكر؟",
+     "options": [
+      "خوف ضياع شيء منه بموت الحفاظ في حروب الردة واليمامة",
+      "كثرة الاختلاف في وجوه القراءة",
+      "طلب أهل الشام مصحفًا",
+      "اتساع الفتوحات وانتشار الصحابة"
+     ],
+     "answer": "0",
+     "explanation": "Motif Abu Bakar: takut hilang karena penghafal wafat; motif Utsman: perbedaan qira'ah. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "على أي أساس اعتمد زيد بن ثابت في جمعه؟",
+     "options": [
+      "الحفظ فقط",
+      "الكتابة فقط",
+      "الحفظ والكتابة معًا، مقابلةً بينهما زيادة في التوثق",
+      "رواية الواحد إذا كان ثقة"
+     ],
+     "answer": "2",
+     "explanation": "Zaid memadukan hafalan dan tulisan yang ditulis di hadapan Nabi ﷺ. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "وجد زيد آخر سورة التوبة مع...",
+     "options": [
+      "خزيمة بن ثابت",
+      "أبي خزيمة الأنصاري",
+      "حفصة بنت عمر",
+      "أبي بن كعب"
+     ],
+     "answer": "1",
+     "explanation": "Akhir at-Taubah ditemukan tertulis pada Abu Khuzaimah al-Anshari. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر ثلاثًا من مميزات الجمع في عهد أبي بكر.",
+     "answer": "اقتصر على ما لم تُنسخ تلاوته وجُرد مما ليس بقرآن؛ لم يُقبل إلا المتواتر المجمع عليه؛ كان بالأحرف السبعة؛ مرتب الآيات غير مرتب السور؛ أول جمع في مصحف واحد.",
+     "explanation": "Sebutkan tiga dari lima ciri jam' Abu Bakar. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا اختير زيد بن ثابت لجمع القرآن؟",
+     "answer": "لأنه شاب عاقل لا يُتهم، وكان يكتب الوحي لرسول الله ﷺ، فاجتمعت فيه القوة والعقل والأمانة وكتابة الوحي.",
+     "explanation": "Empat sifat Zaid: muda, berakal, amanah, penulis wahyu. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "flashcard",
+     "question": "أين كانت صحف أبي بكر بعد وفاته حتى طلبها عثمان؟",
+     "answer": "عند عمر بن الخطاب حياته، ثم عند حفصة بنت عمر رضي الله عنهما.",
+     "explanation": "Suhuf berpindah Abu Bakar → Umar → Hafshah. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر سببين من أسباب عدم جمع القرآن بين دفتين في عهد النبي ﷺ.",
+     "answer": "الترتيب توقيفي لا على ترتيب النزول؛ النزول منجمًا في ثلاث وعشرين سنة؛ الكتابة بالأحرف السبعة؛ وجود منسوخ التلاوة وتفسيرات الصحابة؛ عدم تيسر أدوات الكتابة.",
+     "explanation": "Sebutkan dua dari lima sebab dalam rangkuman. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "isian",
+     "question": "كلف أبو بكر بجمع القرآن ______ رضي الله عنه.",
+     "answer": "زيد بن ثابت",
+     "explanation": "Zaid ibn Tsabit ditugasi Abu Bakar mengumpulkan Al-Qur'an. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "isian",
+     "question": "جمع القرآن ركنان: الحفظ في ______ والكتابة في ______.",
+     "answer": "الصدور — السطور",
+     "explanation": "Al-hifzh fi ash-shudur wa al-kitabah fi as-suthur. (Kitab hlm. 42)"
+    }
+   ]
+  },
+  {
+   "bab": "Jam' al-Qur'an",
+   "judul": "Al-Marhalah ats-Tsalitsah: 'Ahd 'Utsman wa al-Muqaranah",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "من الذي أشار على عثمان بإدراك الأمة قبل اختلافها في الكتاب؟",
+     "options": [
+      "عمر بن الخطاب",
+      "زيد بن ثابت",
+      "حذيفة بن اليمان رضي الله عنه",
+      "عبد الله بن مسعود"
+     ],
+     "answer": "2",
+     "explanation": "Hudzaifah pulang dari Armenia/Azerbaijan dan melaporkan perbedaan qira'ah. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "ما الدافع إلى جمع القرآن في عهد عثمان؟",
+     "options": [
+      "خوف موت الحفاظ في الحروب",
+      "كثرة الاختلاف في وجوه القراءة وخشية الفتنة",
+      "طلب أهل المدينة",
+      "نقص أدوات الكتابة"
+     ],
+     "answer": "1",
+     "explanation": "Motif Utsman: perbedaan bacaan; motif Abu Bakar: takut hilang. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "قال عثمان للرهط القرشيين: إذا اختلفتم أنتم وزيد في شيء من القرآن فاكتبوه بلسان...",
+     "options": [
+      "قريش",
+      "الأنصار",
+      "تميم",
+      "هذيل"
+     ],
+     "answer": "0",
+     "explanation": "«Faktubuhu bi lisan Quraisy, fa innama nazala bi lisanihim.» (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "وجدت آية سورة الأحزاب ﴿مِّنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا﴾ عند...",
+     "options": [
+      "أبي خزيمة الأنصاري",
+      "حفصة بنت عمر",
+      "أبي بن كعب",
+      "خزيمة بن ثابت الأنصاري"
+     ],
+     "answer": "3",
+     "explanation": "Ayat al-Ahzab 23 pada Khuzaimah ibn Tsabit yang kesaksiannya seperti dua orang. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "لماذا أمر عثمان بإحراق ما سوى المصاحف المعتمدة؟",
+     "options": [
+      "عقابًا لأصحابها",
+      "صيانةً للقرآن من الاختلاف والتحريف",
+      "لعدم الحاجة إليها",
+      "لأنها كانت بالية كلها"
+     ],
+     "answer": "1",
+     "explanation": "Pembakaran untuk menjaga Al-Qur'an dari perbedaan dan tahrif. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "من مميزات جمع عثمان أنه...",
+     "options": [
+      "اشتمل على الأحرف السبعة",
+      "كان مرتب الآيات غير مرتب السور",
+      "اقتصر على حرف واحد ورتب الآيات والسور وجرده مما ليس بقرآن",
+      "اقتصر على مصحف واحد لم يُنسخ"
+     ],
+     "answer": "2",
+     "explanation": "Ciri jam' Utsman: satu harf, ayat dan surah terurut, bersih dari bukan-Qur'an, disalin ke berbagai mushaf. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "pg",
+     "question": "ما الراجح في الجمع بين أقوال عدد المصاحف العثمانية؟",
+     "options": [
+      "ابتدأ عثمان بأربعة ثم توالى النسخ حتى تزايد العدد",
+      "كانت سبعة من أول يوم قطعًا",
+      "كانت أربعة ولم تزد أبدًا",
+      "لا يعرف عددها أصلًا"
+     ],
+     "answer": "0",
+     "explanation": "Pendapat 4, 5, dan 7 dijama': mulai empat lalu penyalinan berlanjut. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "flashcard",
+     "question": "قارن بين جمع أبي بكر وجمع عثمان من حيث الدافع وصاحب الفكرة والقائم بالعمل.",
+     "answer": "أبو بكر: الدافع خوف الضياع بموت الحفاظ، الفكرة من عمر، العمل لزيد وحده. عثمان: الدافع اختلاف وجوه القراءة، الفكرة من حذيفة، العمل للجنة برئاسة زيد.",
+     "explanation": "Bandingkan motif, penggagas, dan pelaksana kedua jam'. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر أعضاء لجنة نسخ المصاحف في عهد عثمان الأربعة المشهورين.",
+     "answer": "زيد بن ثابت، وعبد الله بن الزبير، وسعيد بن العاص، وعبد الرحمن بن الحارث بن هشام.",
+     "explanation": "Empat anggota inti panitia penyalinan mushaf Utsmani. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ماذا أخذ العلماء من أمر عثمان بإحراق ما سوى المصاحف المعتمدة؟",
+     "answer": "جواز إحراق المصاحف البالية والكتب التي فيها اسم الله صيانة لها من الاحتقار.",
+     "explanation": "Hukum membakar mushaf usang demi menjaga kehormatannya. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "isian",
+     "question": "كانت صحف أبي بكر عند ______ بنت عمر حين طلبها عثمان.",
+     "answer": "حفصة",
+     "explanation": "Suhuf berada pada Hafshah binti Umar. (Kitab hlm. 42–84)"
+    },
+    {
+     "type": "isian",
+     "question": "عدد المصاحف العثمانية قيل ______ وقيل خمسة وقيل ______.",
+     "answer": "أربعة — سبعة",
+     "explanation": "Tiga pendapat jumlah mushaf Utsmani: 4, 5, 7. (Kitab hlm. 42–84)"
+    }
+   ]
+  },
+  {
+   "bab": "Syubhat Jam' al-Qur'an",
+   "judul": "Asy-Syubhat al-Waridah 'ala Jam' al-Qur'an wa Radduha",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "ما جواب شبهة كراهة ابن مسعود تولي زيد جمع المصحف؟",
+     "options": [
+      "أنكر جمع القرآن أصلًا",
+      "كان يرى أنه أحق بالتقديم لسبقه، ولم يعارض أصل الجمع، ثم رجع إلى الوفاق",
+      "أحرق مصحفه احتجاجًا",
+      "رفض قراءة زيد للقرآن"
+     ],
+     "answer": "1",
+     "explanation": "Ibn Mas'ud merasa lebih berhak didahulukan, bukan menolak pengumpulan itu sendiri. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "pg",
+     "question": "قول زيد «لم أجدها مع غيره» في آيتي التوبة والأحزاب يعني...",
+     "options": [
+      "لم يجدها مكتوبة، والتواتر في الحفظ لا في الكتابة",
+      "لم يجدها محفوظة عند أحد",
+      "اعتمد على خبر الواحد في إثبات القرآن",
+      "نسيها الصحابة جميعًا"
+     ],
+     "answer": "0",
+     "explanation": "Yang dicari Zaid adalah tulisan sebagai penguat; hafalannya mutawatir. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "pg",
+     "question": "ما موقف المسلمين من المعوذتين والفاتحة؟",
+     "options": [
+      "ليستا من القرآن عند الجمهور",
+      "منسوختا التلاوة",
+      "من القرآن بإجماع المسلمين",
+      "دعاء قنوت لا سورتان"
+     ],
+     "answer": "2",
+     "explanation": "An-Nawawi dan Ibn Hazm menegaskan ijma' dan riwayat penolakan Ibn Mas'ud tidak sahih. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "pg",
+     "question": "سورتا الخلع والحفد في مصحف أبي بن كعب هما في الحقيقة...",
+     "options": [
+      "سورتان حذفتا من القرآن",
+      "منسوختا التلاوة باتفاق",
+      "آيتان من سورة البقرة",
+      "دعاء القنوت"
+     ],
+     "answer": "3",
+     "explanation": "Al-khal' dan al-hafd adalah doa qunut, bukan surah yang dihapus. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "pg",
+     "question": "كل رواية آحادية تفيد إنكار شيء من القرآن ثبت بالتواتر حكمها...",
+     "options": [
+      "تُقبل إذا كان راويها صحابيًّا",
+      "لا تُقبل لأن الآحادي لا يعارض القطعي",
+      "تُقدم على التواتر",
+      "توجب التوقف في الآية"
+     ],
+     "answer": "1",
+     "explanation": "Kaidah pertama penolak syubhat: ahad tidak menandingi yang qath'i mutawatir. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "pg",
+     "question": "كل رواية آحادية في إثبات شيء من القرآن حكمها...",
+     "options": [
+      "لا تُقبل لأن القرآن يثبت بالتواتر",
+      "تُقبل إذا صح إسنادها",
+      "تثبت بها السورة القصيرة",
+      "تُقبل في الفضائل فقط"
+     ],
+     "answer": "0",
+     "explanation": "Kaidah kedua: penetapan Al-Qur'an mensyaratkan tawatur, bukan ahad. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "pg",
+     "question": "قول عمر «لو اتخذنا من مقام إبراهيم مصلى» يدل على أن آية ﴿وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى﴾...",
+     "options": [
+      "من كلام عمر أُدخلت في المصحف",
+      "نزلت قبل الهجرة",
+      "نزلت موافقة لتمنيه، لا أنها من كلامه زيدت في القرآن",
+      "منسوخة التلاوة"
+     ],
+     "answer": "2",
+     "explanation": "Ucapan Umar berbentuk tamanni, ayatnya turun menyetujui, bukan sisipan. (Kitab hlm. 75–81)"
+    },
+    {
+     "type": "pg",
+     "question": "آية ﴿وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ﴾ نزلت في سياق...",
+     "options": [
+      "يوم السقيفة بعد وفاة النبي ﷺ",
+      "إشاعة قتل النبي ﷺ يوم أحد بعد مقتل مصعب بن عمير",
+      "فتح مكة",
+      "غزوة تبوك"
+     ],
+     "answer": "1",
+     "explanation": "Ayat Ali 'Imran 144 turun pada Uhud; Abu Bakar hanya mengingatkannya saat wafat Nabi ﷺ. (Kitab hlm. 75–81)"
+    },
+    {
+     "type": "pg",
+     "question": "ما رد شبهة أن القرآن كان سبع عشرة ألف آية وحُذفت منه سورة الولاية؟",
+     "options": [
+      "ثبتت بأخبار متواترة",
+      "أقرها علماء السنة والشيعة",
+      "حُذفت في عهد الحجاج",
+      "دعوى باطلة؛ فعليّ والحسن توليا الخلافة والمصاحف العثمانية تُتلى، فكيف يسكُتان على حذف يخص أهل البيت؟"
+     ],
+     "answer": "3",
+     "explanation": "Bantahan rangkuman: Ali dan Hasan berkuasa bertahun-tahun dan tidak mengubah mushaf Utsmani. (Kitab hlm. 75–81)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر القاعدتين العمدة في دفع شبه الزيادة والنقص في القرآن.",
+     "answer": "كل رواية آحادية تنكر شيئًا ثبت بالتواتر لا تُقبل لأن الآحادي لا يعارض القطعي؛ وكل رواية آحادية لا تُقبل في إثبات شيء من القرآن لأن ثبوته بالتواتر.",
+     "explanation": "Dua kaidah pokok menolak syubhat ziyadah dan nuqshan. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "flashcard",
+     "question": "بمَ أُجيب عن زعم أن النبي ﷺ نسي آيات لم يذكره بها أحد؟",
+     "answer": "النسيان العارض الذي يُذكَّر بعده لا ينافي الحفظ، والاستثناء في ﴿فَلَا تَنسَى﴾ لا يدل على وقوع النسيان، و﴿إِنَّ عَلَيْنَا جَمْعَهُ وَقُرْآنَهُ﴾ يدل على جمعه في صدره.",
+     "explanation": "Lupa sesaat yang diingatkan bukan kehilangan wahyu. (Kitab hlm. 75–81)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا لا يقدح عدم كتابة ابن مسعود المعوذتين في مصحفه على فرض صحة الرواية؟",
+     "answer": "لجواز تركهما اعتمادًا على حفظهما وشهرتهما، ولفظ «كتاب الله» يُحمل على المصحف المكتوب، وهي رواية آحاد لا تعارض القطعي.",
+     "explanation": "Tiga lapis jawaban atas syubhah mu'awwidzatain. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "isian",
+     "question": "كل رواية آحادية تفيد إنكار شيء من القرآن ثبت بـ______ لا تُقبل، لأن الآحادي لا يعارض ______.",
+     "answer": "التواتر — القطعي",
+     "explanation": "Ahad tidak menandingi qath'i yang mutawatir. (Kitab hlm. 69–81)"
+    },
+    {
+     "type": "isian",
+     "question": "الذي جعل النبي ﷺ شهادته شهادة رجلين هو ______ بن ثابت الأنصاري.",
+     "answer": "خزيمة",
+     "explanation": "Khuzaimah ibn Tsabit, kesaksiannya setara dua orang. (Kitab hlm. 69–81)"
+    }
+   ]
+  },
+  {
+   "bab": "Al-Munasabat",
+   "judul": "Ta'rif al-Munasabah, Fawa'iduha, Syuruthuha wa Qawa'iduha",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "المناسبة في اللغة هي...",
+     "options": [
+      "المقاربة والمشاكلة",
+      "الارتباط بين السور فقط",
+      "حسن التخلص من غرض إلى غرض",
+      "إلحاق النظير بنظيره"
+     ],
+     "answer": "0",
+     "explanation": "Secara bahasa munasabah: al-muqarabah wa al-musyākalah. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "pg",
+     "question": "ما تعريف المناسبة في الاصطلاح عند الزركشي؟",
+     "options": [
+      "معرفة أسباب نزول الآيات",
+      "ترتيب السور على حسب النزول",
+      "ارتباط آي القرآن بعضها ببعض حتى تكون كالكلمة الواحدة متسقة المعاني منتظمة المباني",
+      "بيان المبهم من الأسماء"
+     ],
+     "answer": "2",
+     "explanation": "Definisi az-Zarkasyi dalam al-Burhan. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "pg",
+     "question": "منزلة علم المناسبات من علم التفسير كمنزلة...",
+     "options": [
+      "علم الصرف من النحو",
+      "علم البيان والمعاني من النحو",
+      "علم القراءات من التفسير",
+      "علم أسباب النزول من الحديث"
+     ],
+     "answer": "1",
+     "explanation": "Perumpamaan al-Biqa'i dalam Nazhm ad-Durar. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "pg",
+     "question": "أشهر من أفرد علم المناسبات بالتأليف في «نظم الدرر» هو...",
+     "options": [
+      "الزركشي",
+      "السيوطي",
+      "الفخر الرازي",
+      "البقاعي"
+     ],
+     "answer": "3",
+     "explanation": "Al-Biqa'i dengan Nazhm ad-Durar fi Tanasub al-Ayat wa as-Suwar. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "pg",
+     "question": "أيٌّ مما يأتي ليس من شروط استنباط المناسبة؟",
+     "options": [
+      "العلم بالسياق سباقًا ولحاقًا",
+      "الجزم بالمناسبة واحتكار القول بها",
+      "موافقة لسان العرب",
+      "الابتعاد عن التكلف"
+     ],
+     "answer": "1",
+     "explanation": "Munasabah ijtihadi, tidak boleh diyakini mutlak dan dimonopoli. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "pg",
+     "question": "قاعدة إلحاق النظير بنظيره تسمى قاعدة...",
+     "options": [
+      "التنظير",
+      "المضادة",
+      "الاستطراد",
+      "حسن التخلص"
+     ],
+     "answer": "0",
+     "explanation": "Ilhaq an-nazhir bi nazhirih = at-tanzhir. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "pg",
+     "question": "ذكر المؤمنين ثم الكافرين في افتتاح سورة البقرة مثال على قاعدة...",
+     "options": [
+      "التنظير",
+      "الاستطراد",
+      "المضادة",
+      "حسن التخلص"
+     ],
+     "answer": "2",
+     "explanation": "Menyebut sesuatu beserta lawannya: al-mudhadah. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "pg",
+     "question": "تقديم الثناء والعبادة على طلب الهداية في الفاتحة مثال على...",
+     "options": [
+      "المضادة",
+      "الاستطراد وحسن التخلص",
+      "التنظير",
+      "الاستغناء ببيانه في موضع آخر"
+     ],
+     "answer": "1",
+     "explanation": "Iyyaka na'budu sebagai wasilah sebelum mathlab ihdina. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر ثلاثًا من فوائد علم المناسبات.",
+     "answer": "إبراز إعجاز القرآن في نظمه؛ تقوية الفهم الصحيح للآيات في سياقها؛ إظهار وحدة الموضوع في السورة والقرآن؛ زيادة اليقين بجلال القرآن.",
+     "explanation": "Sebutkan tiga dari empat faidah munasabat. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما الفرق بين الاستطراد وحسن التخلص؟",
+     "answer": "في التخلص تترك ما كنت فيه بالكلية وتقبل على ما تخلصت إليه؛ وفي الاستطراد تمر بالشيء مرورًا ثم تعود إلى ما كنت تتكلم فيه.",
+     "explanation": "Takhallush = berpindah total; istithrad = singgah lalu kembali. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر أربعة من شروط استنباط المناسبة.",
+     "answer": "العلم بالسياق؛ عدم الجزم واحتكار القول؛ موافقة لسان العرب؛ موافقة التفسير؛ الابتعاد عن التكلف؛ عدم نفي المناسبة لخفائها.",
+     "explanation": "Sebutkan empat dari enam syarat istinbath munasabah. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "flashcard",
+     "question": "من أبرز المفسرين الذين اعتنوا بذكر المناسبات؟ اذكر ثلاثة وكتبهم.",
+     "answer": "الفخر الرازي «مفاتيح الغيب»، النيسابوري «غرائب القرآن»، الخازن «لباب التأويل»، أبو حيان «البحر المحيط»، أبو السعود «إرشاد العقل السليم»، البقاعي «نظم الدرر».",
+     "explanation": "Sebutkan tiga mufasir beserta kitabnya. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "isian",
+     "question": "المناسبة في اللغة ______ و______، ومنزلتها من التفسير كمنزلة علم ______ من النحو.",
+     "answer": "المقاربة — المشاكلة — البيان والمعاني",
+     "explanation": "Definisi bahasa dan kedudukan ilmu munasabat. (Kitab hlm. 111–156)"
+    },
+    {
+     "type": "isian",
+     "question": "من شروط استنباط المناسبة العلم بـ______ والابتعاد عن ______.",
+     "answer": "السياق — التكلف",
+     "explanation": "Syarat: tahu siyaq dan menjauhi takalluf. (Kitab hlm. 111–156)"
+    }
+   ]
+  },
+  {
+   "bab": "Al-Mubhamat",
+   "judul": "Ta'rif al-Mubhamat, Asbab al-Ibham, Aqsamuha wa Hukm al-Bahts fiha",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "المبهم في الاصطلاح هو...",
+     "options": [
+      "لفظ خفي معناه اللغوي",
+      "لفظ ورد في القرآن بدون تعيين لشخص أو مكان أو زمان أو عدد",
+      "آية منسوخة التلاوة",
+      "اسم سورة لم يُذكر في المصحف"
+     ],
+     "answer": "1",
+     "explanation": "Mubham: lafaz Qur'an tanpa penentuan orang/tempat/waktu/bilangan. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "أول من أفرد المبهمات بالتأليف هو...",
+     "options": [
+      "السهَيلي",
+      "ابن عساكر",
+      "ابن جماعة",
+      "السيوطي"
+     ],
+     "answer": "0",
+     "explanation": "As-Suhayli pertama, lalu Ibn 'Asakir, lalu Ibn Jama'ah. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "المراد بـ﴿إِذْ يَقُولُ لِصَاحِبِهِ﴾ في سورة التوبة هو...",
+     "options": [
+      "عمر بن الخطاب",
+      "علي بن أبي طالب",
+      "أبو بكر الصديق رضي الله عنه",
+      "زيد بن حارثة"
+     ],
+     "answer": "2",
+     "explanation": "Sahabat di gua adalah Abu Bakar ash-Shiddiq. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "إبهام اسم زوج آدم في ﴿اسْكُنْ أَنتَ وَزَوْجُكَ الْجَنَّةَ﴾ سببه...",
+     "options": [
+      "قصد الستر عليها",
+      "تحقيرها بالوصف الناقص",
+      "الاستغناء ببيانه في موضع آخر",
+      "تعينها لاشتهارها وأنه ليس له غيرها"
+     ],
+     "answer": "3",
+     "explanation": "Hawwa' tidak disebut namanya karena sudah tertentu dan masyhur. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "المراد بـ﴿وَمِنَ النَّاسِ مَن يُعْجِبُكَ قَوْلُهُ فِي الْحَيَاةِ الدُّنْيَا﴾ الأخنس بن شريق، وسبب إبهامه...",
+     "options": [
+      "تعظيمه بالوصف الكامل",
+      "قصد الستر عليه ليكون أبلغ في استعطافه",
+      "التنبيه على العموم",
+      "ألا يكون في تعيينه فائدة"
+     ],
+     "answer": "1",
+     "explanation": "Al-Akhnas ibn Syariq disembunyikan namanya demi kelembutan dakwah; ia kemudian masuk Islam. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "إبهام ﴿وَمَن يَخْرُجْ مِن بَيْتِهِ مُهَاجِرًا﴾ سببه...",
+     "options": [
+      "التنبيه على العموم وأنه غير خاص",
+      "قصد الستر",
+      "تحقيره بالوصف الناقص",
+      "تعينه لاشتهاره"
+     ],
+     "answer": "0",
+     "explanation": "Tidak ditentukan orangnya agar hukumnya umum bagi setiap muhajir. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "إبهام ﴿إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ﴾ سببه...",
+     "options": [
+      "تعظيمه بالوصف الكامل",
+      "قصد الستر عليه",
+      "تحقيره بالوصف الناقص",
+      "الاستغناء ببيانه في موضع آخر"
+     ],
+     "answer": "2",
+     "explanation": "Lawannya: ta'zhim dengan sifat sempurna, misal ulul fadhl = Abu Bakar. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "قسما المبهمات عند السيوطي في الإتقان هما...",
+     "options": [
+      "مبهمات الأمكنة ومبهمات الأزمنة",
+      "مبهمات الأشخاص ومبهمات الجموع",
+      "مبهمات الأقوام ومبهمات الحيوانات",
+      "مبهمات الأسماء ومبهمات الأعداد"
+     ],
+     "answer": "1",
+     "explanation": "Dua qism utama: asykhash dan jumu'. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "حكم البحث في مبهمات القرآن أنه...",
+     "options": [
+      "واجب على كل مسلم",
+      "محرم مطلقًا",
+      "جائز ولو بغير دليل",
+      "جائز إذا استند إلى نقل صحيح، والتوسع فيه بغير دليل مذموم"
+     ],
+     "answer": "3",
+     "explanation": "Mencari mubham boleh dengan naql sahih; tanpa dalil tercela. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "pg",
+     "question": "العبد الصالح في سورة الكهف هو على المشهور...",
+     "options": [
+      "الخضر عليه السلام",
+      "مؤمن آل فرعون",
+      "صاحب يس",
+      "ذو القرنين"
+     ],
+     "answer": "0",
+     "explanation": "Al-'abd ash-shalih masyhur diidentifikasi al-Khidhr. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر أربعة من أسباب الإبهام في القرآن مع مثال لواحد منها.",
+     "answer": "الاستغناء ببيانه في موضع آخر؛ تعينه لاشتهاره؛ قصد الستر؛ ألا يكون في تعيينه كبير فائدة؛ التنبيه على العموم؛ تعظيمه بالوصف الكامل؛ تحقيره بالوصف الناقص.",
+     "explanation": "Sebutkan empat dari tujuh sebab ibham plus satu contoh. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما أركان دراسة الموضع المبهم الثلاثة عند الدكتور؟",
+     "answer": "موضع الإبهام؛ المراد بالمبهم؛ سبب الإبهام وعلته.",
+     "explanation": "Tiga rukun metode menjawab soal mubham. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "flashcard",
+     "question": "بمَ يُعرف المبهم في القرآن؟",
+     "answer": "بالقرآن نفسه أو بالسنة النبوية أو بأقوال الصحابة والتابعين.",
+     "explanation": "Mubham diketahui dari Qur'an, Sunnah, atau atsar sahabat/tabi'in. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر مثالين لمبهمات الأشخاص ومثالين لمبهمات الجموع.",
+     "answer": "الأشخاص: زوج آدم حواء، صاحب الغار أبو بكر، الأخنس بن شريق، الخضر. الجموع: الذين أنعم الله عليهم، أصحاب القرية، أصحاب الأخدود، أصحاب الفيل.",
+     "explanation": "Sebutkan dua contoh tiap qism. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "isian",
+     "question": "المبهم اصطلاحًا لفظ ورد في القرآن بدون تعيين لشخص أو ______ أو ______ أو عدد.",
+     "answer": "مكان — زمان",
+     "explanation": "Definisi mubham: tanpa penentuan orang, tempat, waktu, bilangan. (Kitab hlm. 157–304)"
+    },
+    {
+     "type": "isian",
+     "question": "أركان دراسة الموضع المبهم: موضع ______، والمراد بـ______، وسبب ______ وعلته.",
+     "answer": "الإبهام — المبهم — الإبهام",
+     "explanation": "Tiga rukun dari duktur. (Kitab hlm. 157–304)"
+    }
+   ]
+  },
+  {
+   "bab": "Lampiran — Belum Pasti Masuk Kisi",
+   "judul": "Tartib al-Ayat wa as-Suwar (ملحق احتياطي)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "ترتيب آيات القرآن في سورها حكمه أنه...",
+     "options": [
+      "توقيفي بإجماع العلماء بأمر النبي ﷺ وتوقيف جبريل",
+      "اجتهادي من الصحابة",
+      "على ترتيب النزول الزماني",
+      "من عمل لجنة عثمان"
+     ],
+     "answer": "0",
+     "explanation": "[Belum pasti masuk kisi] Urutan ayat tawqifi menurut ijma'. (Kitab hlm. 85–110)"
+    },
+    {
+     "type": "pg",
+     "question": "الراجح عند كثير من العلماء في ترتيب سور المصحف أنه...",
+     "options": [
+      "توقيفي كله قطعًا",
+      "اجتهادي كله قطعًا",
+      "بعضه توقيفي وبعضه اجتهادي",
+      "على ترتيب النزول"
+     ],
+     "answer": "2",
+     "explanation": "[Belum pasti masuk kisi] Pendapat rajih: sebagian tawqifi, sebagian ijtihadi. (Kitab hlm. 85–110)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما تعريف الآية والسورة في الاصطلاح؟",
+     "answer": "الآية: طائفة من كلمات القرآن متميزة بفصل. السورة: طائفة من آيات القرآن ذات مطلع ومقطع.",
+     "explanation": "[Belum pasti masuk kisi] Definisi ayat dan surah. (Kitab hlm. 85–110)"
+    },
+    {
+     "type": "isian",
+     "question": "عدد آيات القرآن ______ آية وزيادة على اختلاف طرق العد.",
+     "answer": "ستة آلاف",
+     "explanation": "[Belum pasti masuk kisi] Jumlah ayat enam ribu lebih, berbeda menurut cara menghitung. (Kitab hlm. 85–110)"
+    }
+   ]
+  }
+ ]
+}

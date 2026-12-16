@@ -15,6 +15,17 @@ qism at-tashdiqat** (seluruh muqarrar 47 halaman: al-muqaddimah,
 al-qadhaya, at-tanaqudh, al-'aks al-mustawi, al-qiyas) — 8 dars, 96 kartu
 (lihat `data/seed-al-mantiq-tashdiqat.json`).
 
+Ditambah 10 kitab dari rangkuman Arab ujian fashl awwal tingkat 2
+(17 Desember 2026), dua versi per mata kuliah:
+
+- **📖 Baca** (Falsafah Ammah, Fiqh Muamalat, Mantiq, Khithabah, Ulum
+  al-Quran): rangkuman utuh per bab untuk dibaca santai — tanpa soal,
+  tanpa timer, tanpa Leitner, tidak masuk statistik/jatuh tempo.
+  Total 45 bab, 237 bagian bacaan (`data/seed-baca-*.json`).
+- **✍️ Latihan** (lima mata kuliah yang sama): kartu Leitner seperti
+  biasa, pertanyaan bahasa Arab, hanya dari isi rangkuman/kisi.
+  Total 46 dars, 623 kartu (`data/seed-latihan-*.json`).
+
 ## Cara menjalankan
 
 Situs statis murni, tanpa build:

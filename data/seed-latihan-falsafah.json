@@ -1,0 +1,1286 @@
+{
+  "kitabName": "✍️ Latihan — Falsafah Ammah",
+  "darsList": [
+    {
+      "bab": "Al-Qadhiyah al-Ula",
+      "judul": "Ta'rif al-Falsafah",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "كلمة «فلسفة» مركّبة من «فيلو» و«سوفيا»، فما معناها الاشتقاقي؟",
+          "options": [
+            "محبة الحكمة",
+            "علم الحكمة الكاملة",
+            "صداقة الفلاسفة",
+            "طلب الشهرة والحكمة"
+          ],
+          "answer": "0",
+          "explanation": "Filo berarti mahabbah/shadaqah dan sofia berarti hikmah, jadi falsafah adalah mahabbat al-hikmah. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "كيف وصف الفارابي الفيلسوف عند اليونان؟",
+          "options": [
+            "المعلّم مقابل أجر",
+            "المؤثِر للحكمة الذي يجعلها هدف حياته وغرض عمره",
+            "الحاكم الذي يجمع السلطة والمال",
+            "المالك للحكمة كاملة"
+          ],
+          "answer": "1",
+          "explanation": "Menurut al-Farabi, filsuf adalah yang mengutamakan hikmah dan menjadikannya tujuan hidupnya. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرق بين الفيلسوف والسوفسطائي عند أفلاطون كما في الكتاب؟",
+          "options": [
+            "كلاهما يطلب المعرفة لذاتها دون أجر",
+            "الفيلسوف خطيب، والسوفسطائي طبيب",
+            "الفيلسوف يطلب المعرفة لذاتها، والسوفسطائي يعلّم مقابل أجر",
+            "الفيلسوف يعلّم مقابل أجر، والسوفسطائي يطلب المعرفة لذاتها"
+          ],
+          "answer": "2",
+          "explanation": "Plato membedakan filsuf pencari pengetahuan demi dirinya sendiri dari sofis yang mengajar demi upah. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "ماذا نُسب إلى فيثاغورس في نشأة لفظ الفلسفة؟",
+          "options": [
+            "أنه عرّف الفلسفة بأنها علم الوجود بما هو موجود",
+            "أنه جعل الفلسفة فن الفضيلة",
+            "أنه أول من أنشأ علم المنطق",
+            "أنه قال لا حكيم إلا الله، وإنما الإنسان محب للحكمة"
+          ],
+          "answer": "3",
+          "explanation": "Pythagoras disebut mengganti 'hikmah/hakim' dengan 'mahabbat al-hikmah/muhibb al-hikmah'. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "لماذا لا يوجد للفلسفة تعريف اصطلاحي جامع مانع؟",
+          "options": [
+            "لاختلاف مفهومها باختلاف العصور والمذاهب",
+            "لأن موضوعها واحد متفق عليه",
+            "لأن لفظها يوناني دخيل",
+            "لأنه لم يكتب فيها أحد من القدماء"
+          ],
+          "answer": "0",
+          "explanation": "Pengertian filsafat berubah menurut zaman dan mazhab, sehingga tidak ada definisi jam'i mani' yang disepakati. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "أيّ نسبةٍ صحيحة من نسب فلاسفة ما قبل سقراط إلى المبدأ الأول؟",
+          "options": [
+            "ديموقريطس: النار",
+            "أنكسمانس: الهواء",
+            "طاليس: الهواء",
+            "أنكسمانس: الماء"
+          ],
+          "answer": "1",
+          "explanation": "Thales berpendapat air, Anaximenes udara, dan Democritus atom. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "ما الذي فعله سقراط باتجاه البحث الفلسفي؟",
+          "options": [
+            "حصره في الطبيعة والمبدأ الأول",
+            "جعله جدلًا للغلبة على الخصم",
+            "اتجه به من الطبيعة إلى الإنسان وحصر المعرفة في الفضيلة",
+            "جعله بحثًا في لغة العلوم"
+          ],
+          "answer": "2",
+          "explanation": "Socrates mengembalikan filsafat kepada mahabbat al-hikmah dan mengarahkan kajian kepada manusia dan keutamaan. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "عرّف أرسطو الفلسفة بأنها:",
+          "options": [
+            "فن الفضيلة ومحاولة اصطناعها",
+            "تحليل نقدي للعقل البشري",
+            "تحصيل المعرفة أيًّا كانت",
+            "العلم بالوجود من حيث هو موجود"
+          ],
+          "answer": "3",
+          "explanation": "Aristoteles menyebutnya ilmu tentang wujud qua wujud, filsafat pertama dan ilmu ilahi. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "قال الكندي في تعريف الفلسفة إنها:",
+          "options": [
+            "علم الأشياء بحقائقها بقدر طاقة الإنسان",
+            "النظر في الموجودات باعتبار دلالتها على صانعها",
+            "استكمال النفس الإنسانية بتصور الأمور والتصديق بالحقائق",
+            "علم الأسس والمبادئ العامة"
+          ],
+          "answer": "0",
+          "explanation": "Al-Kindi, filsuf Muslim pertama yang mendefinisikannya, menyebutnya ilmu tentang hakikat segala sesuatu sebatas kemampuan manusia. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر تعريف ابن سينا الأول للفلسفة.",
+          "answer": "استكمال النفس الإنسانية بتصور الأمور والتصديق بالحقائق النظرية والعملية بقدر الطاقة الإنسانية.",
+          "explanation": "Dua definisi Ibnu Sina sama-sama membagi hikmah menjadi nazhariyah dan 'amaliyah. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "كيف عرّف ابن رشد الفلسفة؟",
+          "answer": "النظر في الموجودات باعتبار أنها تدل على صانعها.",
+          "explanation": "Ibnu Rusyd mengaitkan penalaran filosofis dengan penunjukan makhluk kepada Penciptanya. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "كيف عرّف الوضعيون المنطقيون الفلسفة في العصر المعاصر؟",
+          "answer": "العلم الذي يبحث لغة العلوم الأخرى من ناحية بنائها الداخلي مع محاولة ربطها بالواقع.",
+          "explanation": "Berbeda dengan eksistensialis yang menjadikannya ilmu manusia dan pragmatis yang menjadikannya metode menguji manfaat ide. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "جعل هيوم الفلسفة أبحاثًا في ____ لا نصل منها إلا إلى نتائج نظرية.",
+          "answer": "الطبيعة البشرية",
+          "explanation": "Hume termasuk empiris; Locke menjadikannya analisis kritis akal manusia. (Kitab hlm. 9–33 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "جعل كانت الفلسفة تأمل ____ لذاته تأملًا نقديًا.",
+          "answer": "العقل",
+          "explanation": "Kant mewakili arus kritis, sedangkan Descartes mewakili rasionalis. (Kitab hlm. 9–33 تقريبًا)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah ats-Tsaniyah",
+      "judul": "Al-Fikr al-Falsafi",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما المرتبة الثالثة من مراتب تفكير البشر التي يصبح فيها الإنسان فيلسوفًا بالمعنى الدقيق؟",
+          "options": [
+            "الفلسفة الخاصة",
+            "التأصيل النظري للمبادئ والمعتقدات",
+            "تدبير المشاكل اليومية",
+            "الفكر العادي"
+          ],
+          "answer": "1",
+          "explanation": "Tingkatan ketiga adalah penalaran teoretis atas prinsip-prinsip hidup; dua sebelumnya adalah pikiran biasa dan falsafah khasshah. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "بم يتميز الفيلسوف بالمعنى الاصطلاحي عن الإنسان العادي؟",
+          "options": [
+            "يفتقد الروح النقدية، والعادي يتمتع بها",
+            "ضيق الأفق، والعادي واسع الأفق",
+            "أبحاثه كلية منظمة خاضعة لمبادئ، والعادي جزئي متناثر",
+            "أبحاثه جزئية، والعادي كلية"
+          ],
+          "answer": "2",
+          "explanation": "Filsuf berpikir kulli, teratur, kritis, dan luas wawasan; orang biasa berhenti pada yang juz'i dan tampak. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "مثال العميان والفيل في الكتاب يوضح:",
+          "options": [
+            "أن المعرفة مستحيلة",
+            "أن التجريد غير ممكن",
+            "أن الفلسفة لا تحتاج إلى عقل",
+            "سبب اختلاف الفلاسفة: تعدد جوانب المشكلة واختلاف العصور والبيئة"
+          ],
+          "answer": "3",
+          "explanation": "Perbedaan mazhab antara lain karena masalah filsafat banyak sisinya serta perbedaan zaman dan lingkungan. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "ما التجريد في سمات التفكير الفلسفي؟",
+          "options": [
+            "تجريد الأشياء عن مادتها للوصول إلى الصور الذهنية المجردة",
+            "التحرر من كل ضابط ومنهج",
+            "الابتعاد عن المجتمع نهائيًا",
+            "رفض كل معرفة حسية"
+          ],
+          "answer": "0",
+          "explanation": "Tajrid adalah melepaskan sesuatu dari materinya untuk mencapai gambaran mental yang abstrak. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "ما المقصود بالابتعاد المؤقت عن أمور الحياة اليومية عند الفيلسوف؟",
+          "options": [
+            "انعزال حقيقي في برج عاجي",
+            "خلوة فكرية يتجرد فيها النظر، ثم يرجع إلى الواقع ليبني وجهة نظره",
+            "ترك المجتمع وعدم الإصلاح",
+            "الانشغال بالمشاكل اليومية فقط"
+          ],
+          "answer": "1",
+          "explanation": "Filsafat bergerak dua arah: menyendiri untuk merenung, lalu keluar ke realitas untuk memperbaiki. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "قال الغزالي: «الشكوك هي الموصلة إلى الحقائق»، فشك الفيلسوف:",
+          "options": [
+            "تقليد أعمى",
+            "شك مذهبي ينكر المعرفة",
+            "شك منهجي وتعليق مؤقت للحكم",
+            "رفض نهائي للحقيقة"
+          ],
+          "answer": "2",
+          "explanation": "Keraguan filsuf bersifat manhaji, jalan menuju keyakinan, bukan mazhab penolak pengetahuan. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "بم تختلف دهشة الفيلسوف عن دهشة غيره؟",
+          "options": [
+            "تنتهي دائمًا إلى إنكار المعرفة",
+            "موضوعها جزئي محدود",
+            "لا علاقة لها بالتفلسف",
+            "لها طابع كلي، فموضوعها الوجود كله"
+          ],
+          "answer": "3",
+          "explanation": "Keheranan filosofis bersifat menyeluruh karena objeknya adalah wujud secara keseluruhan. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "مبحث القيم أو الأكسيولوجيا يختص بـ:",
+          "options": [
+            "المثل العليا: الحق والخير والجمال",
+            "إمكان المعرفة وحدودها",
+            "فكرة العدالة فقط",
+            "طبيعة الوجود المطلق"
+          ],
+          "answer": "0",
+          "explanation": "Aksiologi membahas nilai tertinggi: al-haqq, al-khayr, dan al-jamal. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما «الفلسفة الخاصة»؟",
+          "answer": "مجموعة المبادئ والمعتقدات التي ينظر منها الفرد إلى الحياة والأشياء قبل التأصيل النظري لها.",
+          "explanation": "Ini tingkatan kedua berpikir manusia, sebelum menjadi filsuf dalam arti teknis. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "فرّق بين الأنطولوجيا والإبستمولوجيا.",
+          "answer": "الأنطولوجيا مبحث الوجود وطبيعته على الإطلاق، والإبستمولوجيا مبحث المعرفة: إمكانها ووسائلها وصوابها وخطئها وحدودها.",
+          "explanation": "Keduanya bersama aksiologi adalah tiga mabahits utama filsafat. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر ثلاثًا من سمات موقف الفيلسوف.",
+          "answer": "القلق والحرية والدهشة، وكثرة التساؤل، والتسامح وسعة الصدر، والمثابرة، وعدم أسر العواطف له.",
+          "explanation": "Sikap filsuf juga tidak jumud dan berpikir tenang seimbang. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما فلسفة التاريخ بوصفها مبحثًا فرعيًا؟",
+          "answer": "المبحث الذي يعنى بتفسير مجرى التاريخ موحدًا في كل.",
+          "explanation": "Cabang lain misalnya filsafat hukum tentang keadilan dan filsafat agama. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "قال أرسطو: كل الناس يتوقون بطبعهم إلى ____.",
+          "answer": "المعرفة",
+          "explanation": "Akal manusia secara fitrah terdorong berpikir dan mengetahui. (Kitab hlm. 34–63 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "العلوم المعيارية ثلاثة: المنطق للحق، والأخلاق للخير، و____ للجمال.",
+          "answer": "علم الجمال",
+          "explanation": "Ketiganya meneliti apa yang seharusnya, di bawah mabahits al-qiyam. (Kitab hlm. 34–63 تقريبًا)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah ats-Tsalitsah",
+      "judul": "Nasy'at al-Falsafah",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "من أول من قال إن الفلسفة نشأت في بلاد اليونان، وعلى يد من؟",
+          "options": [
+            "أفلاطون، على يد سقراط",
+            "أرسطو، وبذورها على يد طاليس الملطي",
+            "الفارابي، على يد فيثاغورس",
+            "ابن خلدون، على يد ديموقريطس"
+          ],
+          "answer": "1",
+          "explanation": "Aristoteles menyebut benihnya tumbuh lewat Thales dari Miletus pada paruh pertama abad ke-6 SM. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "أيّ مما يأتي من أدلة القائلين بنشأة الفلسفة في اليونان؟",
+          "options": [
+            "أن نصوص الأهرام دلت على فكر شرقي عميق",
+            "أن فلاسفة اليونان زاروا مصر",
+            "أنهم أول من أنشأوا علم المنطق ومدارس لتدريس الفلسفة",
+            "أن الرياضيات نشأت في مصر"
+          ],
+          "answer": "2",
+          "explanation": "Di antara sepuluh dalil mereka: kata falsafah Yunani, Thales filsuf pertama, kebebasan kritik, logika, dan sekolah filsafat. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "نظرية إرنست رينان التي تأثر بها أنصار النشأة اليونانية تقسم الشعوب إلى:",
+          "options": [
+            "يونانية ومصرية فقط",
+            "قديمة وحديثة",
+            "شرقية وغربية بالتساوي",
+            "آرية ذكية وسامية دونها"
+          ],
+          "answer": "3",
+          "explanation": "Teori pembagian ras itu dikritik; berpikir filosofis adalah hak manusia tanpa kaitan garis lintang, ras, agama, atau warna. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "أين نشأت الرياضيات من حساب وهندسة بحسب مناقشة الأدلة؟",
+          "options": [
+            "في مصر",
+            "في روما",
+            "في اليونان",
+            "في فارس"
+          ],
+          "answer": "0",
+          "explanation": "Pengkritik dalil Yunani menunjuk lahirnya matematika di Mesir dan pengaruh seni Mesir kuno pada seni Yunani. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "الثنائية الفارسية ظهر أثرها عند اليونان في:",
+          "options": [
+            "ماء طاليس وهواء أنكسمانس",
+            "النار المقدسة عند هيراقليطس وثنائية أفلاطون",
+            "ذرة ديموقريطس فقط",
+            "فضيلة سقراط"
+          ],
+          "answer": "1",
+          "explanation": "Gagasan api suci Heraclitus dan dualisme Plato disebut menyusup dari Persia. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "من فلاسفة اليونان الذين زاروا مصر وتلقوا العلم في معاهدها:",
+          "options": [
+            "سقراط والسوفسطائيون",
+            "طاليس وحده دون غيره",
+            "فيثاغورس وديموقريطس وأفلاطون",
+            "أرسطو وأبيقور فقط"
+          ],
+          "answer": "2",
+          "explanation": "Kunjungan mereka menunjukkan Yunani tidak mulai dari kekosongan. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "من الوثائق الدالة على عمق الفكر الشرقي القديم:",
+          "options": [
+            "مقالة في العقل البشري للوك",
+            "المدينة المثالية لأفلاطون",
+            "رسالة الحدود للكندي",
+            "نصوص الأهرام ونصوص التوابيت وكتاب الموتى"
+          ],
+          "answer": "3",
+          "explanation": "Dokumen Mesir kuno itu menunjukkan pemikiran mendalam tentang Tuhan, alam, manusia, dan nasib akhir. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "قال الفارابي في تسلسل انتقال العلم إنه كان في:",
+          "options": [
+            "الكلدانيين ثم أهل مصر ثم اليونانيين ثم السريانيين ثم العرب",
+            "العرب ثم السريانيين ثم اليونانيين",
+            "مصر ثم العرب ثم اليونانيين",
+            "اليونانيين ثم الكلدانيين ثم مصر"
+          ],
+          "answer": "0",
+          "explanation": "Urutan perpindahan ilmu itu menjadi saksi akar Timur filsafat. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "ما الحكم الراجح في نشأة الفلسفة؟",
+          "options": [
+            "نشأت في الشرق ولم يضف اليونان شيئًا",
+            "جذورها في الشرق، ولليونان فضل تهذيبها من الأساطير وتنظيمها عقليًا",
+            "لا يمكن الحكم عليها أصلًا",
+            "نشأت في اليونان بلا جذور شرقية"
+          ],
+          "answer": "1",
+          "explanation": "Jika dimaksud kajian rasional bebas teratur, ia lahir di Yunani; jika segala kajian rasional, ia lahir di Timur. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ماذا قال سارتون عن أبوي الفلسفة اليونانية؟",
+          "answer": "الأب هو التراث المصري القديم، والأم هي ذخيرة ما بين النهرين.",
+          "explanation": "Sarton termasuk pendukung asal Timur, bersama Will Durant dan Masson-Oursel. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "لماذا لم تحظ الفلسفة الشرقية بما حظيت به اليونانية من انتشار؟",
+          "answer": "لأن اليونان هذبوها من الأساطير وحرروا الفكر من الديانات الشعبية ونظموه على أسس عقلية.",
+          "explanation": "Timur lebih dahulu berfilsafat, Yunani unggul dalam penertiban dan pembuktian rasional. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما وجه تشبيه نشأة الفلسفة بوضع أرسطو علم المنطق؟",
+          "answer": "كما أن وضع أرسطو المنطق لا ينفي استعمال سابقيه له، فنشأة الفلسفة بمعناها الخاص في اليونان لا تنفي سبق الشرق إلى التفكير الفلسفي بمعناه العام.",
+          "explanation": "Aristoteles mengumpulkan dan menertibkan logika menjadi ilmu tersendiri. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "بين قول طاليس إن أصل الكون ____ وأنشودة الخلق عند الكلدانيين شبه كبير.",
+          "answer": "الماء",
+          "explanation": "Kemiripan itu termasuk dalil asal Timur. (Kitab hlm. 64–84 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "قال الغزالي إن الفلاسفة أخذوا قواعد السياسة من ____ المنزلة على الأنبياء.",
+          "answer": "كتب الله",
+          "explanation": "Al-Ghazali dan al-Qifthi termasuk Muslim pendukung asal Timur. (Kitab hlm. 64–84 تقريبًا)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah ar-Rabi'ah",
+      "judul": "Fa'idah wa Wazhifah al-Fikr al-Falsafi",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما الاعتراض الرابع الموجه ضد الفلسفة؟",
+          "options": [
+            "أنها لا فائدة منها",
+            "أنها صعبة الفهم",
+            "أنها تدعي قطعية أفكارها وتتسم بالدوجماطيقية",
+            "أنها خطر على الدين"
+          ],
+          "answer": "2",
+          "explanation": "Keberatan keempat (hlm. 91–92) adalah klaim kepastian dan dogmatisme. (Kitab hlm. 91–93)"
+        },
+        {
+          "type": "pg",
+          "question": "ما رد الكتاب على اعتراض الدوجماطيقية؟",
+          "options": [
+            "لا رد على هذا الاعتراض",
+            "العلم أيضًا قطعي فلا فرق",
+            "الفلسفة يجب أن تكون قطعية دائمًا",
+            "القطعية عيب بعض المذاهب، والفلسفة الصحيحة فروض قابلة للنقد والتصحيح"
+          ],
+          "answer": "3",
+          "explanation": "William James dikutip: filsafat yang benar mengakhiri dogmatisme dan menjadi filsafat hipotesis seperti ilmu empiris. (Kitab hlm. 91–92)"
+        },
+        {
+          "type": "pg",
+          "question": "ما الاعتراض الخامس على الفلسفة؟",
+          "options": [
+            "أنها تعيش في عالم المجردات مبتعدة عن الحياة الواقعية",
+            "أن مذاهبها متضاربة",
+            "أنها تعالج مشكلات ميتافيزيقية",
+            "أن ألفاظها غامضة"
+          ],
+          "answer": "0",
+          "explanation": "Keberatan kelima (hlm. 92–93) menuduh filsafat melayang di alam abstrak. (Kitab hlm. 92–93)"
+        },
+        {
+          "type": "pg",
+          "question": "التفلسف عند الرد على الاعتراض الخامس يقتضي حركتين:",
+          "options": [
+            "انعزالًا دائمًا ثم نسيان الواقع",
+            "رجوع الفكر إلى نفسه في خلوة عقلية، ثم خروجه إلى الواقع ليفهمه",
+            "رفض التجريد ورفض الواقع معًا",
+            "الاكتفاء بتأمل الأنا"
+          ],
+          "answer": "1",
+          "explanation": "Tajrid adalah sarana memahami realitas, bukan lari darinya. (Kitab hlm. 92–93)"
+        },
+        {
+          "type": "pg",
+          "question": "قال برتراند رسل إن الفلاسفة:",
+          "options": [
+            "لا يؤثرون في أحد",
+            "لا علاقة لهم بالمجتمع",
+            "أسباب ونتائج معًا: نتائج ظروف عصرهم وأسباب عقائد العصور التالية",
+            "منعزلون عن السياسة والنظم الاجتماعية"
+          ],
+          "answer": "2",
+          "explanation": "Kutipan Russell menegaskan kaitan filsuf dengan realitas sosialnya. (Kitab hlm. 92–93)"
+        },
+        {
+          "type": "pg",
+          "question": "الرد على اعتراض «لا فائدة من الفلسفة» أن ميدانها:",
+          "options": [
+            "تاريخ الفكر فقط",
+            "لا ميدان لها",
+            "تغيير العالم بالتجربة فقط",
+            "تحليل كوامن النفس وأسس الاعتقادات وضوابط التفكير وتساؤلات الكون والإنسان"
+          ],
+          "answer": "3",
+          "explanation": "Membandingkan capaian ilmu empiris dan filsafat secara langsung adalah perbandingan yang zalim. (Kitab, kerangka hlm. 86)"
+        },
+        {
+          "type": "pg",
+          "question": "الرد على اعتراض تضارب المذاهب الفلسفية أن تعددها:",
+          "options": [
+            "تعدد وتنوع، فكل مذهب يلمس جزءًا من الحقيقة",
+            "دليل بطلان الفلسفة كلها",
+            "لا يوجد في النظريات العلمية",
+            "صراع يقضي فيه مذهب على آخر"
+          ],
+          "answer": "0",
+          "explanation": "Filsafat Aristoteles tidak menghapus Plato; perbedaan mazhab adalah ciri pemikiran manusia. (Kitab, kerangka hlm. 86)"
+        },
+        {
+          "type": "pg",
+          "question": "قال بيكون في الرد على اتهام الفلسفة بخطرها على الدين:",
+          "options": [
+            "العلم وحده قرين الإلحاد",
+            "القليل من الفلسفة يميل بالعقل إلى الإلحاد، والتعمق فيها ينتهي بالعقول إلى الإيمان",
+            "الفلسفة والدين لا يلتقيان أبدًا",
+            "كل فيلسوف ملحد"
+          ],
+          "answer": "1",
+          "explanation": "Tidak ada kelaziman antara filsafat dan ilhad; akal dan wahyu dari sumber yang sama. (Kitab, kerangka hlm. 86)"
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر ثلاثًا من وظائف الفلسفة.",
+          "answer": "وضع الأفكار موضع الاختبار والنقد، وتحليلها بدقة، وإيجاد مركّب للمعارف وصورة شاملة للكون، وإثارة التساؤلات حول ماهية الأشياء.",
+          "explanation": "Filsafat juga punya fungsi sosial di balik revolusi-revolusi besar. (Kitab, kerangka hlm. 86)"
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر ثلاثًا من أوجه أهمية الفلسفة في حياة الإنسان.",
+          "answer": "إيقاظ العقل وتنشيط التفكير، وتحريره من القيود والسلطة، والقدرة على نقد الواقع، وتوضيح القيم والمثل، ودعم الإيمان بالله واليوم الآخر.",
+          "explanation": "Juga membantu memahami ruh zaman dan merumuskan hidup bahagia. (Kitab, kerangka hlm. 86)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما رد الكتاب على اعتراض المشكلات الميتافيزيقية؟",
+          "answer": "هذه المشكلات ملحة على الإنسان والعلم يعجز عن معالجتها بوسائله، فميدانها الفلسفة؛ قال رسل إن عملها أن تعلمنا كيف نحيا وإن لم نكن موقنين دون شلل التردد.",
+          "explanation": "Filsafat memberi ketenangan meski bukan keyakinan ilmiah. (Kitab, kerangka hlm. 86)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما الرد على اعتراض صعوبة الفلسفة وغموض ألفاظها؟",
+          "answer": "أنها إفرازات عقلية خالصة يصعب التعبير عنها بلغة سهلة، وكأي علم لها مصطلحاتها وخلفياتها الثقافية التي يجب الإلمام بها.",
+          "explanation": "Kesulitan di awal diatasi dengan ketekunan membaca. (Kitab, kerangka hlm. 86)"
+        },
+        {
+          "type": "isian",
+          "question": "إن القليل من الفلسفة يميل بعقل الإنسان إلى الإلحاد، ولكن ____ فيها ينتهي بالعقول إلى الإيمان.",
+          "answer": "التعمق",
+          "explanation": "Kutipan Bacon dalam bantahan keberatan ketujuh. (Kitab, kerangka hlm. 86)"
+        },
+        {
+          "type": "isian",
+          "question": "للفلسفة وظيفة اجتماعية، فما من ثورة اجتماعية أو دينية أو سياسية إلا وكان وراءها ____.",
+          "answer": "فلسفة",
+          "explanation": "Termasuk fungsi filsafat dalam kerangka hlm. 86. (Kitab, kerangka hlm. 86)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah as-Sadisah",
+      "judul": "'Alaqah al-Falsafah bi al-'Ilm",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "المقصود بالفلسفة في قضية علاقتها بالعلم:",
+          "options": [
+            "بحث لغة العلوم فقط",
+            "العلوم الجزئية الواقعية",
+            "العلم الذي يتناول الوجود العام والمبادئ العامة والعلل الأولى",
+            "علم النفس وحده"
+          ],
+          "answer": "2",
+          "explanation": "Filsafat mengkaji yang kulli dan ma'qulat dengan istinbath aqli. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "المقصود بالعلم هنا:",
+          "options": [
+            "الميتافيزيقا",
+            "الحكمة العملية",
+            "التأمل العقلي المجرد",
+            "العلوم الجزئية الواقعية المعتمدة على الملاحظة والتجربة"
+          ],
+          "answer": "3",
+          "explanation": "Ilmu partikular mengkaji materi dan juz'iyat dengan observasi dan eksperimen. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "ماذا كتب أفلاطون على باب أكاديميته؟",
+          "options": [
+            "من لم يكن مهندسًا فلا يدخل علينا",
+            "الحكمة ضالة المؤمن",
+            "كل الناس يتوقون إلى المعرفة",
+            "لا يدخل علينا إلا فيلسوف"
+          ],
+          "answer": "0",
+          "explanation": "Plato menganggap matematika dasar berfilsafat; di Yunani filsuf sekaligus ilmuwan. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "كانت الفلسفة عند اليونان تسمى:",
+          "options": [
+            "خادمة الدين",
+            "أم العارف أو ملكة العلوم",
+            "علمًا جزئيًا",
+            "فن الخطابة"
+          ],
+          "answer": "1",
+          "explanation": "Filsafat saat itu sinonim seluruh pengetahuan manusia. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "أول العلوم انفصالًا عن الفلسفة وعلى يد من؟",
+          "options": [
+            "علم الفلك على يد طاليس",
+            "علم النفس على يد ديكارت",
+            "علم الطبيعة على يد إسحاق نيوتن أواخر القرن السابع عشر",
+            "علم الاجتماع على يد روجر بيكون"
+          ],
+          "answer": "2",
+          "explanation": "Setelah fisika, menyusul psikologi dan sosiologi. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "شبّه ديكارت الفلسفة بشجرة:",
+          "options": [
+            "جذورها المنطق وفروعها الأخلاق فقط",
+            "لا جذور لها",
+            "جذورها الفيزيقا وجذعها الميتافيزيقا",
+            "جذورها الميتافيزيقا وجذعها الفيزيقا وفروعها جميع العلوم"
+          ],
+          "answer": "3",
+          "explanation": "Ilmu-ilmu adalah cabang dari satu pokok filosofis. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "لماذا لا يستغني العلم عن الفلسفة؟",
+          "options": [
+            "لأنها تكشف طبيعة العقل والمعاني الأولية كالمادة والقانون والعلة وتقدم المناهج",
+            "لأنها تبحث في قطاع واحد من الوجود",
+            "لأن نتائجها جزئية تجريبية",
+            "لأنها تقدم له التجارب المعملية"
+          ],
+          "answer": "0",
+          "explanation": "Filsafat mengungkap alat akal, makna-makna awal, dan metode bagi tiap ilmu. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "من أوجه التشابه بين الفلسفة والعلم:",
+          "options": [
+            "كلاهما نتائجه جزئية",
+            "كلاهما يحتاج تنظيم الفكر وحرية عقلية وهدفهما الوصول إلى الحقيقة",
+            "كلاهما منهجه التجربة فقط",
+            "كلاهما موضوعه قطاع معين"
+          ],
+          "answer": "1",
+          "explanation": "Keduanya aktivitas akal yang teratur dan bebas yang mencari kebenaran. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "يختلف العلم عن الفلسفة في المنهج والنتائج بأن:",
+          "options": [
+            "منهجه الاستنباط العقلي المحض",
+            "منهجه التأمل ونتائجه كلية",
+            "منهجه الاستقراء والملاحظة والتجربة ونتائجه جزئية تجريبية",
+            "لا منهج له"
+          ],
+          "answer": "2",
+          "explanation": "Filsafat bermetode ta'ammul aqli dan hasilnya kulli aqli. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "أكمل معنى قولهم: الفلسفة بدون العلوم خاوية، والعلوم بدون الفلسفة عمياء.",
+          "answer": "علاقتهما تكامل: الفلسفة تحتاج نتائج العلوم حتى لا تكون تأملًا خاويًا، والعلوم تحتاج مبادئ الفلسفة ومناهجها.",
+          "explanation": "Tidak benar filsafat mulai di tempat ilmu berakhir; titik mulai keduanya berbeda. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "فرّق بين الفلسفة والعلم من جهة الكيفية والكمية.",
+          "answer": "الفلسفة تحرص على الاحتفاظ بالخصائص الكيفية للظواهر، والعلم ينزع إلى تحويلها إلى مقادير كمية.",
+          "explanation": "Ini salah satu ciri pembeda keduanya. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "فرّق بينهما من جهة العلل.",
+          "answer": "العلم يهدف إلى الكشف عن العلل القريبة المباشرة، والفلسفة إلى الكشف عن العلل البعيدة للظواهر.",
+          "explanation": "Filsafat juga menggambarkan hubungan manusia dengan alam. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "أول العلوم انفصالًا عن الفلسفة علم ____ على يد إسحاق نيوتن.",
+          "answer": "الطبيعة",
+          "explanation": "Terjadi pada akhir abad ke-17. (Kitab hlm. 128–141 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "يبدأ الفيلسوف بالنظر إلى الكون نظرة ____، ويبدأ العالم بتخصيص شريحة منه.",
+          "answer": "كلية",
+          "explanation": "Titik mulai filsafat mandiri, bukan lanjutan ilmu. (Kitab hlm. 128–141 تقريبًا)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah as-Sabi'ah",
+      "judul": "'Alaqah al-Falsafah bi ad-Din",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ارتباط الفلسفة بالدين عند اليونانيين كان لأن:",
+          "options": [
+            "كانت صارت إلى الفصل التام",
+            "لم توجد أساطير عندهم",
+            "الفلسفة كانت خادمة للدين",
+            "الأساطير الدينية مهدت لنشأة التفكير الفلسفي ثم انتقد الفلاسفة الديانة الشعبية"
+          ],
+          "answer": "3",
+          "explanation": "Xenophanes mengkritik dewa-dewa buatan manusia; agama rakyat tidak menghalangi kebebasan berpikir. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "في العصور الوسطى كانت الفلسفة:",
+          "options": [
+            "خادمة للدين، واهتم الفلاسفة بالتوفيق بين العقل والنقل",
+            "منفصلة عن الدين فصلًا تامًا",
+            "محرمة على الجميع",
+            "مستقلة عن اللاهوت تمامًا"
+          ],
+          "answer": "0",
+          "explanation": "Di Islam usaha tawfiq dilakukan al-Kindi, al-Farabi, Ibnu Sina, Ibnu Bajjah, Ibnu Thufail, dan Ibnu Rusyd. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "في العصور الحديثة:",
+          "options": [
+            "عادت الفلسفة خادمة للدين",
+            "استقلت عن اللاهوت، وفصل كانت بينها وبين الدين فصلًا تامًا",
+            "ارتبطت بالأسطورة",
+            "اختفت الفلسفة"
+          ],
+          "answer": "1",
+          "explanation": "Descartes mengagungkan akal; Kant memisahkan filsafat dari agama. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "قال الفارابي في اتفاق الفلسفة والدين في الموضوع:",
+          "options": [
+            "الفلسفة تلغي الدين",
+            "الدين يلغي الفلسفة",
+            "الملة محاكية للفلسفة، وتشتملان على موضوعات بأعيانها",
+            "لا موضوع مشترك بينهما"
+          ],
+          "answer": "2",
+          "explanation": "Keduanya membahas ketuhanan, asal dan nasib manusia, kebebasan, keabadian jiwa, pahala dan siksa. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "قال ابن رشد في اتفاقهما في الغرض:",
+          "options": [
+            "غاية الدين دنيوية فقط",
+            "غاية الفلسفة الفوز برضا الله فقط",
+            "لا غاية لأحدهما",
+            "مقصود الشرع تعليم العلم الحق والعمل الحق"
+          ],
+          "answer": "3",
+          "explanation": "Keduanya bertujuan kebahagiaan manusia dunia-akhirat lewat ilmu dan amal yang benar. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "يختلف الدين عن الفلسفة من حيث المصدر بأن:",
+          "options": [
+            "مصدره الوحي الإلهي المعصوم من الخطأ، ومصدر الفلسفة العقل الإنساني",
+            "مصدرهما واحد بلا فرق",
+            "مصدره التجربة الحسية",
+            "مصدره العقل المعرض للخطأ"
+          ],
+          "answer": "0",
+          "explanation": "Perbedaan sumber ini pokok perbedaan keduanya. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "يختلفان من حيث المنهج بأن:",
+          "options": [
+            "كلاهما عقلي فقط",
+            "الفلسفة تعتمد المنهج العقلي، والدين يجمع مخاطبة العقل والقلب والوجدان",
+            "الدين عقلي فقط والفلسفة وجدانية",
+            "لا منهج لأحدهما"
+          ],
+          "answer": "1",
+          "explanation": "Agama menguasai seluruh jiwa, filsafat bekerja pada sisi akal. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "لا يحدث نزاع يضطهد فيه العقل إلا إذا اجتمع أمران:",
+          "options": [
+            "وجود أساطير ومدارس",
+            "وجود فلسفة ووجود دين",
+            "سلطة لرجال اللاهوت للاضطهاد، وعقل يجرؤ على اقتحام المنطقة المحرمة",
+            "اختلاف العصور والمذاهب"
+          ],
+          "answer": "2",
+          "explanation": "Konflik itu historis-sosial dari kekuasaan dan pelarangan, bukan esensial. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "هل ارتباط الفلسفة بالدين يعني أنهما شيء واحد؟",
+          "answer": "لا، بينهما أوجه اتفاق وكثير من أوجه الاختلاف، ولا عداء جوهري بينهما لأن العقل والوحي هبتان من مصدر واحد.",
+          "explanation": "Perbedaannya pada jalan mencapai kebenaran. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ماذا قال بيكون عن علاقة الفلسفة بالإيمان؟",
+          "answer": "إن القليل من الفلسفة يميل بعقل الإنسان إلى الإلحاد، ولكن التعمق فيها ينتهي بالعقول إلى الإيمان.",
+          "explanation": "Agama yang benar mendorong akal berfilsafat. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "فرّق بين الدين والفلسفة من جهة الثبات والتطور.",
+          "answer": "الدين حقيقة ثابتة لا تقبل التطور، والفلسفة قابلة للتطور بتطور العصور والمذاهب.",
+          "explanation": "Agama juga tujuannya praktis, filsafat teoretis. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما غاية كل من الدين والفلسفة القريبة؟",
+          "answer": "غاية الدين الفوز برضا الله في الدنيا والآخرة، وغاية الفلسفة دنيوية تهدف إلى معرفة الحق والخير.",
+          "explanation": "Meski begitu keduanya sepakat pada tujuan kebahagiaan manusia. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "قال توماس الأكويني إن العقل والوحي صدرا عن ____ واحد.",
+          "answer": "أصل",
+          "explanation": "Ini dasar tawfiq di abad pertengahan. (Kitab hlm. 142–156 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "قال ديكارت: لا نقبل شيئًا على أنه حق ما لم يظهر لنا أمام ____ أنه كذلك.",
+          "answer": "العقل",
+          "explanation": "Ini tanda kemerdekaan filsafat modern dari teologi. (Kitab hlm. 142–156 تقريبًا)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah ats-Tsaminah",
+      "judul": "Al-Islam wa al-Falsafah",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "حال العرب الفكري قبل الإسلام كما وصفها الشهرستاني:",
+          "options": [
+            "مدارس فلسفية متعددة",
+            "علم منطق مستقل",
+            "فكر فلسفي منظم كامل",
+            "نظرات متناثرة من فلتات الطبع وخطرات الفكر"
+          ],
+          "answer": "3",
+          "explanation": "Islam menjadi titik balik dari lintasan pikiran yang berserak ke gerakan intelektual teratur. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "الإنسان في نظر الإسلام:",
+          "options": [
+            "خليفة الله في الأرض مكرّم مفضّل، سُخّر له ما في السماوات والأرض",
+            "لا كرامة له ولا حرية",
+            "مقيد بالتقليد الأعمى",
+            "عبد للطبيعة والخرافة"
+          ],
+          "answer": "0",
+          "explanation": "Kemuliaan manusia melindungi kebebasan, akal, dan pikirannya. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "من صيغ إشارة القرآن إلى العقل:",
+          "options": [
+            "الدهريون",
+            "أولي الألباب وأولي الأبصار وأولي النهى",
+            "أصحاب السعير",
+            "الإمعة"
+          ],
+          "answer": "1",
+          "explanation": "Juga dengan lafaz qalb/fu'ad dan fi'il seperti ya'qilun, yatafakkarun, yatadabbarun. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "قوله تعالى حكاية عن أهل النار ﴿لَوْ كُنَّا نَسْمَعُ أَوْ نَعْقِلُ﴾ يدل على أن:",
+          "options": [
+            "السمع يغني عن العقل",
+            "التقليد واجب",
+            "عدم استخدام العقل خطيئة، والتفكير فريضة إسلامية",
+            "العقل لا مسؤولية عليه"
+          ],
+          "answer": "2",
+          "explanation": "Akal adalah amanah yang dimintai pertanggungjawaban. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "أول نقاط تمهيد الطريق أمام العقل:",
+          "options": [
+            "المسؤولية الفردية",
+            "التحرير بالتوحيد",
+            "القضاء على الخرافة",
+            "رفض التبعية الفكرية والتقليد الأعمى"
+          ],
+          "answer": "3",
+          "explanation": "Al-Qur'an mencela ucapan peniru: hasbuna ma wajadna 'alayhi aba'ana; Nabi melarang menjadi imma'ah. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "موقف النبي ﷺ من كسوف الشمس يوم موت ابنه إبراهيم يدل على:",
+          "options": [
+            "القضاء على الدجل والخرافات: الشمس والقمر آيتان لا ينكسفان لموت أحد ولا لحياته",
+            "تحريم النظر في الطبيعة",
+            "وجوب التقليد",
+            "إقرار الربط بين الكسوف وموت العظماء"
+          ],
+          "answer": "0",
+          "explanation": "Ini poin kedua pembukaan jalan bagi akal. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "المقاصد الضرورية الخمسة التي جعل الإسلام الأمن على العقل منها:",
+          "options": [
+            "الدين والمال فقط",
+            "الدين والنفس والعقل والنسل والمال",
+            "المال والجاه والسلطة والنسب والشهرة",
+            "العقل وحده"
+          ],
+          "answer": "1",
+          "explanation": "Tanggung jawab individu tegak di atas kebebasan dan keamanan akal. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "تحرير المؤمن بعقيدة التوحيد من الخوف من السلطة الدنيوية حقق للإنسان:",
+          "options": [
+            "ترك الاجتهاد",
+            "التقليد والتبعية",
+            "استقلال الإرادة واستقلال الرأي والفكر",
+            "الانعزال عن المجتمع"
+          ],
+          "answer": "2",
+          "explanation": "Ini poin keempat pembukaan jalan bagi akal. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "pg",
+          "question": "مبدأ الاجتهاد قائم على أن ختم النبوة يعني:",
+          "options": [
+            "انقطاع التفكير",
+            "تحريم استنباط الأحكام",
+            "بقاء الوصاية على العقل",
+            "رفع الوصاية عن العقل واعتماده على نفسه فيما لا نص فيه"
+          ],
+          "answer": "3",
+          "explanation": "Ijtihad adalah latihan umat berpikir rasional teratur. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما أثر مبدأ الاجتهاد في الفكر الإسلامي؟",
+          "answer": "إثراء الدراسات الفقهية ونشأة المذاهب الأربعة، وظهور علم أصول الفقه وهو فلسفة التشريع الإسلامي الذي ابتكره الإمام الشافعي.",
+          "explanation": "Mujtahid yang salah dapat satu pahala, yang benar dua pahala. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما مبدأ الوسطية في الإسلام؟",
+          "answer": "التوفيق بين مطالب الجسم والروح في تناسق، وبين العقل والدين لأنهما من مصدر واحد.",
+          "explanation": "Dalilnya antara lain: wa-btaghi fima ataka Allahu ad-dar al-akhirah wa la tansa nashibaka min ad-dunya. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما نظرة الإسلام إلى التاريخ؟",
+          "answer": "التاريخ مصدر للعبرة وقوانين الاجتماع (سنن الله)، مع التدقيق في رواية الحقائق، لا مجرد حكايات.",
+          "explanation": "Al-Qur'an banyak bercerita tentang umat terdahulu untuk diambil pelajaran. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "المجتهد إذا اجتهد فأخطأ فله أجر واحد، وإذا أصاب فله ____.",
+          "answer": "أجران",
+          "explanation": "Ini kaidah ijtihad dalam kitab. (Kitab hlm. 157–186 تقريبًا)"
+        },
+        {
+          "type": "isian",
+          "question": "قال الغزالي: العقل كالأساس والدين ك____ لا يمكن تصور أحدهما بدون الآخر.",
+          "answer": "البناء",
+          "explanation": "Yang hanya bertaklid jahil, yang hanya mengandalkan akal tertipu. (Kitab hlm. 157–186 تقريبًا)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah at-Tasi'ah",
+      "judul": "Mabhath al-Ma'rifah hatta hlm. 220",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "موقف الرجل العادي من معارفه في عرض مشكلة المعرفة:",
+          "options": [
+            "لا يدور بخلده شك في أنه يعرف ما حوله رأي العين",
+            "يبحث في إمكان المعرفة",
+            "يتبع المذهب النقدي",
+            "يشك في كل شيء"
+          ],
+          "answer": "0",
+          "explanation": "Pikiran filosofis tidak berhenti pada keyakinan yang mengakar itu. (Kitab hlm. 188–189)"
+        },
+        {
+          "type": "pg",
+          "question": "المؤسس الحقيقي لنظرية المعرفة وكتابه:",
+          "options": [
+            "ديكارت، التأملات",
+            "جون لوك، مقالة في العقل البشري",
+            "كانت، نقد العقل الخالص",
+            "هيوم، الطبيعة البشرية"
+          ],
+          "answer": "1",
+          "explanation": "Locke meletakkan kajian ini sebagai ilmu tersendiri. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "pg",
+          "question": "النقاط الرئيسية الثلاث في مبحث المعرفة:",
+          "options": [
+            "الحس والعقل والحدس فقط",
+            "الوجود والقيم والتاريخ",
+            "إمكان المعرفة وطبيعتها ومصادرها وأدواتها",
+            "الشك واليقين والدين"
+          ],
+          "answer": "2",
+          "explanation": "Kajian dimulai dari imkan al-ma'rifah karena ia fondasinya. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "pg",
+          "question": "الاتجاهان الرئيسيان في إمكان المعرفة وبينهما المذهب النقدي:",
+          "options": [
+            "العقلي والحسي",
+            "العندية والعنادية",
+            "الواقعي والمثالي",
+            "مذهب الشك ومذهب اليقين"
+          ],
+          "answer": "3",
+          "explanation": "Penolak kemungkinan pengetahuan disebut syukkak, pendukungnya i'tiqadiyyun. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "pg",
+          "question": "قضايا جورجياس الثلاث في كتابه «اللاوجود»:",
+          "options": [
+            "لا يوجد شيء، وإذا وجد فالإنسان قاصر عن إدراكه، وإذا أدركه فلن يبلغه لغيره",
+            "الإنسان مقياس كل شيء",
+            "الشك طريق اليقين",
+            "يوجد شيء، ونعرفه، ونبلغه"
+          ],
+          "answer": "0",
+          "explanation": "Gorgias mewakili al-'inadiyah di antara kelompok skeptis. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "pg",
+          "question": "الشك الكلي في الحقيقة هو:",
+          "options": [
+            "إنكار كل صورة من صور المعرفة",
+            "إنكار الحقيقة ذاتها لا إمكان معرفتها فحسب",
+            "إنكار قواعد الاستنباط",
+            "شك في الأخلاق فقط"
+          ],
+          "answer": "1",
+          "explanation": "Bedakan dengan syakk kulli ma'rifi dan syakk manthiqi kulli. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "pg",
+          "question": "العندية من الشكاك يمثلهم بروتاجوراس القائل:",
+          "options": [
+            "لا حكيم إلا الله",
+            "لا يوجد شيء",
+            "الإنسان مقياس كل شيء",
+            "الشكوك موصلة إلى الحقائق"
+          ],
+          "answer": "2",
+          "explanation": "Al-'indiyah berbeda dari al-'inadiyah (Gorgias) dan al-la-adriyyun (Pyrrho). (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "pg",
+          "question": "أقوى نقض لمذهب الشك أن يقال للشاك: هل أنت على يقين من قضيتك؟ فإن قال نعم:",
+          "options": [
+            "سقط اليقين",
+            "لا نتيجة",
+            "ثبت الشك",
+            "هناك شيء يقيني فمعرفته ممكنة وبطل ادعاء استحالة المعرفة"
+          ],
+          "answer": "3",
+          "explanation": "Jika menjawab tidak, dakwaannya gugur sendiri; skeptisisme mazhabi kontradiktif. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما الشك المنهجي أو الفلسفي؟",
+          "answer": "شك مؤقت لا ينكر الحقيقة ولا قدرة الإنسان على المعرفة، بل هو وسيلة للوصول إلى اليقين، عند الغزالي وديكارت.",
+          "explanation": "Descartes: manusia perlu sekali dalam hidup meragukan segalanya sebisa mungkin. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما مذهب اليقين الاعتقادي، ولماذا وُصف بالدوجماطيقي؟",
+          "answer": "القول بقدرة الإنسان بلا حدود على معارف يقينية؛ وهو دوجماطيقي لأن أصحابه لم يختبروا مصدر المعرفة الذي اعتمدوه نفسه.",
+          "explanation": "Pendukungnya rasionalis (akal satu-satunya sumber) dan empiris (indra satu-satunya sumber). (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "flashcard",
+          "question": "ما المذهب النقدي عند كانت؟",
+          "answer": "موقف وسط: المعرفة مادتها من الإحساس وصورتها من قوالب أو مقولات مفطورة في العقل تصوغ الإحساسات المبعثرة.",
+          "explanation": "Kant pertama membantah dogmatisme dengan mengkritik akal dan batasnya. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر مثالين على انهيار الواقعية الساذجة أمام العلم.",
+          "answer": "الشمس والقمر يبدوان قرصين صغيرين وحقيقتهما غير ذلك؛ والمنضدة تبدو صلبة وهي طاقات كهربية من إلكترونات وبروتونات؛ والألوان تنشأ في العين من موجات ضوئية.",
+          "explanation": "Realisme naif menganggap pengetahuan salinan persis hakikat benda. (Kitab sampai hlm. 220)"
+        },
+        {
+          "type": "isian",
+          "question": "اللاأدريون هم أصحاب ____ أهل الشك المحض.",
+          "answer": "بيرون",
+          "explanation": "Tiga kelompok skeptis menurut penulis Arab: 'indiyah, 'inadiyah, la-adriyyun. (Kitab, mabhath al-ma'rifah)"
+        },
+        {
+          "type": "isian",
+          "question": "في الواقعية النقدية، ما تدركه الحواس من كيفيات هو من عمل ____.",
+          "answer": "الذهن",
+          "explanation": "Hakikat benda diindra tetapi harus dikritik dengan hukum ilmu alam. (Kitab hlm. 220)"
+        }
+      ]
+    },
+    {
+      "bab": "Mushthalahat",
+      "judul": "Qa'imah Mushthalahat wa Ta'rifat li al-Hifzh",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "«الفيلسوف» في قائمة المصطلحات هو:",
+          "options": [
+            "المؤثِر للحكمة الذي يطلب المعرفة لذاتها",
+            "المعلّم مقابل أجر",
+            "الخطيب المفوه",
+            "الحكيم المالك للحكمة كاملة"
+          ],
+          "answer": "0",
+          "explanation": "Filsuf adalah pencinta hikmah, bukan pemiliknya secara sempurna."
+        },
+        {
+          "type": "pg",
+          "question": "«السوفسطائي» هو:",
+          "options": [
+            "من يطلب المعرفة لذاتها",
+            "من يجعل الجدل وسيلة للغلبة على الخصم بالحق أو الباطل ويعلّم مقابل أجر",
+            "من يبحث في الوجود بما هو موجود",
+            "من ينكر الحقيقة ذاتها"
+          ],
+          "answer": "1",
+          "explanation": "Definisi ini dari daftar istilah untuk dihafal."
+        },
+        {
+          "type": "pg",
+          "question": "«الفلسفة الأولى / العلم الإلهي» عند أرسطو:",
+          "options": [
+            "فن الفضيلة",
+            "علم الإنسان",
+            "العلم بالوجود من حيث هو موجود",
+            "علم لغة العلوم"
+          ],
+          "answer": "2",
+          "explanation": "Ini definisi Aristoteles dalam daftar istilah."
+        },
+        {
+          "type": "pg",
+          "question": "«الفلسفة الخاصة» هي:",
+          "options": [
+            "فلسفة الملوك",
+            "مذهب الشك",
+            "علم القيم",
+            "مبادئ الفرد ومعتقداته التي ينظر منها إلى الحياة قبل التأصيل النظري"
+          ],
+          "answer": "3",
+          "explanation": "Ini tingkatan kedua berpikir manusia."
+        },
+        {
+          "type": "pg",
+          "question": "«التجريد» هو:",
+          "options": [
+            "تجريد الأشياء عن مادتها للوصول إلى الصور الذهنية المجردة",
+            "إنكار المعرفة",
+            "ادعاء القطعية",
+            "الانعزال عن المجتمع"
+          ],
+          "answer": "0",
+          "explanation": "Tajrid termasuk ciri berpikir filosofis."
+        },
+        {
+          "type": "pg",
+          "question": "«الدهشة الفلسفية» هي:",
+          "options": [
+            "دهشة جزئية عابرة",
+            "دهشة كلية موضوعها الوجود كله",
+            "خوف من المجهول فقط",
+            "شك مذهبي"
+          ],
+          "answer": "1",
+          "explanation": "Keheranan ini salah satu faktor lahirnya tafalsuf."
+        },
+        {
+          "type": "pg",
+          "question": "«الأنطولوجيا» هي:",
+          "options": [
+            "مبحث المعرفة",
+            "مبحث القيم",
+            "مبحث الوجود وطبيعته على الإطلاق",
+            "فلسفة التاريخ"
+          ],
+          "answer": "2",
+          "explanation": "Ontologi mengkaji prinsip umum wujud mutlak."
+        },
+        {
+          "type": "pg",
+          "question": "«الأكسيولوجيا» هي:",
+          "options": [
+            "مبحث الوجود",
+            "نظرية المعرفة الضيقة",
+            "الشك الكلي",
+            "مبحث القيم المطلقة: الحق والخير والجمال"
+          ],
+          "answer": "3",
+          "explanation": "Aksiologi adalah mabahits al-qiyam."
+        },
+        {
+          "type": "pg",
+          "question": "«الدوجماطيقية» هي:",
+          "options": [
+            "ادعاء قطعية الأفكار وعصمة المذهب والاكتفاء بالعقل دون نقد",
+            "محبة الحكمة",
+            "التوفيق بين العقل والدين",
+            "الشك المنهجي"
+          ],
+          "answer": "0",
+          "explanation": "Kant memakai istilah ini untuk cara yang cukup dengan akal tanpa kritik."
+        },
+        {
+          "type": "flashcard",
+          "question": "عرّف «الملة» عند الفارابي.",
+          "answer": "الملة محاكية للفلسفة، وتشتملان على موضوعات بأعيانها.",
+          "explanation": "Ini dalil kesepakatan filsafat dan agama dalam topik."
+        },
+        {
+          "type": "flashcard",
+          "question": "عرّف «الاجتهاد».",
+          "answer": "الاعتماد على الفكر في استنباط الأحكام الشرعية فيما لا نص فيه.",
+          "explanation": "Ijtihad lahir dari pengangkatan perwalian atas akal setelah khatm an-nubuwwah."
+        },
+        {
+          "type": "flashcard",
+          "question": "عرّف «نظرية المعرفة» بالمعنى الضيق.",
+          "answer": "العلم الذي يبحث في ماهية المعرفة ومبادئها وأصولها ومنابعها وشروطها ونطاقها وحدودها.",
+          "explanation": "Makna luasnya mencakup logika, psikologi, sosiologi, sejarah, dan metafisika pengetahuan."
+        },
+        {
+          "type": "isian",
+          "question": "«الشك المنهجي» شك مؤقت وسيلة للوصول إلى ____، عند الغزالي وديكارت.",
+          "answer": "اليقين",
+          "explanation": "Berbeda dari syakk mazhabi yang menolak pengetahuan."
+        },
+        {
+          "type": "isian",
+          "question": "«الواقعية النقدية»: الحس يدرك حقائق الأشياء مع إخضاعها للنقد في ضوء قوانين ____.",
+          "answer": "العلوم الطبيعية",
+          "explanation": "Kualitas yang diindra adalah kerja dzihn. (Kitab hlm. 220)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1141 @@
+{
+ "kitabName": "✍️ Latihan — Khithabah",
+ "darsList": [
+  {
+   "bab": "Al-Madkhal",
+   "judul": "Mafhum al-Khithabah, Ahdafnya, dan Manzilatnya (hal. 13–43)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "ما أركان الخطابة الثلاثة؟",
+     "options": [
+      "الموضوع والأسلوب والخاتمة",
+      "الإقناع والاستمالة والإلقاء",
+      "الخطيب والخطبة والجمهور",
+      "اللغة والبلاغة والصوت"
+     ],
+     "answer": "2",
+     "explanation": "Tiga rukun: al-khathib, al-khuthbah, dan al-jumhur (mukhathabun). Tanpa salah satunya khithabah tidak terwujud. (hal. 13–17)"
+    },
+    {
+     "type": "pg",
+     "question": "ما التعريف الأوضح للخطابة عند الدكتور عبد الجليل شلبي؟",
+     "options": [
+      "فن مخاطبة الجماهير بطريقة إلقائية تشتمل على الإقناع والاستمالة",
+      "فن الكلام",
+      "فن الاستمالة",
+      "حدة التصور وقوة التصوير"
+     ],
+     "answer": "0",
+     "explanation": "Definisi Syalabi itulah yang dinilai kitab paling jelas; tiga pilihan lain definisi yang kurang lengkap. (hal. 18–26)"
+    },
+    {
+     "type": "pg",
+     "question": "الخِطبة بكسر الخاء معناها:",
+     "options": [
+      "الكلام الذي يخاطب به الخطيب جماعة",
+      "مصدر خطب",
+      "الموعظة على المنبر",
+      "طلب المرأة للزواج"
+     ],
+     "answer": "3",
+     "explanation": "Al-khithbah kasrah = meminang perempuan (QS al-Baqarah 235); dhammah = pidato untuk meyakinkan jamaah. (hal. 18)"
+    },
+    {
+     "type": "pg",
+     "question": "أيّ عنصر هو أهم عناصر تعريف الخطابة الذي تتحقق به الغاية؟",
+     "options": [
+      "مخاطبة الجماهير",
+      "الاستمالة",
+      "الطريقة الإلقائية",
+      "جهارة الصوت"
+     ],
+     "answer": "1",
+     "explanation": "Istimalah (menarik hati untuk beramal) unsur terpenting; iqna' saja tidak cukup, seperti pencuri yang tahu buruknya mencuri tapi tetap mencuri. (hal. 18–26)"
+    },
+    {
+     "type": "pg",
+     "question": "ما أهداف الخطابة الثلاثة؟",
+     "options": [
+      "الحفظ والتكرار والتلخيص",
+      "المدح والذم والوصف",
+      "نقل الأفكار والإقناع المنطقي بها وجذب القلوب للعمل بمقتضاها",
+      "الجدل والمناظرة والتحكيم"
+     ],
+     "answer": "2",
+     "explanation": "Tiga tujuan: menyampaikan ide, meyakinkan secara logis, dan menarik hati agar diamalkan. (hal. 18–26)"
+    },
+    {
+     "type": "pg",
+     "question": "من أول من دوّن أصول الخطابة وقعّد قواعدها؟",
+     "options": [
+      "اليونان",
+      "الرومان",
+      "العرب في الجاهلية",
+      "قدماء المصريين"
+     ],
+     "answer": "0",
+     "explanation": "Yunani yang menambahkan sisi ilmiah-nazhari dan pertama membukukan ushul serta kaidahnya. (hal. 28–33)"
+    },
+    {
+     "type": "pg",
+     "question": "بم تميزت الخطابة في الإسلام؟",
+     "options": [
+      "كثرة السجع كسجع الكهان",
+      "طول الخطب دائمًا",
+      "الاقتصار على التحريض على القتال",
+      "الاتجاه الديني وصفاء الألفاظ وسهولة العبارة والبدء بحمد الله والصلاة على النبي ﷺ"
+     ],
+     "answer": "3",
+     "explanation": "Ciri khithabah Islam: arah dini, lafaz jernih, ungkapan mudah, jauh dari saj' kahin, meneladani uslub Qur'an. (hal. 28–33)"
+    },
+    {
+     "type": "pg",
+     "question": "ما العلاقة بين الداعية والخطيب؟",
+     "options": [
+      "كل داعية خطيب وليس كل خطيب داعية",
+      "كل خطيب داعية وليس كل داعية خطيبًا",
+      "هما مترادفان تمامًا",
+      "لا علاقة بينهما"
+     ],
+     "answer": "1",
+     "explanation": "Da'iyah lebih umum, khathib lebih khusus; da'i bisa berdakwah dengan pena, perilaku, atau harta. (hal. 33–38)"
+    },
+    {
+     "type": "flashcard",
+     "question": "عرّف علم الخطابة عند الشيخ محمد أبو زهرة",
+     "answer": "مجموع قوانين تُعرِّف الدارس طرق التأثير بالكلام وحسن الإقناع بالخطاب.",
+     "explanation": "Definisi Abu Zahrah; ghayah-nya kekuatan iqna' dan istimalah dengan memberi alat kepada yang berbakat/berminat. (hal. 38–43)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا لا يصنع علم الخطابة خطيبًا ناجحًا بالضرورة؟",
+     "answer": "لأنه ينير الطريق أمام ذي الاستعداد ويربي ملكاته ويكشف عيوبه، ولا يحمل على السلوك؛ يعطي المصباح ولا يضمن الرؤية لمن في عينيه رمد، وأرسطو واضع كتابها لم يكن خطيبًا.",
+     "explanation": "Seperti nahwu tidak menjamin fasih tanpa latihan; ilmu nazhari-praktis perlu riyadhah an-nafs. (hal. 38–43)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر خمسة عناصر يتضمنها المدخل إلى علم الخطابة",
+     "answer": "مفهوم الخطابة لغة واصطلاحًا، لمحة تاريخية، منزلتها في الإسلام، أهميتها كوسيلة أصيلة في تبليغ الدعوة، فوائد دراسة علمها.",
+     "explanation": "Lima unsur madkhal persis seperti susunan kitab. (hal. 15–17)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا الخطابة وسيلة أصيلة في تبليغ الدعوة؟",
+     "answer": "لأنها وسيلة الأنبياء والمرسلين والتابعين، وسلاح دعوة يدور في فلك الأمر بالمعروف والنهي عن المنكر، وتتعلق بأشرف أجزاء الإنسان عقله وقلبه، وينتقل بها الدين من جيل إلى جيل باتصال مباشر بلا حواجز.",
+     "explanation": "Empat alasan ahammiyah dalam kitab. (hal. 33–38)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الخطابة فن مخاطبة الجماهير بطريقة إلقائية تشتمل على ... و...",
+     "answer": "الإقناع والاستمالة",
+     "explanation": "Dua penutup definisi Syalabi: meyakinkan dan menarik hati. (hal. 18–26)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل قول الكتاب: كل خطيب ... وليس كل ... خطيبًا",
+     "answer": "داعية — داعية (كل خطيب داعية وليس كل داعية خطيبًا)",
+     "explanation": "Khathib adalah da'i, tapi tidak semua da'i adalah khathib. (hal. 33–38)"
+    }
+   ]
+  },
+  {
+   "bab": "Thuruq Tahshil al-Khithabah",
+   "judul": "Fithrah, Iktisab, dan Empat Jalan Menguasainya (hal. 94–113)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "ما نوعا الاستعداد للخطابة؟",
+     "options": [
+      "نظري وعملي",
+      "ديني ودنيوي",
+      "فطري ومكتسب",
+      "شفهي وكتابي"
+     ],
+     "answer": "2",
+     "explanation": "Isti'dad fithri (bakat bawaan) dan muktasab (dipelajari); fithri adalah asal tapi bukan satu-satunya jalan. (hal. 95–101)"
+    },
+    {
+     "type": "pg",
+     "question": "من مظاهر الاستعداد الفطري عند أبي زهرة:",
+     "options": [
+      "الخلو من العيوب الكلامية وصحة مخارج الحروف وطلاقة اللسان وثبات الجنان وذكاء القلب",
+      "كثرة المال والجاه",
+      "حفظ الشعر وحده",
+      "القدرة على الكتابة السريعة"
+     ],
+     "answer": "0",
+     "explanation": "Tanda fithrah menurut Abu Zahrah, ditambah suara jahuri, lisan mubin, badihah mustaiqizhah. (hal. 95–101)"
+    },
+    {
+     "type": "pg",
+     "question": "ما شرط اكتساب الخطابة لمن لا فطرة له؟",
+     "options": [
+      "أن يكون غنيًا",
+      "أن يحفظ خطبًا جاهزة",
+      "أن يتجنب مواجهة الجمهور",
+      "أساس كحب تعليم الناس وإفادتهم"
+     ],
+     "answer": "3",
+     "explanation": "Tanpa asas cinta mengajar dan memberi manfaat, seseorang tidak mampu menguasai khithabah dan menghadapi jumhur. (hal. 95–101)"
+    },
+    {
+     "type": "pg",
+     "question": "كيف قسم أرسطو الناس في ممارسة الخطابة؟",
+     "options": [
+      "علماء وعامة",
+      "ممارس فطرة وسليقة وممارس بالمرَانة المكتسبة",
+      "خطباء وكتاب",
+      "مقنع ومستمال"
+     ],
+     "answer": "1",
+     "explanation": "Pembagian Aristoteles: praktik karena fithrah/saliqah dan karena maranah yang diperoleh. (hal. 95–101)"
+    },
+    {
+     "type": "pg",
+     "question": "أيّ مما يأتي ليس من طرق تحصيل الخطابة الأربعة؟",
+     "options": [
+      "دراسة القواعد والأصول النظرية",
+      "دوام القراءة والاطلاع",
+      "الاكتفاء بالموهبة وترك التدريب",
+      "الجرأة والشجاعة في مواجهة الجمهور"
+     ],
+     "answer": "2",
+     "explanation": "Empat jalan: dirasah qawa'id, dawam qira'ah, jur'ah/syaja'ah, dan istimrar tadrib/mumarasah. (hal. 101–112)"
+    },
+    {
+     "type": "pg",
+     "question": "ما أول ما يجب أن تشمله قراءة الخطيب واطلاعه؟",
+     "options": [
+      "العلوم الشرعية ثم العربية والأدبية",
+      "الاقتصاد والسياسة",
+      "الشعر الجاهلي وحده",
+      "كتب التاريخ"
+     ],
+     "answer": "0",
+     "explanation": "Pertama ulum syar'iyah untuk menjelaskan hukum, lalu arabiyah/adabiyah menjaga lisan dari lahn. (hal. 101–112)"
+    },
+    {
+     "type": "pg",
+     "question": "ما الدرس من قصة الأعرابي في زمن عمر بن الخطاب مع آية التوبة؟",
+     "options": [
+      "فضل الخطابة على الكتابة",
+      "وجوب الإيجاز في الخطبة",
+      "أهمية الجرأة",
+      "خطورة اللحن؛ فكسر لام «ورسوله» قلب المعنى، فأمر عمر ألا يقرئ القرآن إلا عالم باللغة وأمر أبا الأسود فوضع النحو"
+     ],
+     "answer": "3",
+     "explanation": "Lahn mengubah makna ayat secara fatal; dari peristiwa itu lahir perintah mempelajari bahasa dan penyusunan nahwu. (hal. 101–112)"
+    },
+    {
+     "type": "pg",
+     "question": "ما رأي الدكتور شلبي في جعل الخطبة كلها بالعامية؟",
+     "options": [
+      "مستحسن لأنه أقرب للعامة",
+      "خطأ كبير؛ فالفصحى جميلة مؤثرة حتى على العامة والعامية الخالصة تفقد التأثير وتؤذي المثقفين",
+      "واجب في خطب الجمعة",
+      "لا فرق بينهما"
+     ],
+     "answer": "1",
+     "explanation": "Khathib juga mengajari jamaah bahasa; khuthbah fushha yang baik menarik pelajar, yang 'ammiyah menjauhkan. (hal. 101–112)"
+    },
+    {
+     "type": "pg",
+     "question": "قال الجاحظ: «اللسان عضو إن مرنته مرن وإن تركته...»",
+     "options": [
+      "قوي",
+      "نطق",
+      "حرن",
+      "سكت"
+     ],
+     "answer": "2",
+     "explanation": "Kutipan al-Jahizh tentang keharusan melatih lisan terus-menerus dalam tadrib dan mumarasah. (hal. 101–112)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر طرق تحصيل الخطابة الأربعة",
+     "answer": "دراسة القواعد والأصول النظرية، دوام القراءة والاطلاع، الجرأة والشجاعة في مواجهة الجمهور، الاستمرار في التدريب والممارسة العملية.",
+     "explanation": "Empat thuruq tahshil yang wajib ditempuh fithri maupun muktasab. (hal. 101–112)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما فوائد دراسة القواعد والأصول النظرية للخطيب؟",
+     "answer": "بناء خطاب فعال منظم منطقي جذاب، تنمية المهارات وتحسين الأداء، تجنب الأخطاء اللغوية والنحوية المضرة بالمصداقية، التوازن بين الأسلوب والمحتوى، توجيه الانفعالات إيجابيًّا، تعزيز الإقناع بالمبادئ البلاغية والنحوية.",
+     "explanation": "Enam faidah dirasah qawa'id menurut kitab. (hal. 101–112)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما الذي يعين الخطيب على الجرأة والشجاعة في مواجهة الجمهور؟",
+     "answer": "التحضير الجيد المانح للثقة، التركيز على الموضوع خاصة يوم الإلقاء، الاستفادة من الأخطاء السابقة دافعًا للتصحيح لا إحباطًا، التفاعل والتعايش مع الجمهور ببناء الود، التحدث بوضوح وحماس باستثمار الصوت بما يناسب المناسبة.",
+     "explanation": "Jur'ah di atas ilmu dan bashirah, bukan tahawwur orang jahil. (hal. 101–112)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل خلاصة أبي زهرة: الخطابة ملكة وعادة نفسية لا تتكون دفعة واحدة بل بالمعاناة و... و...",
+     "answer": "الممارسة والمران",
+     "explanation": "Fithrah, iththila', dan ilmu ushul saja tidak cukup tanpa mu'anah, mumarasah, maran. (hal. 101–112)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الثقافة الدينية لازمة لزوم ... والأدبية اللغوية لزوم ... عند الدكتور عمارة",
+     "answer": "المقاصد — الوسائل",
+     "explanation": "Ungkapan Dr. 'Imarah tentang dua bekal bacaan khathib. (hal. 101–112)"
+    }
+   ]
+  },
+  {
+   "bab": "Ar-Rukn al-Awwal: Al-Khathib",
+   "judul": "Ahammiyat al-Khathib fi al-Islam wa Makanatuh (hal. 115–128)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "الخطيب في طريق الأنبياء، فهو من أحسن الناس وخيرهم بدليل قوله تعالى:",
+     "options": [
+      "﴿وَمَنْ أَحْسَنُ قَوْلًا مِّمَّن دَعَا إِلَى اللَّهِ وَعَمِلَ صَالِحًا﴾",
+      "﴿لَا إِكْرَاهَ فِي الدِّينِ﴾",
+      "﴿وَقُولُوا لِلنَّاسِ حُسْنًا﴾",
+      "﴿إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ﴾"
+     ],
+     "answer": "0",
+     "explanation": "QS Fushshilat 33, umum bagi da'i yang muhtadi sehingga manfaatnya untuk diri dan orang lain. (hal. 115–128)"
+    },
+    {
+     "type": "pg",
+     "question": "حديث «من دعا إلى هدى كان له من الأجر مثل أجور من تبعه» رواه:",
+     "options": [
+      "البخاري",
+      "الترمذي",
+      "أبو داود",
+      "مسلم عن أبي هريرة"
+     ],
+     "answer": "3",
+     "explanation": "HR Muslim dari Abu Hurairah no. 2674, dalil khathib termasuk yang paling besar pahalanya. (hal. 115–128)"
+    },
+    {
+     "type": "pg",
+     "question": "«لأن يهدي الله بك رجلًا واحدًا خير لك من حمر النعم» وحمر النعم هي:",
+     "options": [
+      "الخيل الأصيلة",
+      "الإبل الحمر أنفس أموال العرب",
+      "الذهب والفضة",
+      "الغنم الكثيرة"
+     ],
+     "answer": "1",
+     "explanation": "Unta merah adalah harta Arab paling berharga; HR Muslim dari Sahl bin Sa'd. (hal. 115–128)"
+    },
+    {
+     "type": "pg",
+     "question": "الخطيب من أهل النجاة لأنه:",
+     "options": [
+      "يعتزل الناس",
+      "لا يخطئ أبدًا",
+      "يقدم المعذرة في مجتمع معرض فينجو الآمرون بالمعروف من العقاب",
+      "يملك مكانة اجتماعية"
+     ],
+     "answer": "2",
+     "explanation": "Berdasarkan QS al-A'raf 165: yang melarang kemungkaran diselamatkan. (hal. 115–128)"
+    },
+    {
+     "type": "pg",
+     "question": "بم تتحقق مكانة الخطيب الاجتماعية؟",
+     "options": [
+      "بالاختيار والإعداد والإمداد والمتابعة",
+      "بالشهرة الإعلامية وحدها",
+      "بكثرة الخطب",
+      "بالمنصب الرسمي"
+     ],
+     "answer": "0",
+     "explanation": "Empat penopang makanah: ikhtiyar, i'dad, imdad (maddi dan ma'nawi), mutaba'ah. (hal. 115–128)"
+    },
+    {
+     "type": "pg",
+     "question": "الإمداد المعنوي للخطيب يكون بـ:",
+     "options": [
+      "تحسين الدخل فقط",
+      "إمداده بالكتب فقط",
+      "إعفائه من المتابعة",
+      "إعطائه مكانته إعلاميًّا ومساندة المسؤولين والدورات التدريبية"
+     ],
+     "answer": "3",
+     "explanation": "Imdad maddi: perbaikan penghasilan, buku, nasyrah; ma'nawi: kedudukan di media, dukungan pejabat, daurah. (hal. 115–128)"
+    },
+    {
+     "type": "pg",
+     "question": "المتابعة الجوهرية للخطيب تكون بـ:",
+     "options": [
+      "الزي والتواجد والوقت والتوقيعات",
+      "الأداء والموضوع ورضا الجمهور عن السلوك والنشاط الاجتماعي",
+      "عدد الدروس فقط",
+      "الحضور المبكر"
+     ],
+     "answer": "1",
+     "explanation": "Mutaba'ah syakliyah soal penampilan/kehadiran; jauhariyah soal ada', mawdhu', dan perilaku. (hal. 115–128)"
+    },
+    {
+     "type": "pg",
+     "question": "ما الذي يهدد مكانة الخطيب؟",
+     "options": [
+      "كثرة القراءة",
+      "التدريب المستمر",
+      "ابتلاء الميدان بغير المؤهلين وامتهان مهنة إضافية غير مناسبة والنيل من صورته في الإعلام",
+      "حسن الاختيار"
+     ],
+     "answer": "2",
+     "explanation": "Tiga ancaman makanah menurut kitab, termasuk khathib fitnah yang merusak lebih dari musuh. (hal. 115–128)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر أربع صفات للخطيب في مكانته عند الله مع دليل كل واحدة باختصار",
+     "answer": "من أحسن الناس وخيرهم (فصلت 33)، من أعظمهم أجرًا (حديث من دعا إلى هدى)، من أهل النجاة (الأعراف 165)، من أهل الفلاح دنيا وآخرة (آل عمران 104).",
+     "explanation": "Empat kedudukan khathib beserta dalilnya. (hal. 115–128)"
+    },
+    {
+     "type": "flashcard",
+     "question": "كيف يكون إعداد الخطيب وإمداده؟",
+     "answer": "الإعداد نظريًّا بدراسة علم الخطابة وما يتصل به وعمليًّا بتوظيفه في الممارسة؛ والإمداد ماديًّا بتحسين الدخل للتفرغ والكتب والنشرات والمستجدات، ومعنويًّا بالمكانة الإعلامية ومساندة المسؤولين والدورات التدريبية.",
+     "explanation": "I'dad dan imdad sebagai penopang makanah. (hal. 115–128)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما الفرق بين خطيب الهداية وخطيب الفتنة؟",
+     "answer": "خطيب الهداية قدر موقعه دراسة وممارسة وقدوة ومعايشة لمشكلات الناس؛ وخطيب الفتنة وُضع موضع العالم أو القدوة وليس كذلك أو استهان بالكلمة أو سار على التشدد والتنفير والهوى فينال من الدين والأمة أكثر من الأعداء.",
+     "explanation": "Karena itu wajib tadqiq ilmiah, khuluqi, suluki, bahkan amni. (hal. 115–128)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما من أوجه الخلل في واقع اختيار الخطباء وإعدادهم؟",
+     "answer": "عدم التدقيق في اختيار حملة القرآن ذوي الموهبة، الاقتصار على النظري دون التدريب، فتحها وظيفة لا رسالة لغير المؤهلين لكثرة المساجد وقلة المتخصصين.",
+     "explanation": "Tiga khalal yang dicatat kitab. (hal. 115–128)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: النجاح وضع الرجل المناسب في ...",
+     "answer": "المكان المناسب",
+     "explanation": "Prinsip ikhtiyar khathib; yang masuk tanpa raghbah/isti'dad sebaiknya meninggalkan tempatnya. (hal. 115–128)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: تتحقق مكانة الخطيب بحسن الاختيار والإعداد والإمداد و...",
+     "answer": "المتابعة",
+     "explanation": "Empat penopang makanah khathib. (hal. 115–128)"
+    }
+   ]
+  },
+  {
+   "bab": "Shifat al-Khathib",
+   "judul": "Sepuluh Sifat: Lima Lazimah dan Lima Mutafawitah (hal. 164–172)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "كم صفة للخطيب الكامل عند الإمام محمد أبو زهرة وكيف قسمها؟",
+     "options": [
+      "عشر: خمس لازمة وخمس متفاوتة",
+      "سبع صفات",
+      "أربع صفات",
+      "اثنتا عشرة صفة"
+     ],
+     "answer": "0",
+     "explanation": "Sepuluh sifat: lima tidak boleh tidak ada, lima lagi khathib berbeda-beda kadarnya. (hal. 164–172)"
+    },
+    {
+     "type": "pg",
+     "question": "أيّ مما يأتي من الصفات الخمس اللازمة؟",
+     "options": [
+      "قوة العاطفة",
+      "التجمل في الشارة والملابس",
+      "سعة الاطلاع",
+      "قوة الملاحظة"
+     ],
+     "answer": "3",
+     "explanation": "Lazimah: quwwat al-mulahazhah, hudhur al-badihah, thalaqat al-lisan, rabathat al-ja'sy, mura'at muqtadha al-hal. (hal. 164–172)"
+    },
+    {
+     "type": "pg",
+     "question": "قوة الملاحظة عند الخطيب تعني:",
+     "options": [
+      "حفظ النصوص الكثيرة",
+      "إدراك أحوال السامعين عند الإلقاء: أهم مقبلون فيسترسل أم معرضون فيتجه إلى ما هو أقرب إلى قلوبهم",
+      "قوة الصوت",
+      "سرعة الكلام"
+     ],
+     "answer": "1",
+     "explanation": "Membaca wajah dan lamhat untuk memperbarui semangat dan menghilangkan futur jamaah. (hal. 164–172)"
+    },
+    {
+     "type": "pg",
+     "question": "حضور البديهة يفيد الخطيب في:",
+     "options": [
+      "تزيين ألفاظه",
+      "إطالة الخطبة",
+      "إسعافه بالعلاج إن وجد إعراضًا وبالدواء إن وجد اعتراضًا أو طلب إجابة",
+      "حفظ المقدمة"
+     ],
+     "answer": "2",
+     "explanation": "Tanpanya khuthbah dan atsarnya hilang saat menghadapi i'radh atau i'tiradh. (hal. 164–172)"
+    },
+    {
+     "type": "pg",
+     "question": "«لب الخطابة وروحها» هي صفة:",
+     "options": [
+      "القدرة على مراعاة مقتضى الحال",
+      "طلاقة اللسان",
+      "رباطة الجأش",
+      "قوة العاطفة"
+     ],
+     "answer": "0",
+     "explanation": "Muqtadha al-hal: jamaah bergolak dihadapi kata tenang, yang futur dengan kata pembangkit semangat. (hal. 164–172)"
+    },
+    {
+     "type": "pg",
+     "question": "أيّ مما يأتي من الصفات الخمس المتفاوتة؟",
+     "options": [
+      "حضور البديهة",
+      "رباطة الجأش",
+      "طلاقة اللسان",
+      "أن يكون ثقة"
+     ],
+     "answer": "3",
+     "explanation": "Mutafawitah: quwwat al-'athifah, an-nufudz wa quwwat asy-syakhsiyyah, ats-tsiqah, at-tajammul, sa'at al-iththila'. (hal. 164–172)"
+    },
+    {
+     "type": "pg",
+     "question": "لماذا لا يؤثر إلا الخطيب المتأثر؟",
+     "options": [
+      "لأن صوته أعلى",
+      "لأن ما يخرج من القلب يدخل القلوب بلا استئذان، فلا بد أن تكون حماسته أقوى من حماسة سامعيه",
+      "لأن خطبته أطول",
+      "لأن ألفاظه أغرب"
+     ],
+     "answer": "1",
+     "explanation": "Alasan sifat quwwat al-'athifah; khathib yang futur membuat jamaah merasa futurnya. (hal. 164–172)"
+    },
+    {
+     "type": "pg",
+     "question": "أخطر ما يذهب بروح الخطبة في صفة الثقة هو:",
+     "options": [
+      "قصر الخطبة",
+      "ضعف الصوت",
+      "الارتياب في نية الخطيب والتشكك في طويته",
+      "قلة الشواهد"
+     ],
+     "answer": "2",
+     "explanation": "Ar-rib adalah mi'wal yang menghancurkan atsar al-bayan; yang tidak tsiqah memikul dua pekerjaan berat. (hal. 164–172)"
+    },
+    {
+     "type": "pg",
+     "question": "لماذا يعتني الخطيب بالتجمل في الشارة والملابس؟",
+     "options": [
+      "لأنه مطمح الأنظار، والنظر يفعل في القلب كما يفعل الكلام في السمع",
+      "لأنه من أركان الخطبة",
+      "لأنه يغني عن العلم",
+      "لأنه شرط صحة الخطبة"
+     ],
+     "answer": "0",
+     "explanation": "Menurut Syaikh Muhammad al-Mahdi; kisah 'aba'ah an-Nakhar yang ditegur Mu'awiyah. (hal. 164–172)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر الصفات الخمس اللازمة للخطيب",
+     "answer": "قوة الملاحظة، حضور البديهة، طلاقة اللسان، رباطة الجأش، القدرة على مراعاة مقتضى الحال.",
+     "explanation": "Lima sifat yang tanpanya seseorang tidak dihitung khathib. (hal. 164–172)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر الصفات الخمس المتفاوتة للخطيب",
+     "answer": "قوة العاطفة، النفوذ وقوة الشخصية، أن يكون ثقة، التجمل في الشارة والملابس، سعة الاطلاع.",
+     "explanation": "Lima sifat yang kadarnya berbeda antar-khathib. (hal. 164–172)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا يحتاج الخطيب إلى سعة الاطلاع؟",
+     "answer": "لأن الخطابة ليس لها موضوع خاص بمعزل عن غيره بل ترتبط بكل شؤون الناس في دينهم ودنياهم، فالديني يلم بالاجتماع والاقتصاد والسياسة والشرائع، والاجتماعي يعلم دين جماعته لكي لا يصدر عنه ما ينافيه.",
+     "explanation": "Alasan sa'at al-iththila' menurut al-Mahdi. (hal. 164–172)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: لكل مقام ... ولكل جماعة لسان تخاطب به",
+     "answer": "مقال",
+     "explanation": "Inti mura'at muqtadha al-hal, lubb al-khithabah wa ruhuha. (hal. 164–172)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: ما يخرج من ... يدخل القلوب بلا استئذان",
+     "answer": "القلب",
+     "explanation": "Dasar sifat quwwat al-'athifah. (hal. 164–172)"
+    }
+   ]
+  },
+  {
+   "bab": "Tajdid 'Amal al-Khathib wa al-'Uyub al-Bayaniyah",
+   "judul": "Itsarat al-Ahwa' dan Pengobatan Cacat Bayan (hal. 172–190)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "بم يكون التجديد في عمل الخطيب؟",
+     "options": [
+      "بتغيير موضوعاته فقط",
+      "بإطالة الخطب",
+      "بتقليد الخطباء المشهورين",
+      "بالقدرة على إثارة الأهواء والميول وبمعرفة العيوب البيانية وعلاجها"
+     ],
+     "answer": "3",
+     "explanation": "Dua jalan tajdid 'amal al-khathib menurut kitab. (hal. 172–188)"
+    },
+    {
+     "type": "pg",
+     "question": "مرمى الإقناع الخطابي عند أبي زهرة ليس الإلزام والإفحام فقط بل:",
+     "options": [
+      "إظهار علم الخطيب",
+      "حمل المخاطب على الإذعان والتسليم وإثارة عاطفته والتعصب للفكرة",
+      "إضحاك السامعين",
+      "إطالة الكلام"
+     ],
+     "answer": "1",
+     "explanation": "Tidak cukup dalil logis kering; harus membangkitkan 'athifah dan mukhathabah al-wijdan. (hal. 174–181)"
+    },
+    {
+     "type": "pg",
+     "question": "أيّ مجموعة هي أهواء النفس الشهوية؟",
+     "options": [
+      "الرجاء والقنوط والشجاعة والخوف",
+      "الحلم والغضب والرحمة",
+      "المحبة والبغض والرغبة والنفور والفرح والحزن",
+      "المنافسة والحياء"
+     ],
+     "answer": "2",
+     "explanation": "Ahwa' syahawiyah enam; sisanya ahwa' ghadhabiyah. (hal. 174–181)"
+    },
+    {
+     "type": "pg",
+     "question": "أيّ مجموعة هي أهواء النفس الغضبية؟",
+     "options": [
+      "الرجاء والقنوط والشجاعة والخوف والحلم والغضب",
+      "المحبة والبغض والفرح",
+      "الرغبة والنفور والحزن",
+      "الرحمة وحدها"
+     ],
+     "answer": "0",
+     "explanation": "Ahwa' ghadhabiyah enam, dilampirkan munafasah mahmudah dan haya'. (hal. 174–181)"
+    },
+    {
+     "type": "pg",
+     "question": "الشجاعة عند الكتاب هي:",
+     "options": [
+      "الإقدام على كل شيء بلا حساب",
+      "ترك الانتقام مع القدرة",
+      "تعلق القلب بمحبوب في المستقبل",
+      "هيئة عند اعتدال القوة الغضبية بها يقدم الإنسان على ما يجب مع ثبات الجأش، وهي وسط بين التهور والجبن"
+     ],
+     "answer": "3",
+     "explanation": "Beda syaja'ah dan raja': raja' tidak menuntut iqdam, syaja'ah dibangkitkan oleh makarih. (hal. 174–181)"
+    },
+    {
+     "type": "pg",
+     "question": "أقسام العيوب البيانية عند أبي زهرة ثلاثة، هي:",
+     "options": [
+      "عيوب اللغة والأسلوب والموضوع",
+      "عيوب بيان المراد وعيوب النطق والعيوب الصوتية",
+      "عيوب الصوت والصورة والحركة",
+      "عيوب المقدمة والموضوع والخاتمة"
+     ],
+     "answer": "1",
+     "explanation": "Tiga qism 'uyub bayaniyah beserta pengobatannya masing-masing. (hal. 182–188)"
+    },
+    {
+     "type": "pg",
+     "question": "اللثغة هي:",
+     "options": [
+      "التتعتع في التاء",
+      "إدخال بعض الكلام في بعض",
+      "تعذر النطق بحرف والنطق بآخر بدله",
+      "ثقل النطق بلا تردد في حروف بعينها"
+     ],
+     "answer": "2",
+     "explanation": "Latsghah masuk huruf qaf, sin, lam, ra' menurut al-Jahizh; tamtamah yang ta'ta' pada ta'. (hal. 182–188)"
+    },
+    {
+     "type": "pg",
+     "question": "كيف عالج ديموستين ضعف صوته ولثغته؟",
+     "options": [
+      "بوضع حصى في فيه لمخرج الراء وبرياضة صوته بالصباح صاعدًا الجبال أو على ساحل البحر",
+      "بترك الخطابة",
+      "بحذف الراء من كلامه",
+      "بالطب وحده"
+     ],
+     "answer": "0",
+     "explanation": "Washil bin 'Atha' yang menghapus ra' dari kalamnya; Demosthenes melatih dengan kerikil dan suara. (hal. 182–188)"
+    },
+    {
+     "type": "flashcard",
+     "question": "كيف تثار المحبة والرغبة والفرح في نفوس السامعين؟",
+     "answer": "المحبة ببيان محاسن المحبوب وسجاياه وأعماله الجليلة أو ما فيه من خير ونفع؛ والرغبة بتعظيم المرغب فيه وبيان فوائده وحاجة الناس إليه وقرب مناله وبالمقابلة بين منافع عمله ومضار إهماله؛ والفرح بوصف إصابة الخير وذكر الشدائد قبل إدراكه والإطناب في ذكر النعمة ونتائجها.",
+     "explanation": "Cara membangkitkan tiga ahwa' syahawiyah. (hal. 174–181)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما وسائل إطفاء الغضب وبعث الحلم؟",
+     "answer": "الإقرار بالذنب والإخبات، ذكر فضل كظم الغيظ من الكتاب والسنة، وصف ما يجنيه الحليم من الشكر، حسن تبرؤ الجاني، تحري الظروف المناسبة.",
+     "explanation": "Hilm adalah sukun an-nafs saat ghadhab bergolak dan meninggalkan intiqam padahal mampu. (hal. 174–181)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما عيوب بيان المراد وكيف تعالج؟",
+     "answer": "منشؤها عدم السير على قوانين الخطابة وعدم ملاحظة فن الإلقاء كعدم مراعاة مقتضى الحال وعدم انتظام الإشارات والنقص في إثارة الحماسة واطراد الصوت على وتيرة واحدة والسرعة الزائدة؛ ويكفي في الابتعاد عنها المعرفة التامة بأصول العلم وحمل النفس على الأخذ بها والمران والممارسة.",
+     "explanation": "Qism pertama 'uyub bayaniyah dan 'ilaj-nya. (hal. 182–188)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما علاج عيوب النطق عمومًا؟",
+     "answer": "أكثرها سببها السرعة وعدم التروي والخجل، فعلاجها مباعدة الحياء في المقامات البيانية والتأني والتوقف والتثبت وقصد كل كلمة قصدًا خاصًّا والمكث عند اعتراء العيب حتى تعود الإرادة مسيطرة ثم النطق ثانية وتكرار المزاولة؛ فالرياضة عماد درئها والإرادة سلاحها.",
+     "explanation": "Latsghah fahisyah sejak kecil bisa ditutupi dengan mengurangi lafaz yang menampakkannya. (hal. 182–188)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: العاطفة ... في الإقناع، فلا يستغني الخطيب في حال عن المثيرات العاطفية",
+     "answer": "قطب الرحى",
+     "explanation": "Ungkapan kitab tentang pusat iqna' khithabi. (hal. 174–181)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الحبسة ثقل النطق على اللسان بلا تردد في حروف بعينها وسببها عدم وضوح ما يريد أو ... و...",
+     "answer": "الحياء والخجل",
+     "explanation": "Definisi hubsah dan sebabnya. (hal. 182–188)"
+    }
+   ]
+  },
+  {
+   "bab": "Ar-Rukn ats-Tsani: Al-Khuthbah",
+   "judul": "Ta'rif, Marahil I'dad, 'Awamil Najah, dan Tajdid al-Khithab (hal. 192–248)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "عرّف النووي الخطبة بأنها:",
+     "options": [
+      "قياس مركب من مقدمات مقبولة أو مظنونة",
+      "فن الكلام",
+      "ما يقال على المنبر فقط",
+      "الكلام المؤلف المتضمن وعظًا وإبلاغًا"
+     ],
+     "answer": "3",
+     "explanation": "Definisi an-Nawawi; definisi qiyas murakkab dari Shahib at-Ta'rifat. (hal. 192–201)"
+    },
+    {
+     "type": "pg",
+     "question": "أسس الخطابة الأربعة عند الدكتور أحمد الحوفي هي:",
+     "options": [
+      "المقدمة والموضوع والخاتمة والدليل",
+      "المشافهة والجمهور والإقناع والاستمالة",
+      "اللغة والأسلوب والصوت والإشارة",
+      "الموضوع والهدف والوسيلة والنتيجة"
+     ],
+     "answer": "1",
+     "explanation": "Tanpa musyafahah bukan khithabah, tanpa jumhur hanya hadits/washiyah. (hal. 192–201)"
+    },
+    {
+     "type": "pg",
+     "question": "الأعمال الثلاثة اللازمة لإعداد الخطبة عند أبي زهرة هي:",
+     "options": [
+      "الجمع والترتيب والحفظ",
+      "الكتابة والمراجعة والإلقاء",
+      "الإيجاد أو الاختراع والتنسيق والتعبير",
+      "المقدمة والإثبات والخاتمة"
+     ],
+     "answer": "2",
+     "explanation": "Tiga 'amal: ijad, tansiq, ta'bir — berpadanan qalb mutafakkir, bayan mushawwir, lisan mu'abbir. (hal. 202–213)"
+    },
+    {
+     "type": "pg",
+     "question": "مراحل الخطبة نفسها ثلاث هي:",
+     "options": [
+      "المقدمة والإثبات وهو الموضوع والخاتمة",
+      "الإيجاد والتنسيق والتعبير",
+      "الافتتاح والجدل والإنهاء",
+      "التمهيد والعرض والتلخيص فقط"
+     ],
+     "answer": "0",
+     "explanation": "Tidak semua khuthbah memuat ketiganya; ada yang hanya itsbat seperti syukr dan tahni'ah. (hal. 202–213)"
+    },
+    {
+     "type": "pg",
+     "question": "متى تجب مقدمة الخطبة؟",
+     "options": [
+      "في كل خطبة دائمًا",
+      "إذا كانت الخطبة قصيرة",
+      "إذا كان الجمهور مثقفًا",
+      "إذا كان الخطيب أو الموضوع مجهولًا أو الخطيب مبغضًا أو الفكرة بغيضة"
+     ],
+     "answer": "3",
+     "explanation": "Empat keadaan yang mewajibkan muqaddimah; di luar itu tidak perlu. (hal. 202–213)"
+    },
+    {
+     "type": "pg",
+     "question": "شروط الإثبات (موضوع الخطبة) هي:",
+     "options": [
+      "الطول والتكرار والاستطراد",
+      "الوحدة والترتيب والوضوح",
+      "السجع والطباق والموسيقى",
+      "الإيجاز وحده"
+     ],
+     "answer": "1",
+     "explanation": "Wahdah: masalah-masalahnya memancar dari satu sumber seperti jari-jari lingkaran dari pusatnya. (hal. 202–213)"
+    },
+    {
+     "type": "pg",
+     "question": "أيّ مما يأتي ليس من عوامل نجاح الخطبة؟",
+     "options": [
+      "الخطيب البارع واختيار الموضوع",
+      "وحدة الموضوع وترتيب الأجزاء منطقيًّا",
+      "تعدد الموضوعات في خطبة واحدة",
+      "حسن الإلقاء ونبرات الصوت"
+     ],
+     "answer": "2",
+     "explanation": "Khuthbah multi-topik itu dhahlah, yang kedua membuat lupa yang pertama; Abu Bakr: aujiz, katsir al-kalam yunsi ba'dhuhu ba'dha. (hal. 214–219)"
+    },
+    {
+     "type": "pg",
+     "question": "التجديد في الخطاب الديني عند أهل العلم هو:",
+     "options": [
+      "إحياء ما اندرس من العمل بالكتاب والسنة والأمر بمقتضاهما وإماتة البدع والمحدثات",
+      "التمرد على القديم ورفض الأصول",
+      "تغيير الثوابت بحسب الزمان",
+      "رؤية شخصية مجردة"
+     ],
+     "answer": "0",
+     "explanation": "Secara dakwah: tahsin al-wasa'il, tahdzib al-madhamin, takyif al-ma'ani — jam' ashalat an-nash wa mu'asharat at-tawzhif. (hal. 220–248)"
+    },
+    {
+     "type": "pg",
+     "question": "أخطر أغلال التجديد هو:",
+     "options": [
+      "احترام التراث",
+      "سؤال أهل الذكر",
+      "الإخلاص في النية",
+      "الجمود والتقليد المطلقان بتعطيل النظر والفكر والرؤية"
+     ],
+     "answer": "3",
+     "explanation": "Tajdid tidak menafikan intima' madzhabi, yang dilawan jumud dan istinsakh a'ma. (hal. 220–248)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما شروط جودة مقدمة الخطبة؟",
+     "answer": "الاتصال بالموضوع وخدمته والتمهيد له، الوضوح ومناسبة العقول ووزن المعاني ودقة التعبير، التشويق والجدة وعدم الابتذال والصلاحية لكل خطبة.",
+     "explanation": "Muqaddimah seperti mathla' qashidah; baiknya membuka jiwa pendengar. (hal. 202–213)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما شروط خاتمة الخطبة؟",
+     "answer": "إن لخص اكتفى بالأهم وبأساليب مغايرة وإلا أضجر، وإن أهاج عرف نفسية الجمع ووسائل استمالته، وقوة العبارة لهز المشاعر، والقصر، واشتمالها على موجز وتوضيح الغاية وإثارة العاطفة المطلوبة بأبلغها.",
+     "explanation": "Khatimah hal terakhir yang tinggal di telinga dan benak, darinya buah dipetik. (hal. 202–213)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر آثار التجديد في الخطاب الديني على الأركان الثلاثة",
+     "answer": "على الخطيب: حسن فهم النصوص، القدرة على التوظيف وتنزيل النص على الواقع، احترام أهل العلم وتقديرهم. وعلى المخاطبين: رفض التشدد والغلو، التعايش السلمي. وعلى الخطبة: تحقيق الإقناع والاستمالة، إصلاح المجتمع.",
+     "explanation": "Atsar tajdid menyeluruh meski berat dan mahal. (hal. 220–248)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: قال أبو بكر: «إذا وعظتهم فأوجز فإن كثير الكلام ...»",
+     "answer": "ينسي بعضه بعضًا",
+     "explanation": "Dalil wahdat al-mawdhu' dalam 'awamil najah al-khuthbah. (hal. 214–219)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل حديث التجديد: «إن الله عز وجل يبعث لهذه الأمة على رأس كل ... من يجدد لها دينها»",
+     "answer": "مائة سنة",
+     "explanation": "HR Abu Dawud fi al-Malahim; Ibn al-Atsir memilih makna umum, mujaddid bisa lebih dari satu. (hal. 220–248)"
+    }
+   ]
+  },
+  {
+   "bab": "Ar-Rukn ats-Tsalits: Al-Mukhathabun",
+   "judul": "Ta'rif, Asnaf Sab'ah, dan Khasha'ish al-Uslub (hal. 250–287)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "المخاطبون في العملية الخطابية هم:",
+     "options": [
+      "الحاضرون أمام الخطيب فقط",
+      "المستمعون والمتلقون للخطبة سواء ماثلين أمام الخطيب أو متابعين عبر وسائل الإعلام والتواصل",
+      "العلماء وحدهم",
+      "من يقرأ الخطبة مكتوبة"
+     ],
+     "answer": "1",
+     "explanation": "Wasilah berubah, mukhathab tetap sasaran; mereka bukan satu massa melainkan asnaf yang berbeda. (hal. 252–257)"
+    },
+    {
+     "type": "pg",
+     "question": "أصعب ما يواجه الخطيب في جمهوره أنه:",
+     "options": [
+      "قليل العدد",
+      "لا يعرف العربية",
+      "غير متجانس في التعليم والثقافة والاتجاهات والميول النفسية",
+      "يطلب الإيجاز دائمًا"
+     ],
+     "answer": "2",
+     "explanation": "Karena itu ia mulai dari titik mereka berada untuk memimpin ke tujuannya. (hal. 252–257)"
+    },
+    {
+     "type": "pg",
+     "question": "كم صنفًا للمخاطبين نقل الكتاب عن عبد الرحمن حبنكة الميداني؟",
+     "options": [
+      "سبعة",
+      "خمسة",
+      "ستة",
+      "عشرة"
+     ],
+     "answer": "0",
+     "explanation": "Tujuh: ulama, muthi'un, umara/wulat, ashab hiraf/mihan, fuqara/masakin, dhu'afa (nisa/athfal), ghayr muslimin. (hal. 258–270)"
+    },
+    {
+     "type": "pg",
+     "question": "كيف يخاطب الخطيب الأمراء والولاة؟",
+     "options": [
+      "بالتشهير والفضح",
+      "بإرضائهم على حساب الحق",
+      "بتجنبهم تمامًا",
+      "بحكمة وموعظة حسنة ويذكرهم بمسؤوليتهم أمام الله وأن الملك زائل والعدل أساس الحكم"
+     ],
+     "answer": "3",
+     "explanation": "Dalilnya perintah qawl layyin kepada Fir'aun (Thaha 44) dan hadits kullukum ra'in. (hal. 258–270)"
+    },
+    {
+     "type": "pg",
+     "question": "ما الذي يذكر به الخطيب التاجر؟",
+     "options": [
+      "بكثرة الربح",
+      "بالأمانة وعدم الغش والصدق في البيع: «التاجر الصدوق الأمين مع النبيين والصديقين والشهداء»",
+      "بترك التجارة",
+      "بالاحتكار عند الحاجة"
+     ],
+     "answer": "1",
+     "explanation": "Tiap profesi diingatkan sesuai pekerjaannya: thabib, mudarris, tajir, 'amil. (hal. 258–270)"
+    },
+    {
+     "type": "pg",
+     "question": "خصائص الأسلوب الخطابي خمس، أيّ مما يأتي ليس منها؟",
+     "options": [
+      "الإطناب والوضوح",
+      "إثارة الشعور والموسيقى",
+      "الغموض والتعقيد",
+      "القياس المضمر"
+     ],
+     "answer": "2",
+     "explanation": "Lima khasha'ish: ithnab, wudhuh, itsarat asy-syu'ur, musiqa, qiyas mudhmar. (hal. 272–287)"
+    },
+    {
+     "type": "pg",
+     "question": "القياس المضمر هو:",
+     "options": [
+      "الاستدلال الذي تحذف فيه إحدى المقدمات لوضوحها فيترك للسامع استنتاجها",
+      "تكرار الألفاظ للتوكيد",
+      "تناسق الألفاظ وتناغمها",
+      "تحريك عواطف السامعين"
+     ],
+     "answer": "0",
+     "explanation": "Contohnya QS an-Nahl 17; uslub 'aqli yang meyakinkan dzawi al-'uqul. (hal. 272–287)"
+    },
+    {
+     "type": "pg",
+     "question": "في آية ﴿ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُمْ بِالَّتِي هِيَ أَحْسَنُ﴾: الحكمة لمن والموعظة لمن والجدال لمن؟",
+     "options": [
+      "الحكمة للعامة والموعظة للعلماء والجدال للمسلمين",
+      "كلها لصنف واحد",
+      "الحكمة لغير المسلمين فقط",
+      "الحكمة للعلماء والموعظة الحسنة للعامة والجدال بالتي هي أحسن للمخالفين"
+     ],
+     "answer": "3",
+     "explanation": "Pembagian uslub sesuai asnaf mukhathabin dari QS an-Nahl 125. (hal. 284–287)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر أصناف المخاطبين السبعة",
+     "answer": "العلماء، المطيعون لله تعالى، الأمراء والولاة، أصحاب الحرف والمهن، أهل الفقر والمسكنة، أهل الضعف كالنساء والأطفال، غير المسلمين من الناس.",
+     "explanation": "Klasifikasi Abdurrahman Habannakah al-Maidani. (hal. 258–270)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا المخاطبون مهمون في العملية الخطابية؟",
+     "answer": "هم الركن الثالث وغاية عملية الاتصال وهدفها، ويلعبون دورًا بارزًا في نجاح الخطيب، فهم هدف خطبته ورسالته وعوامل الحكم على إنتاجه الدعوي؛ ومتى راعى أحوالهم وفهم نفسياتهم كان خطابه مؤثرًا، وإذا لم يلب حاجاتهم أعرضوا عنه وتركوه.",
+     "explanation": "Pentingnya mukhathabun dan akibat mengabaikannya. (hal. 252–257)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر خصائص الأسلوب الخطابي الخمس مع تعريف موجز لكل واحدة",
+     "answer": "الإطناب: زيادة الألفاظ على المعاني لفائدة كالتوكيد والإيضاح. الوضوح: ألفاظ ومعان واضحة لا غموض فيها. إثارة الشعور: تحريك عواطف السامعين بالترغيب والترهيب. الموسيقى: تناسق الألفاظ وتناغمها والسجع غير المتكلف. القياس المضمر: حذف إحدى مقدمتي الاستدلال لوضوحها.",
+     "explanation": "Lima khasha'ish uslub khithabi. (hal. 272–287)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا يجب تنوع الأسلوب مع أصناف المخاطبين؟",
+     "answer": "لأنهم مختلفون في الثقافة والعلم والسن والبيئة؛ فالعلماء بالدليل والبرهان، والعامة بالوضوح والقصص والأمثلة، والشباب بالحماسة واستنهاض العزائم، والشيوخ بالتذكير بالآخرة، والنساء بأمور الأسرة والتربية، والأطفال بالقصص واللطف، وغير المسلمين بالحكمة والموعظة الحسنة.",
+     "explanation": "Tanawwu' bukan tanaqudh melainkan mura'at al-hal, inti balaghah. (hal. 284–287)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل قول ابن مسعود: «ما أنت بمحدث قومًا حديثًا لا تبلغه عقولهم إلا كان لبعضهم ...»",
+     "answer": "فتنة",
+     "explanation": "HR Muslim fi muqaddimah ash-Shahih; dasar anzilu an-nas manazilahum. (hal. 252–257)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الإطناب زيادة الألفاظ على المعاني لفائدة، كالتوكيد والتقرير وإيضاح المعنى و...",
+     "answer": "إزالة اللبس",
+     "explanation": "Definisi ithnab; bermanfaat untuk 'ammah, merugikan bila berlebihan menimbulkan malal. (hal. 272–287)"
+    }
+   ]
+  },
+  {
+   "bab": "'Awamil at-Ta'tsir fi al-Mukhathabin",
+   "judul": "Faktor Pengaruh dan Nata'ij al-Kitab (hal. 288–300)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "عوامل التأثير في المخاطبين أربعة، هي:",
+     "options": [
+      "العلم والمال والجاه والشهرة",
+      "ثقة الخطيب واقتناعه والمشاركة الوجدانية والنفوذ واختيار الألفاظ المؤثرة",
+      "الصوت والإشارة واللباس والمكان",
+      "المقدمة والموضوع والخاتمة والدليل"
+     ],
+     "answer": "1",
+     "explanation": "Empat 'awamil ta'sir; berkumpulnya menjamin khuthbah mu'atsirah najihah. (hal. 288–297)"
+    },
+    {
+     "type": "pg",
+     "question": "ثقة الخطيب فيما يقوله تأتي من:",
+     "options": [
+      "كثرة أتباعه",
+      "علو صوته",
+      "العلم واليقين والإخلاص",
+      "طول خطبته"
+     ],
+     "answer": "2",
+     "explanation": "Sami'un merasakan shidq atau kidzb-nya; dalilnya QS Yusuf 108 'ala bashirah. (hal. 288–297)"
+    },
+    {
+     "type": "pg",
+     "question": "المشاركة الوجدانية تعني:",
+     "options": [
+      "أن يشارك الخطيب سامعيه مشاعرهم ويشعر بهمومهم وآلامهم وآمالهم فيشعرون أنه واحد منهم",
+      "أن يشرك الجمهور في الكلام",
+      "أن يوزع الهدايا",
+      "أن يذكر قصصًا عن نفسه"
+     ],
+     "answer": "0",
+     "explanation": "Dalilnya QS at-Taubah 128 tentang Nabi ﷺ yang 'aziz 'alayhi ma 'anittum. (hal. 288–297)"
+    },
+    {
+     "type": "pg",
+     "question": "النفوذ عند الخطيب يأتي من:",
+     "options": [
+      "المال وحده",
+      "المنصب وحده",
+      "قوة الصوت وحدها",
+      "العلم والخلق والسيرة الحسنة والشهرة والمكانة الاجتماعية"
+     ],
+     "answer": "3",
+     "explanation": "Nufudz saja tidak cukup tanpa ilmu dan ikhlash. (hal. 288–297)"
+    },
+    {
+     "type": "pg",
+     "question": "اختيار الألفاظ المؤثرة يقتضي:",
+     "options": [
+      "استخدام ألفاظ صعبة مع العامة",
+      "كلمات قوية تمس القلوب وتحرك المشاعر مناسبة للمقام والمخاطبين وتجنب الكلمات الباردة الميتة",
+      "ألفاظًا سوقية مع العلماء",
+      "الإكثار من الغريب"
+     ],
+     "answer": "1",
+     "explanation": "Dalilnya hadits inna min al-bayan la-sihran (HR al-Bukhari). (hal. 288–297)"
+    },
+    {
+     "type": "pg",
+     "question": "النتيجة الأولى من نتائج الكتاب الست:",
+     "options": [
+      "الخطيب هو الركن الأول",
+      "التجديد ضرورة عصرية",
+      "الخطابة علم وفن يهدف إلى إقناع الجمهور واستمالته وهي وسيلة أصيلة في تبليغ الدعوة الإسلامية",
+      "عوامل التأثير متعددة"
+     ],
+     "answer": "2",
+     "explanation": "Nata'ij khatimah enam, urut dari khithabah, khathib, khuthbah, mukhathabun, tajdid, 'awamil ta'sir. (hal. 298–300)"
+    },
+    {
+     "type": "pg",
+     "question": "النتيجة الخامسة من نتائج الكتاب عن التجديد أنه:",
+     "options": [
+      "ضرورة عصرية وهو إحياء للكتاب والسنة وتحسين للوسائل والمضامين لا تمرد على الأصول والثوابت",
+      "تمرد على الأصول والثوابت",
+      "ترك التراث لتقادمه",
+      "تغيير الأحكام بحسب الهوى"
+     ],
+     "answer": "0",
+     "explanation": "Ringkasan kesimpulan kitab tentang tajdid al-khithab ad-dini. (hal. 298–300)"
+    },
+    {
+     "type": "pg",
+     "question": "أيّ عبارة تلخص نتيجة الكتاب عن المخاطبين؟",
+     "options": [
+      "هم كتلة واحدة لا تختلف",
+      "لا أثر لهم في نجاح الخطبة",
+      "يكفي مخاطبتهم بأسلوب واحد",
+      "هم الركن الثالث أصناف متفاوتون ولا بد من مراعاة أحوالهم وتنويع الأسلوب معهم"
+     ],
+     "answer": "3",
+     "explanation": "Natijah keempat khatimah kitab. (hal. 298–300)"
+    },
+    {
+     "type": "pg",
+     "question": "إذا لم يتأثر المخاطبون بالخطبة فإنها:",
+     "options": [
+      "تحقق غايتها جزئيًّا",
+      "لم تحقق غايتها، لأن التأثير غاية الخطبة وهدفها",
+      "تكون أبلغ",
+      "لا يضر ذلك شيئًا"
+     ],
+     "answer": "1",
+     "explanation": "Ta'tsir adalah ghayah al-khuthbah wa hadafuha. (hal. 288–297)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر عوامل التأثير الأربعة في المخاطبين",
+     "answer": "ثقة الخطيب فيما يقوله واقتناعه به، المشاركة الوجدانية، النفوذ، اختيار الألفاظ المؤثرة.",
+     "explanation": "Empat 'awamil ta'sir fi al-mukhathabin. (hal. 288–297)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر نتائج الكتاب الست في الخاتمة",
+     "answer": "1 الخطابة علم وفن للإقناع والاستمالة ووسيلة أصيلة في الدعوة. 2 الخطيب الركن الأول وله صفاته العشر. 3 الخطبة الركن الثاني ولها إعداد ومراحل وعوامل نجاح وتجديد. 4 المخاطبون الركن الثالث أصناف متفاوتون تراعى أحوالهم وينوع الأسلوب معهم. 5 التجديد ضرورة عصرية إحياء للكتاب والسنة وتحسين للوسائل لا تمرد على الأصول. 6 عوامل التأثير متعددة واجتماعها يضمن نجاح العملية الخطابية.",
+     "explanation": "Enam nata'ij khatimah kitab. (hal. 298–300)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا لا يكفي النفوذ وحده لتأثير الخطيب؟",
+     "answer": "لأن النفوذ مكانة وهيبة تأتي من العلم والخلق والسيرة الحسنة والشهرة والمكانة الاجتماعية، والخطيب ذو النفوذ يؤثر أكثر من غيره لكن النفوذ وحده لا يكفي دون العلم والإخلاص.",
+     "explanation": "Catatan kitab pada 'amil an-nufudz. (hal. 288–297)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: «قل هذه سبيلي أدعو إلى الله على ... أنا ومن اتبعني» [يوسف: 108]",
+     "answer": "بصيرة",
+     "explanation": "Dalil tsiqat al-khathib wa iqtina'uhu. (hal. 288–297)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: اجتماع عوامل التأثير يجعل الخطبة ... ناجحة تحقق غايتها",
+     "answer": "مؤثرة",
+     "explanation": "Kesimpulan bab 'awamil at-ta'tsir. (hal. 288–297)"
+    }
+   ]
+  }
+ ]
+}

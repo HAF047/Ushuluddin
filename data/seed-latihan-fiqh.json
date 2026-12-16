@@ -1,0 +1,1407 @@
+{
+ "kitabName": "✍️ Latihan — Fiqh Muamalat",
+ "darsList": [
+  {
+   "bab": "Al-Buyu'",
+   "judul": "Ta'rif al-Bay', Hukmuhu, wa Aqsaam al-Buyu' (hal. 7-10)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "ما التعريف الاصطلاحي الجامع للبيع؟",
+     "options": [
+      "عقد معاوضة مالية يفيد ملك عين أو منفعة على التأبيد لا على وجه القربة",
+      "تمليك منفعة مؤقتة بعوض",
+      "تمليك مال بلا عوض على وجه القربة",
+      "مبادلة دين بدين إلى أجل"
+     ],
+     "answer": "0",
+     "explanation": "Qaid 'ala at-ta'bid mengeluarkan ijarah, dan 'la 'ala wajh al-qurbah' mengeluarkan hibah/shadaqah/washiyah. (hal. 7)"
+    },
+    {
+     "type": "pg",
+     "question": "يخرج بقيد «على التأبيد» في تعريف البيع:",
+     "options": [
+      "الهبة",
+      "الصدقة",
+      "الإجارة",
+      "الوصية"
+     ],
+     "answer": "2",
+     "explanation": "Ijarah adalah tamlik manfa'ah mu'aqqatah, bukan 'ala at-ta'bid. (hal. 7)"
+    },
+    {
+     "type": "pg",
+     "question": "الأصل في حكم البيع:",
+     "options": [
+      "الوجوب",
+      "الإباحة والجواز",
+      "التحريم",
+      "الكراهة"
+     ],
+     "answer": "1",
+     "explanation": "Asal akad adalah ibahah selama tidak ada dalil larangan; hukum bisa berubah jadi wajib/haram/makruh karena keadaan. (hal. 7-8)"
+    },
+    {
+     "type": "pg",
+     "question": "أي آية تدل على حل البيع صراحة؟",
+     "options": [
+      "﴿وَلَا تُؤْتُوا السُّفَهَاءَ أَمْوَالَكُمْ﴾",
+      "﴿إِنَّمَا النَّسِيءُ زِيَادَةٌ فِي الْكُفْرِ﴾",
+      "﴿وَآخَرُونَ يَضْرِبُونَ فِي الْأَرْضِ﴾",
+      "﴿وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا﴾"
+     ],
+     "answer": "3",
+     "explanation": "Al-Baqarah 275 adalah dalil kitab utama masyru'iyyah al-bay'. (hal. 8)"
+    },
+    {
+     "type": "pg",
+     "question": "مبادلة العين بالنقد تسمى:",
+     "options": [
+      "الصرف",
+      "المقايضة",
+      "السلم",
+      "البيع المطلق"
+     ],
+     "answer": "3",
+     "explanation": "Bay' muthlaq: 'ain dengan naqd, jenis paling umum dan yang dimaksud saat kata bay' disebut mutlak. (hal. 9)"
+    },
+    {
+     "type": "pg",
+     "question": "مبادلة النقد بالنقد كبيع الذهب بالفضة تسمى:",
+     "options": [
+      "المقايضة",
+      "المساومة",
+      "الصرف",
+      "المزايدة"
+     ],
+     "answer": "2",
+     "explanation": "Sharf adalah pertukaran naqd dengan naqd. (hal. 9)"
+    },
+    {
+     "type": "pg",
+     "question": "باع سلعة بمثل الثمن الأول الذي اشتراها به، فهذا بيع:",
+     "options": [
+      "المرابحة",
+      "الوضيعة",
+      "التولية",
+      "المساومة"
+     ],
+     "answer": "2",
+     "explanation": "Tawliyah = seharga modal; murabahah di atas modal, wadhii'ah di bawah modal; ketiganya buyu' al-amanah. (hal. 10)"
+    },
+    {
+     "type": "pg",
+     "question": "سميت المرابحة والتولية والوضيعة بيوع الأمانة لأن:",
+     "options": [
+      "الثمن فيها مؤجل دائما",
+      "البائع مؤتمن في الإخبار برأس المال",
+      "المبيع فيها غائب",
+      "لا يشترط فيها التراضي"
+     ],
+     "answer": "1",
+     "explanation": "Penjual dipercaya memberitahu ra's al-mal dengan jujur. (hal. 10)"
+    },
+    {
+     "type": "flashcard",
+     "question": "عرّف البيع لغة واصطلاحا، وبيّن ما يخرج بقيود التعريف.",
+     "answer": "لغة: مبادلة مال بمال، ويطلق على الشراء أيضا فهو من الأضداد. اصطلاحا: عقد معاوضة مالية يفيد ملك عين أو منفعة على التأبيد لا على وجه القربة. يخرج بـ«على التأبيد» الإجارة، وبـ«لا على وجه القربة» الهبة والصدقة والوصية.",
+     "explanation": "Dua qaid ini yang paling sering ditanyakan sebagai ihtirazat definisi. (hal. 7)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر أدلة مشروعية البيع الأربعة.",
+     "answer": "الكتاب: ﴿وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا﴾ وآية التجارة عن تراض. السنة: باع النبي ﷺ واشترى وأقر الناس، و«كل بيع مبرور». الإجماع على جوازه في الجملة. المعقول: حاجة الناس إلى تبادل ما في أيديهم.",
+     "explanation": "Empat dalil: kitab, sunnah, ijma', ma'qul. (hal. 8-9)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما أقسام البيوع باعتبار موضوع المبادلة؟",
+     "answer": "المطلق: عين بنقد. السلم: دين بعين (ثمن معجل ومبيع مؤجل موصوف). الصرف: نقد بنقد. المقايضة: عين بعين.",
+     "explanation": "Perhatikan salam dalam pembagian kitab ini dirumuskan dayn bi-'ain. (hal. 9)"
+    },
+    {
+     "type": "flashcard",
+     "question": "فرّق بين المزايدة والمساومة وبيوع الأمانة.",
+     "answer": "المزايدة: عرض السلعة ويزيد المشترون في ثمنها فتباع للأكثر. المساومة: بيع دون ذكر رأس المال بتراضي الطرفين على ثمن. الأمانة: يذكر البائع ثمن شرائه فيبيع بأكثر (مرابحة) أو بمثله (تولية) أو بأقل (وضيعة).",
+     "explanation": "Kuncinya: disebut tidaknya ra's al-mal. (hal. 9-10)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: البيع لغة مبادلة مال بمال، وهو من ______ لأنه يطلق على الشراء أيضا.",
+     "answer": "الأضداد",
+     "explanation": "Kata bay' termasuk adhdad karena dipakai untuk menjual dan membeli. (hal. 7)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: قال ﷺ في أفضل الكسب: «عمل الرجل بيده، وكل ______».",
+     "answer": "بيع مبرور",
+     "explanation": "Hadits dalil sunnah atas masyru'iyyah al-bay'. (hal. 8)"
+    }
+   ]
+  },
+  {
+   "bab": "Arkan al-Bay'",
+   "judul": "Ash-Shighah: al-Ijab wa al-Qabul wa In'iqad al-'Aqd (hal. 11-20)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "أركان عقد البيع عند الجمهور:",
+     "options": [
+      "الصيغة فقط",
+      "الصيغة والعاقدان والمحل",
+      "الثمن والمثمن فقط",
+      "الإيجاب والقبول والمجلس"
+     ],
+     "answer": "1",
+     "explanation": "Jumhur: shighah, 'aqidan, mahal. Hanafiyah: shighah saja rukunnya, sisanya syarat; khilafnya lafzhi. (hal. 11)"
+    },
+    {
+     "type": "pg",
+     "question": "الإيجاب في عقد البيع هو:",
+     "options": [
+      "ما صدر ثانيا موافقا للأول",
+      "ما صدر أولا من أحد العاقدين دالا على الرضا بالعقد",
+      "اشتراط الخيار في المجلس",
+      "تسليم الثمن في المجلس"
+     ],
+     "answer": "1",
+     "explanation": "Ijab yang pertama terucap, qabul yang kedua dan harus muwafiq. (hal. 11)"
+    },
+    {
+     "type": "pg",
+     "question": "قال البائع: بعتك هذا الثوب بمائة، فقال المشتري: قبلت بخمسين. الحكم:",
+     "options": [
+      "لا ينعقد لعدم توافق الإيجاب والقبول",
+      "ينعقد بمائة",
+      "ينعقد بخمسين",
+      "ينعقد موقوفا على الإجازة"
+     ],
+     "answer": "0",
+     "explanation": "Syarat shighah: tawafuq ijab-qabul dalam jins, qadr, dan shifah. (hal. 12)"
+    },
+    {
+     "type": "pg",
+     "question": "صيغة «أبيعك» و«بعني» عند جمهور الفقهاء:",
+     "options": [
+      "ينعقد بها العقد مطلقا",
+      "لا ينعقد بها إلا إذا دلت القرينة على إرادة الإنشاء لا الوعد",
+      "تبطل العقد ولو مع القرينة",
+      "تثبت خيار الشرط"
+     ],
+     "answer": "1",
+     "explanation": "Mudhari'/amr/istifham mengandung ihtimal wa'd dan musawamah; madhi yang menunjukkan insya' halan. Malikiyah/Hanabilah: semua yang menunjukkan ridha sah. (hal. 11-12)"
+    },
+    {
+     "type": "pg",
+     "question": "إذا رجع الموجب عن إيجابه قبل قبول المشتري:",
+     "options": [
+      "ينعقد العقد إذا قبل المشتري بعد الرجوع",
+      "ينعقد موقوفا",
+      "لا ينعقد العقد لأن القبول يرد على غير إيجاب قائم",
+      "يثبت للمشتري خيار المجلس"
+     ],
+     "answer": "2",
+     "explanation": "Syarat: mujib tetap pada ijabnya sampai qabul. (hal. 12)"
+    },
+    {
+     "type": "pg",
+     "question": "مجلس العقد في التعاقد بالكتابة هو:",
+     "options": [
+      "مجلس كتابة الكتاب",
+      "مجلس تسليم الثمن",
+      "مجلس وصول الكتاب وقراءته",
+      "مجلس رؤية المبيع"
+     ],
+     "answer": "2",
+     "explanation": "Kitabah harus mustabinah wadhihah dan menunjukkan insya', bukan sekadar wa'd. (hal. 16-18)"
+    },
+    {
+     "type": "pg",
+     "question": "إشارة الأخرس المفهومة في العقود:",
+     "options": [
+      "لا تنعقد بها العقود",
+      "تنعقد في البيع دون غيره",
+      "تحتاج إلى إذن القاضي",
+      "تنعقد بها اتفاقا لأنها تقوم مقام نطقه للضرورة"
+     ],
+     "answer": "3",
+     "explanation": "Isyarah akhras yang mafhumah disepakati; isyarah orang yang mampu bicara diperselisihkan, rajih tidak cukup sendiri. (hal. 18-19)"
+    },
+    {
+     "type": "pg",
+     "question": "القول الراجح في انعقاد البيع بالمعاطاة:",
+     "options": [
+      "عدم الانعقاد مطلقا",
+      "جواز الانعقاد مطلقا وهو قول الجمهور",
+      "الجواز في الأشياء اليسيرة فقط",
+      "الجواز بشرط الإشهاد"
+     ],
+     "answer": "1",
+     "explanation": "Jumhur Hanafiyah/Malikiyah/Hanabilah membolehkan karena 'urf dan ridha tercapai dengan fi'l; Syafi'iyah masyhur menolak. (hal. 19-20)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر شروط الصيغة اللفظية السبعة.",
+     "answer": "لغة مفهومة من الطرفين؛ دلالة على الإنشاء (الماضي أصلا)؛ توافق الإيجاب والقبول؛ اتحاد مجلس العقد بلا فاصل إعراض؛ بقاء الموجب على إيجابه؛ بقاء أهلية المتعاقدين؛ بقاء محل البيع على حاله حتى القبول.",
+     "explanation": "Tujuh syarat ini inti mabhath shighah. (hal. 11-13)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما المعاطاة؟ وما مذاهب الفقهاء فيها مع الترجيح؟",
+     "answer": "أخذ المشتري السلعة محددة الثمن ودفع الثمن دون كلام أو بكلام من أحدهما فقط. الجمهور: جائزة مطلقا للعرف وحصول الرضا بالفعل. الشافعية في المشهور: لا تنعقد لأن الرضا خفي يحتاج لفظا. وقيل: تجوز في اليسير دون النفيس. الراجح قول الجمهور.",
+     "explanation": "Contohnya belanja di toko/swalayan tanpa ijab-qabul lisan. (hal. 19-20)"
+    },
+    {
+     "type": "flashcard",
+     "question": "متى ينعقد العقد بالكتابة وبالإشارة؟",
+     "answer": "بالكتابة إذا كانت مستبينة واضحة دالة على إنشاء العقد لا الوعد، ومجلسه مجلس وصول الكتاب وقراءته، ويدخل فيه وسائل الاتصال الحديثة إذا تحقق الرضا وانتفى الغرر. وبالإشارة المفهومة من الأخرس اتفاقا، أما القادر على النطق فالراجح أن إشارته لا تكفي وحدها.",
+     "explanation": "Dua wasilah pengganti lafazh. (hal. 16-19)"
+    },
+    {
+     "type": "flashcard",
+     "question": "لماذا يشترط اتحاد مجلس العقد؟ ومتى يبطل الإيجاب؟",
+     "answer": "لأن مجلس العقد يجمع المتفرقات، والعبرة فيه بالعرف. يبطل الإيجاب إذا انصرف أحد الطرفين عن المجلس أو اشتغل بما يدل على الإعراض، أو رجع الموجب قبل القبول، أو زالت أهلية أحدهما، أو هلك المبيع قبل القبول.",
+     "explanation": "Semua ini pemutus hubungan ijab-qabul. (hal. 12-13)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: العبرة في العقود بالمقاصد والمعاني لا ______ والمباني.",
+     "answer": "بالألفاظ",
+     "explanation": "Kaidah yang dipakai Malikiyah/Hanabilah untuk membolehkan semua yang menunjukkan ridha. (hal. 12)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: مجلس العقد يجمع ______، والعبرة في اتحاده بالعرف.",
+     "answer": "المتفرقات",
+     "explanation": "Alasan syarat ittihad al-majlis. (hal. 12)"
+    }
+   ]
+  },
+  {
+   "bab": "Arkan al-Bay'",
+   "judul": "Al-'Aqidan: al-Ahliyah, al-Bulugh wa ar-Rushd, al-Fudhuli (hal. 20-26)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "تصرفات الصبي المميز الدائرة بين النفع والضرر كالبيع والشراء:",
+     "options": [
+      "تتوقف على إجازة الولي عند الحنفية والمالكية، ولا تصح عند الشافعية والحنابلة في المشهور",
+      "تصح مطلقا",
+      "باطلة عند الجميع",
+      "تصح بإذن القاضي فقط"
+     ],
+     "answer": "0",
+     "explanation": "Nafi' mahdh sah, dharr mahdh tidak sah, da'ir bainahuma diperselisihkan. (hal. 20)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع المكره بغير حق عند الحنفية:",
+     "options": [
+      "باطل لا ينعقد",
+      "صحيح لازم",
+      "يصح مع خيار الشرط",
+      "ينعقد موقوفا على إجازة المكره بعد زوال الإكراه"
+     ],
+     "answer": "3",
+     "explanation": "Jumhur: tidak sah karena ridha syarat; Hanafiyah: mawquf 'ala ijazah. (hal. 20-21)"
+    },
+    {
+     "type": "pg",
+     "question": "الرشد الذي يستحق به الإنسان تسلم ماله هو:",
+     "options": [
+      "بلوغ ثماني عشرة سنة فقط",
+      "حسن التصرف في المال",
+      "الاحتلام",
+      "الإنبات"
+     ],
+     "answer": "1",
+     "explanation": "Bulugh saja tidak cukup; harus bersama rushd, berdasarkan an-Nisa 6. (hal. 21)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع الفضولي عند الحنفية والمالكية:",
+     "options": [
+      "باطل",
+      "صحيح نافذ ولو رد المالك",
+      "يصح في المنقول دون العقار",
+      "ينعقد موقوفا على إجازة المالك"
+     ],
+     "answer": "3",
+     "explanation": "Syafi'iyah/Hanabilah masyhur: bathil dengan dalil 'la tabi' ma laysa 'indak'; rajih kitab: mawquf. (hal. 21)"
+    },
+    {
+     "type": "pg",
+     "question": "أي علامة بلوغ مختصة بالأنثى؟",
+     "options": [
+      "الاحتلام",
+      "الإنبات",
+      "غلظ الصوت",
+      "الحيض والحمل"
+     ],
+     "answer": "3",
+     "explanation": "Ihtilam dan inbat musytarakah; haidh dan haml khusus perempuan. (hal. 22-24)"
+    },
+    {
+     "type": "pg",
+     "question": "القول الراجح في الكتاب في سن البلوغ عند عدم ظهور علامة:",
+     "options": [
+      "خمس عشرة سنة قمرية",
+      "تمام تسع عشرة سنة",
+      "سبع عشرة سنة للذكر والأنثى",
+      "استكمال ثماني عشرة سنة وهو قول المالكية"
+     ],
+     "answer": "3",
+     "explanation": "Syafi'iyah/Hanabilah 15 tahun dengan hadits Ibn 'Umar; Zhahiriyah 19; rajih kitab Malikiyah 18. (hal. 24-26)"
+    },
+    {
+     "type": "pg",
+     "question": "دليل من قال إن الإنبات علامة على البلوغ:",
+     "options": [
+      "حديث ابن عمر يوم الخندق",
+      "آية بلوغ الأشد",
+      "حكم سعد بن معاذ في بني قريظة وكشف المؤتزر",
+      "حديث لا خلابة"
+     ],
+     "answer": "2",
+     "explanation": "Juga kitab 'Umar tentang jizyah bagi yang telah jarat 'alaihi al-mawasi. (hal. 22-23)"
+    },
+    {
+     "type": "pg",
+     "question": "السفيه المبذر المحجور عليه:",
+     "options": [
+      "تنفذ تصرفاته المالية مطلقا",
+      "يصح بيعه دون شرائه",
+      "يحجر عليه في النكاح فقط",
+      "لا تنفذ تصرفاته المالية إلا بإذن وليه"
+     ],
+     "answer": "3",
+     "explanation": "Dalilnya an-Nisa 5-6, menjaga hartanya. (hal. 21)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر شروط العاقدين الأربعة.",
+     "answer": "الأهلية (بالغ عاقل رشيد)؛ الاختيار بلا إكراه؛ عدم الحجر؛ الملك للمبيع أو الإذن ببيعه بوكالة أو ولاية.",
+     "explanation": "Empat syarat 'aqidan. (hal. 20-21)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما علامات البلوغ المشتركة والمختصة؟ وما الراجح في الإنبات؟",
+     "answer": "المشتركة: الاحتلام والإنبات. المختصة بالأنثى: الحيض والحمل. الإنبات فيه ثلاثة أقوال، والراجح أنه علامة على البلوغ كما ذهب الجمهور بشرط ألا يسبقه احتلام أو سن محددة.",
+     "explanation": "Tanda tambahan Malikiyah/Syafi'iyah hanya amarat musa'idah. (hal. 22-24)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر مذاهب سن البلوغ عند عدم العلامة مع أدلتها والترجيح.",
+     "answer": "18 سنة: أبو حنيفة (والجارية 17) والمالكية، بدليل بلوغ الأشد. 15 سنة قمرية: الشافعية والحنابلة ورواية عن أبي حنيفة، بحديث ابن عمر. 19 سنة: الظاهرية للتيقن. الراجح في الكتاب: استكمال 18 سنة (المالكية).",
+     "explanation": "Tiga madzhab umur bulugh. (hal. 24-26)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما بيع الفضولي؟ وما حكمه مع الترجيح؟",
+     "answer": "بيع مال الغير بغير إذنه. الحنفية والمالكية: ينعقد موقوفا على إجازة المالك. الشافعية والحنابلة في المشهور: باطل لحديث «لا تبع ما ليس عندك». الراجح الوقف على الإجازة لمصلحة المالك والتيسير.",
+     "explanation": "Fudhuli = menjual tanpa wilaya/wakala. (hal. 21)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: لا يكفي البلوغ وحده لتسلم المال، بل لا بد معه من ______.",
+     "answer": "الرشد",
+     "explanation": "Rushd = husn at-tasharruf fi al-mal. (hal. 21, 26)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: قال ﷺ لحكيم بن حزام: «لا تبع ما ______».",
+     "answer": "ليس عندك",
+     "explanation": "Dalil yang menolak bay' al-fudhuli dan bay' al-'ain al-gha'ibah. (hal. 21)"
+    }
+   ]
+  },
+  {
+   "bab": "Arkan al-Bay'",
+   "judul": "Mahal al-'Aqd: Syuruth al-Mutsman wa ats-Tsaman (hal. 27-44)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "شروط المثمن الأربعة هي أن يكون:",
+     "options": [
+      "معلوما ومقبوضا ومؤجلا ومثليا",
+      "طاهرا وموزونا ومكيلا ومعدودا",
+      "مالا متقوما طاهر العين، موجودا، مقدورا على تسليمه، معلوما",
+      "موجودا وغائبا وموصوفا ومؤجلا"
+     ],
+     "answer": "2",
+     "explanation": "Empat syarat mutsman adalah kerangka mabhath mahal al-'aqd. (hal. 27)"
+    },
+    {
+     "type": "pg",
+     "question": "حديث جابر «إن الله حرم بيع الخمر والميتة والخنزير والأصنام» دليل على شرط:",
+     "options": [
+      "الوجود",
+      "القدرة على التسليم",
+      "طهارة العين وكونه مالا متقوما",
+      "العلم بالمبيع"
+     ],
+     "answer": "2",
+     "explanation": "Termasuk larangan menjual syuhum al-maytah walau bermanfaat. (hal. 27-28)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع حبل الحبلة وبيع الملاقيح ممنوع لأنه:",
+     "options": [
+      "مجهول الثمن",
+      "غير مقدور على تسليمه فقط",
+      "معدوم وقت التعاقد وفيه غرر",
+      "من بيوع الأمانة"
+     ],
+     "answer": "2",
+     "explanation": "Ma'dum: janin unta dan air pejantan, belum wujud. (hal. 29)"
+    },
+    {
+     "type": "pg",
+     "question": "الراجح في بيع الثمار قبل بدو صلاحها:",
+     "options": [
+      "يجوز مطلقا",
+      "يجوز بشرط التبقية حتى تطيب",
+      "يجوز إذا كان الثمن مؤجلا",
+      "لا يجوز إلا بشرط القطع في الحال"
+     ],
+     "answer": "3",
+     "explanation": "Jumhur melarang mutlak; rajih kitab: boleh hanya dengan syarth al-qath' fil-hal, mengumpulkan hadits dan menolak gharar. (hal. 29-31)"
+    },
+    {
+     "type": "pg",
+     "question": "الزروع ذات البطون المتلاحقة كالطماطم والقثاء، الراجح في بيعها:",
+     "options": [
+      "الجواز ببدو صلاح أغلبها وهو قول المالكية وابن تيمية وابن القيم",
+      "المنع مطلقا",
+      "الجواز قبل بدو الصلاح",
+      "الجواز إذا كان الثمن نقدا فقط"
+     ],
+     "answer": "0",
+     "explanation": "Alasannya ghalabat as-salamah dan raf' al-haraj; buthun mutaba'idah seperti lemon dijual per buthn. (hal. 31-32)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع السمك قبل صيده والطيور في الهواء:",
+     "options": [
+      "جائز عند الجمهور",
+      "جائز إذا وصف وصفا منضبطا",
+      "جائز مع خيار الرؤية",
+      "لا يجوز باتفاق الفقهاء لعدم القدرة على التسليم"
+     ],
+     "answer": "3",
+     "explanation": "Mubah sebelum istiila' tidak maqdur at-taslim dan gharar. (hal. 33)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع شاة من غنم البائع دون تعيين، الراجح:",
+     "options": [
+      "لا يصح عند جمهور العلماء لما فيه من غرر يؤدي إلى النزاع",
+      "يجوز عند الجمهور",
+      "يجوز إذا تساوت الأغنام",
+      "يجوز مع خيار الشرط"
+     ],
+     "answer": "0",
+     "explanation": "Qimiyyat berbeda nilai dan raghbah; Malikiyah membolehkan bila sejenis dan nilainya berdekatan, Hanafiyah membedakan jahalah yasir/syadid. (hal. 36-37)"
+    },
+    {
+     "type": "pg",
+     "question": "شراء أربعة كيلوغرامات من الزيت دون تعيين عينها:",
+     "options": [
+      "يصح لأن السلعة مثلية لا تتفاوت آحادها",
+      "لا يصح للجهالة",
+      "يصح مع خيار العيب فقط",
+      "لا يصح إلا بعد الرؤية"
+     ],
+     "answer": "0",
+     "explanation": "Mitsli yang ajza'nya sama tidak dirugikan oleh ketiadaan ta'yin. (hal. 37)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع العين الغائبة الموصوفة بكل صفاتها المنضبطة، الراجح في الكتاب:",
+     "options": [
+      "صحيح لازم وليس للمشتري الخيار عند الرؤية إلا إذا تخلفت صفة",
+      "باطل مطلقا",
+      "صحيح مع خيار الرؤية دائما",
+      "موقوف على إجازة البائع"
+     ],
+     "answer": "0",
+     "explanation": "Tanpa wasf: akad sah dengan khiyar ru'yah; dengan wasf kamil: lazim. (hal. 39-41)"
+    },
+    {
+     "type": "pg",
+     "question": "إذا كان في البلد نقود مختلفة رواجها على السواء وباع بدراهم مطلقة:",
+     "options": [
+      "يصح وينصرف إلى أيها شاء المشتري",
+      "يصح وينصرف إلى الأقل قيمة",
+      "يصح مع خيار المجلس",
+      "لا يصح حتى توصف النقود وتتميز"
+     ],
+     "answer": "3",
+     "explanation": "Bila satu naqd atau satu yang ghalib rawaj, sah dan berpaling kepadanya. (hal. 43-44)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر شروط المثمن وشروط الثمن.",
+     "answer": "المثمن: مال متقوم طاهر العين، موجود مؤكد الوجود، مقدور على تسليمه، معلوم علما ينفي الجهالة المفضية للنزاع. الثمن: معلوم برؤية أو وصف، ومعلوم المقدار.",
+     "explanation": "Kerangka mahal al-'aqd. (hal. 27, 43)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما معنى بدو الصلاح؟ وما حكم بيع الثمار قبله؟",
+     "answer": "يختلف من نبات لآخر عند الجمهور وهو الراجح: بالحلاوة كالقصب، أو النضج كالتين، أو اللون كالبلح (يزهو يحمر أو يصفر). وبيعها قبله بشرط التبقية ممنوع اتفاقا، والراجح منعه إلا بشرط القطع في الحال.",
+     "explanation": "Hadits: 'ara'ita in mana'a Allahu ats-tsamarah bima ya'khudzu ahadukum mal akhih. (hal. 29-32)"
+    },
+    {
+     "type": "flashcard",
+     "question": "فرّق بين مجهول الجنس ومجهول النوع ومجهول العين في القيميات والمثليات.",
+     "answer": "مجهول الجنس (بعتك شيئا): باطل اتفاقا. مجهول النوع (فرسي وله أفراس): الجمهور على المنع. مجهول العين في القيميات (شاة من غنمي): الراجح المنع للغرر. غير المعين من المثليات المتساوية الأجزاء: يصح.",
+     "explanation": "Tingkat jahalah menentukan hukum. (hal. 35-37)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما حكم بيع الآبق والضال؟ وبيع الأعمى وشراؤه؟",
+     "answer": "الآبق: الجمهور لا يصح إن تعذر الحصول عليه ويجوز إن أمكن أخذه، والحنابلة لا يصح مطلقا، والراجح قول الجمهور. الأعمى: الجمهور يجوز بيعه وشراؤه ويقوم الوصف مقام الرؤية، وهو الراجح للعرف.",
+     "explanation": "Dua aplikasi syarat qudrah dan 'ilm. (hal. 33, 41-42)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الجلد إذا دبغ فقد ______، فيجوز بيعه لقوله ﷺ: «أيما إهاب دبغ فقد طهر».",
+     "answer": "طهر",
+     "explanation": "Berlaku untuk kulit hewan ma'kul maupun ghair ma'kul. (hal. 28)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الثمن اصطلاحا اسم لما في ______ ولا يتعين بالتعيين.",
+     "answer": "الذمة",
+     "explanation": "Seperti dirham/dinar dan mata uang kertas masa kini. (hal. 43)"
+    }
+   ]
+  },
+  {
+   "bab": "Al-Buyu' asy-Sya'i'ah",
+   "judul": "Bay' al-Juzaf, at-Taqsith, wa Awwal al-Murabahah (hal. 44-47)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "بيع الجزاف اصطلاحا هو:",
+     "options": [
+      "بيع السلعة برأس مالها وربح معلوم",
+      "بيع مؤجل الثمن على أقساط",
+      "بيع ما يكال أو يوزن أو يعد بلا كيل أو وزن أو عد وإنما بالظن والتقدير",
+      "بيع الثمر بالتمر كيلا"
+     ],
+     "answer": "2",
+     "explanation": "Juzaf = taksiran tanpa takaran/timbangan/hitungan. (hal. 44)"
+    },
+    {
+     "type": "pg",
+     "question": "من شروط بيع الجزاف:",
+     "options": [
+      "أن يعلم البائع مقدار المبيع دون المشتري",
+      "أن يكون الثمن مؤجلا",
+      "أن يكون المبيع مرئيا للبائع والمشتري",
+      "أن يكون المبيع غائبا موصوفا"
+     ],
+     "answer": "2",
+     "explanation": "Syarat lain: tidak terlalu banyak, keduanya jahil kadar, sulit dihitung/ditimbang, tanah rata. (hal. 45)"
+    },
+    {
+     "type": "pg",
+     "question": "إذا علم أحد المتعاقدين مقدار المبيع الجزاف دون الآخر:",
+     "options": [
+      "فللآخر الخيار في البيع",
+      "بطل البيع",
+      "لزم البيع بلا خيار",
+      "وجب إعادة الوزن"
+     ],
+     "answer": "0",
+     "explanation": "Syarat juzaf: keduanya sama-sama tidak tahu kadar persis. (hal. 45)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع التقسيط هو:",
+     "options": [
+      "تعجيل المبيع وتأجيل الثمن على أقساط معلومة محددة",
+      "تعجيل الثمن وتأجيل المبيع",
+      "بيع السلعة بثمنها وربح معلوم",
+      "تمويل البنك للشراء بزيادة"
+     ],
+     "answer": "0",
+     "explanation": "Taqsith termasuk buyu' nasi'ah dengan tsaman dicicil. (hal. 46)"
+    },
+    {
+     "type": "pg",
+     "question": "حكم بيع التقسيط عند جمهور العلماء وهو الراجح:",
+     "options": [
+      "محرم لأنه ربا",
+      "جائز في السيارات دون غيرها",
+      "مكروه",
+      "صحيح جائز إذا كان الثمن والأقساط والآجال معلومة"
+     ],
+     "answer": "3",
+     "explanation": "Ijma' atas bay' al-ajal; yang diharamkan sebagian ulama karena ziyadah muqabil al-ajal ditolak rajih. (hal. 46-47)"
+    },
+    {
+     "type": "pg",
+     "question": "صورة التقسيط المحرم المذكورة في الكتاب هي:",
+     "options": [
+      "اتفاق التاجر مع البنك أن يمول مبيعاته نقدا ويستوفي من المشتري ما دفعه مع زيادة مقابل التأجيل",
+      "شراء سيارة بأقساط معلومة من البائع",
+      "بيع الجزاف دون وزن",
+      "المرابحة بربح معلوم"
+     ],
+     "answer": "0",
+     "explanation": "Hakikatnya qardh bi-ziyadah karena bank tidak menjual barang. (hal. 47)"
+    },
+    {
+     "type": "pg",
+     "question": "المرابحة اصطلاحا في جملتها:",
+     "options": [
+      "بيع بمثل الثمن الأول فقط",
+      "بيع بأقل من رأس المال",
+      "بيع السلعة برأس مالها وربح معلوم يخبر به البائع المشتري",
+      "بيع دون ذكر رأس المال"
+     ],
+     "answer": "2",
+     "explanation": "Murabahah termasuk buyu' al-amanah dan ja'izah menurut jumhur; rinciannya di luar batas hal. 47. (hal. 47)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر شروط بيع الجزاف الخمسة.",
+     "answer": "رؤية المبيع من الطرفين؛ ألا يكون كثيرا جدا يصعب تقديره؛ جهل الطرفين بمقداره وإلا فللآخر الخيار؛ مشقة عدّه أو وزنه؛ استواء الأرض إن كان عليها.",
+     "explanation": "Lima syarat penolak gharar juzaf. (hal. 45)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما شروط جواز بيع التقسيط؟ وما صورته المحرمة؟",
+     "answer": "أن يكون الثمن معلوما من أول العقد والأقساط معلومة المقدار والآجال وأن يختار المشتري صورة واحدة قبل إتمام العقد. والمحرم: تمويل البنك للشراء نقدا واستيفاؤه من المشتري مع زيادة مقابل التأجيل، فهو قرض بزيادة.",
+     "explanation": "Beda jual beli nyata dan qardh ribawi. (hal. 46-47)"
+    },
+    {
+     "type": "flashcard",
+     "question": "عرّف المرابحة لغة واصطلاحا واذكر صورتها وحكمها في حدود المقرر.",
+     "answer": "لغة من الربح وهو الزيادة. اصطلاحا: بيع برأس المال وربح معلوم، كأن يقول: اشتريتها بمائة وأبيعكها بربح عشرة، أو ده يازده. وهي من بيوع الأمانة وجائزة عند الحنفية والمالكية والشافعية؛ وبقية أدلتها وشروطها بعد ص 47 خارج المقرر.",
+     "explanation": "Hanya awal murabahah yang masuk kisi. (hal. 47)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الجزاف رخصة لدفع ______، فإذا لم يشق عد المبيع أو وزنه لم يصح بيعه جزافا.",
+     "answer": "المشقة",
+     "explanation": "Syarat keempat juzaf. (hal. 45)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: شروط المعاملة الربوية إذا اجتمعت حرمت: اتحاد الجنس، والأجل، و______ مقابل الأجل.",
+     "answer": "الزيادة",
+     "explanation": "Tidak berkumpul dalam taqsith yang sah karena mubadalah barang dengan uang. (hal. 47)"
+    }
+   ]
+  },
+  {
+   "bab": "Ar-Riba",
+   "judul": "Riba an-Nasi'ah wa 'Illat ar-Riba (hal. 75-80)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "ربا النسيئة اصطلاحا هو:",
+     "options": [
+      "البيع إلى أجل مع الزيادة في أحد البدلين في مقابلة التأخير، أو بيع الأموال الربوية بجنسها مع تأخير قبض أحد البدلين",
+      "التفاضل في بيع الجنس الواحد يدا بيد",
+      "بيع السلعة برأس مالها وربح معلوم",
+      "بيع الثمر قبل بدو صلاحه"
+     ],
+     "answer": "0",
+     "explanation": "Nasi'ah = ta'khir qabd salah satu badal ribawi. (hal. 75)"
+    },
+    {
+     "type": "pg",
+     "question": "حكم ربا النسيئة:",
+     "options": [
+      "مكروه",
+      "محرم بإجماع الأمة",
+      "جائز إذا تساوى البدلان",
+      "جائز في اختلاف الجنس"
+     ],
+     "answer": "1",
+     "explanation": "Walau badal sama kadar, ta'khir qabd tetap riba nasi'ah haram. (hal. 75)"
+    },
+    {
+     "type": "pg",
+     "question": "الأصناف الستة الربوية المذكورة في الحديث هي:",
+     "options": [
+      "الذهب والفضة والأرز والذرة والتمر والزيت",
+      "البر والشعير والتمر والزبيب والملح والخل",
+      "الذهب والفضة والبر والشعير والتمر والملح",
+      "النقدان واللحم واللبن والتمر والبر والملح"
+     ],
+     "answer": "2",
+     "explanation": "Enam asnaf yang disepakati haram tafadhul bila sejenis. (hal. 75-76)"
+    },
+    {
+     "type": "pg",
+     "question": "علة ربا الفضل عند الحنفية والمشهور عند الحنابلة:",
+     "options": [
+      "الجنس والقدر كيلا أو وزنا",
+      "الطعم مع الجنس",
+      "الاقتيات والادخار",
+      "الثمنية فقط"
+     ],
+     "answer": "0",
+     "explanation": "Maka kapas, besi, tembaga pun ribawi bila sejenis karena mawzun. (hal. 76)"
+    },
+    {
+     "type": "pg",
+     "question": "علة الربا عند المالكية في المطعومات:",
+     "options": [
+      "الاقتيات والادخار مع الجنس",
+      "الطعم وحده",
+      "الكيل والوزن",
+      "الثمنية"
+     ],
+     "answer": "0",
+     "explanation": "Dan pada atsman 'illahnya ats-tsamaniyah. (hal. 76-77)"
+    },
+    {
+     "type": "pg",
+     "question": "علة الربا عند الشافعية في المطعومات:",
+     "options": [
+      "الاقتيات والادخار",
+      "الطعم مع الجنس",
+      "الوزن مع الجنس",
+      "الادخار وحده"
+     ],
+     "answer": "1",
+     "explanation": "Math'um mencakup muqtat, mutafakkah, dan mutadawa/mushlih seperti garam dan rempah. (hal. 77-78)"
+    },
+    {
+     "type": "pg",
+     "question": "إذا اختلفت الأجناس الربوية كالبر بالشعير:",
+     "options": [
+      "حرم التفاضل والتأخير",
+      "جاز التفاضل والتأخير",
+      "وجب التماثل دون التقابض",
+      "جاز التفاضل ووجب التقابض يدا بيد"
+     ],
+     "answer": "3",
+     "explanation": "Dalil: 'fa-idza ikhtalafat hadzihi al-ashnaf fa-bi'u kaifa syi'tum idza kana yadan bi-yad'. (hal. 78-79)"
+    },
+    {
+     "type": "pg",
+     "question": "أنواع التمر كالبرني والسكري والإبراهيمي تعد:",
+     "options": [
+      "أجناسا مختلفة يجوز فيها التفاضل",
+      "ليست أموالا ربوية",
+      "جنسا واحدا في النسيئة دون الفضل",
+      "جنسا واحدا لأن الاسم الخاص بها هو التمر، فيحرم التفاضل ويجب التماثل"
+     ],
+     "answer": "3",
+     "explanation": "Patokannya al-ism al-khash. (hal. 78)"
+    },
+    {
+     "type": "flashcard",
+     "question": "عرّف ربا النسيئة لغة واصطلاحا واذكر حكمه.",
+     "answer": "لغة التأخير، ومنه النسيء. اصطلاحا: البيع إلى أجل مع الزيادة في أحد البدلين مقابلة التأخير، أو بيع الأموال الربوية مع تأخير قبض أحد البدلين. وهو محرم بإجماع الأمة ولو تساوى البدلان قدرا.",
+     "explanation": "Awal bab riba (ta'rif umum dan fadhl) di luar kisi; nasi'ah yang masuk. (hal. 75)"
+    },
+    {
+     "type": "flashcard",
+     "question": "قارن علة الربا عند الحنفية والمالكية والشافعية.",
+     "answer": "الحنفية والمشهور عند الحنابلة: الجنس والقدر كيلا أو وزنا. المالكية: الاقتيات والادخار مع الجنس في المطعومات والثمنية في الأثمان. الشافعية: الطعم مع الجنس في المطعومات والثمنية في النقدين.",
+     "explanation": "Tiga 'illah yang wajib hafal. (hal. 75-78)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما الفرق بين الجنس والنوع في الأموال الربوية؟ وما أثر اتحاد الجنس واختلافه؟",
+     "answer": "الجنس شامل لأشياء مختلفة باختلاف صورها والنوع باختلاف أسمائها، والمراد الجنس الأخص؛ فكل ما اتفق في الاسم الخاص جنس واحد كأنواع التمر. اتحاد الجنس يوجب التماثل والتقابض ويحرم التفاضل، واختلافه يجيز التفاضل مع وجوب التقابض.",
+     "explanation": "Kaidah tamatsul dan taqabudh. (hal. 78-79)"
+    },
+    {
+     "type": "flashcard",
+     "question": "هل اللحوم جنس واحد أم أجناس مختلفة؟",
+     "answer": "المالكية في المعتمد ورواية عن أحمد: جنس واحد فلا تباع إلا مثلا بمثل. الجمهور: أجناس مختلفة باختلاف أصولها فيجوز التفاضل مع التقابض، وهو الراجح في الكتاب لأن الاسم الخاص مختلف.",
+     "explanation": "Contoh penerapan ikhtilaf al-jins. (hal. 79-80)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: قال ﷺ: «فإذا اختلفت هذه الأصناف فبيعوا كيف شئتم إذا كان ______».",
+     "answer": "يدا بيد",
+     "explanation": "Syarat taqabudh saat jenis berbeda. (hal. 75, 79)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الاقتيات ما يقتات به الإنسان، والادخار ما لا يفسد بتأخيره إلى أمد ينتفع به فيه ______.",
+     "answer": "عادة",
+     "explanation": "Dua unsur 'illah Malikiyah. (hal. 76-77)"
+    }
+   ]
+  },
+  {
+   "bab": "Ar-Riba",
+   "judul": "Ar-Riba fi al-Lahm, ar-Ruthab bi at-Tamr, wa Bay' al-'Inah (hal. 80-94)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "بيع اللحم المذبوح بحيوان حي من جنسه عند جمهور الفقهاء:",
+     "options": [
+      "جائز يدا بيد",
+      "جائز إذا تساوى الوزن ظنا",
+      "غير جائز للنهي ولجهالة مقدار اللحم في الحيوان",
+      "جائز مع خيار الشرط"
+     ],
+     "answer": "2",
+     "explanation": "Abu Hanifah/Abu Yusuf membolehkan karena hewan bukan daging; rajih jumhur. (hal. 81-84)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع لحم بقر بشاة حية:",
+     "options": [
+      "محرم عند الجميع",
+      "جائز مع التأجيل",
+      "من بيع العينة",
+      "جائز عند أكثر الفقهاء لاختلاف الجنس بشرط التقابض عند من يرى اللحوم أجناسا ربوية"
+     ],
+     "answer": "3",
+     "explanation": "Beda jenis menghilangkan 'illah larangan. (hal. 84)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع الرطب بالتمر هو من:",
+     "options": [
+      "بيع المزابنة المنهي عنه",
+      "بيع الجزاف",
+      "بيوع الأمانة",
+      "بيع التقسيط"
+     ],
+     "answer": "0",
+     "explanation": "Muzabanah: menjual tsamar dengan tamr secara takaran, dan anggur dengan kismis. (hal. 84-85)"
+    },
+    {
+     "type": "pg",
+     "question": "علة منع بيع الرطب بالتمر في حديث سعد بن أبي وقاص:",
+     "options": [
+      "جهالة الثمن",
+      "عدم رؤية المبيع",
+      "أن الرطب ينقص إذا يبس فهو بيع ربوي بجنسه مع الجهل بالتماثل",
+      "تأجيل الثمن"
+     ],
+     "answer": "2",
+     "explanation": "Al-jahl bit-tamatsul kal-'ilm bit-tafadhul dalam bab riba. (hal. 85-86)"
+    },
+    {
+     "type": "pg",
+     "question": "من شروط بيع العرايا المستثنى:",
+     "options": [
+      "أن يكون الثمن مؤجلا",
+      "أن يزيد على خمسة أوسق",
+      "ألا يزيد على خمسة أوسق وأن يكون المشتري محتاجا إلى أكل الرطب وأن يتقابضا في المجلس",
+      "أن يكون البائع محتاجا إلى النقد"
+     ],
+     "answer": "2",
+     "explanation": "'Araya rukhshah untuk fakir yang tidak punya uang tunai. (hal. 86-89)"
+    },
+    {
+     "type": "pg",
+     "question": "صورة بيع العينة المشهورة:",
+     "options": [
+      "بيع سلعة بثمن مؤجل ثم شراؤها من المشتري نفسه نقدا بأقل من الثمن المؤجل",
+      "بيع سلعة نقدا ثم شراؤها مؤجلا بأكثر",
+      "بيع سلعة برأس مالها وربح معلوم",
+      "بيع ثمر نخلة بخرصها تمرا"
+     ],
+     "answer": "0",
+     "explanation": "Hasilnya pembeli dapat uang tunai dan berutang lebih besar; barang hanya hilah. (hal. 89-90)"
+    },
+    {
+     "type": "pg",
+     "question": "حكم بيع العينة عند جمهور الفقهاء وهو الراجح:",
+     "options": [
+      "جائز لأن كل عقد مستقل",
+      "مكروه",
+      "جائز إذا توسط ثالث",
+      "محرم باطل لأنه ذريعة إلى الربا وقرض بزيادة"
+     ],
+     "answer": "3",
+     "explanation": "Syafi'iyah membolehkan zhahirnya; perantara ketiga tidak mengubah hukum bila tujuannya hilah. (hal. 90-94)"
+    },
+    {
+     "type": "pg",
+     "question": "الفرق الجوهري بين العينة والتقسيط:",
+     "options": [
+      "التقسيط ثمنه مؤجل والعينة ثمنها معجل",
+      "العينة فيها خيار والتقسيط لا خيار فيه",
+      "التقسيط يقصد به المشتري السلعة وينتفع بها، والعينة يقصد بها النقد وترجع السلعة لبائعها الأول",
+      "لا فرق بينهما"
+     ],
+     "answer": "2",
+     "explanation": "Karena itu taqsith ja'iz dan 'inah haram. (hal. 94)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما حكم بيع اللحم بالحيوان من جنسه ومن غير جنسه؟",
+     "answer": "من جنسه: الجمهور على المنع للنهي وجهالة مقدار اللحم في الحي، وأبو حنيفة وأبو يوسف على الجواز لأن الحيوان ليس بلحم، والراجح الجمهور. من غير جنسه: جائز عند الأكثر لاختلاف الجنس بشرط التقابض عند من يعد اللحوم أجناسا ربوية.",
+     "explanation": "Dua gambar lahm bil-hayawan. (hal. 81-84)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما المزابنة؟ وما حكم بيع الرطب بالتمر واستثناؤه؟",
+     "answer": "المزابنة بيع الثمر بالتمر كيلا والكرم بالزبيب كيلا. وبيع الرطب بالتمر ممنوع عند الجمهور لحديث «أينقص الرطب إذا يبس؟» وللجهل بالتماثل. واستثنيت العرايا: ثمر نخلة أو نخلتين بخرصها تمرا، بشرط ألا تزيد على خمسة أوسق وحاجة المشتري والتقابض في المجلس.",
+     "explanation": "Istitsna' 'araya dengan tiga syarat. (hal. 84-89)"
+    },
+    {
+     "type": "flashcard",
+     "question": "عرّف بيع العينة واذكر حكمه وأدلته والترجيح.",
+     "answer": "بيع سلعة بثمن مؤجل ثم شراؤها من المشتري نقدا بأقل، فيحصل على النقد ويثبت في ذمته أكثر منه. الجمهور: محرم باطل سدا للذرائع، بحديث «إذا تبايعتم بالعينة...» وقول عائشة في قصة زيد بن أرقم. الشافعية: جائز ظاهرا لاستقلال العقدين. الراجح التحريم.",
+     "explanation": "'Inah = qardh bi-ziyadah terselubung. (hal. 89-94)"
+    },
+    {
+     "type": "flashcard",
+     "question": "فرّق بين العينة والتقسيط والعرايا.",
+     "answer": "التقسيط بيع حقيقي يقصد به الانتفاع بالسلعة وثمنه مؤجل أقساطا فهو جائز. العينة لا تقصد بها السلعة بل النقد وترجع لبائعها فهي محرمة. العرايا رخصة بيع رطب النخل بخرصه تمرا بشروطها لحاجة الفقراء.",
+     "explanation": "Tiga gambar yang mirip tapi hukumnya beda. (hal. 86-94)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: الجهل بالتماثل كالعلم بـ______ في باب الربا.",
+     "answer": "التفاضل",
+     "explanation": "Alasan larangan ruthab bit-tamr. (hal. 85)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: قالت عائشة رضي الله عنها في بيع العينة: «أخبري زيد بن أرقم أنه قد أبطل ______ مع رسول الله ﷺ إن لم يتب».",
+     "answer": "جهاده",
+     "explanation": "Dalil jumhur mengharamkan 'inah. (hal. 90-91)"
+    }
+   ]
+  },
+  {
+   "bab": "Al-Khiyarat",
+   "judul": "Anwa' al-Khiyarat: al-Majlis, asy-Syarth, al-'Ayb, ar-Ru'yah (hal. 95-114)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "الخيار اصطلاحا هو:",
+     "options": [
+      "طلب خير الأمرين لغة فقط",
+      "اشتراط أجل معلوم للثمن",
+      "حق الشفعة في العقار",
+      "أن يكون لأحد المتعاقدين أو كليهما الحق في فسخ العقد أو إمضائه"
+     ],
+     "answer": "3",
+     "explanation": "Hikmah khiyarat: daf' adh-dharar, tarawwi, himayat ar-ridha, qath' an-niza'. (hal. 95)"
+    },
+    {
+     "type": "pg",
+     "question": "خيار المجلس عند الشافعية والحنابلة يثبت:",
+     "options": [
+      "ما لم يتفرق المتبايعان بأبدانهما",
+      "ثلاثة أيام",
+      "حتى رؤية المبيع",
+      "حتى قبض الثمن"
+     ],
+     "answer": "0",
+     "explanation": "Hanafiyah/Malikiyah menolak dan menafsirkan tafarraq dengan aqwal; rajih kitab Syafi'iyah/Hanabilah. (hal. 95-98)"
+    },
+    {
+     "type": "pg",
+     "question": "حمل الحنفية والمالكية التفرق في حديث خيار المجلس على:",
+     "options": [
+      "التفرق بالأقوال بانتهاء الخيار بصدور القبول",
+      "التفرق بالأبدان",
+      "التفرق عن البلد",
+      "التفرق بعد ثلاثة أيام"
+     ],
+     "answer": "0",
+     "explanation": "Dibantah jumhur dengan zhahir hadits dan amal Ibn 'Umar. (hal. 96-97)"
+    },
+    {
+     "type": "pg",
+     "question": "مدة خيار الشرط الزائدة على ثلاثة أيام، الراجح في الكتاب:",
+     "options": [
+      "لا تجوز مطلقا",
+      "تجوز إذا كانت معلومة متفقا عليها",
+      "تجوز في العقار فقط",
+      "تجوز بشرط إذن القاضي"
+     ],
+     "answer": "1",
+     "explanation": "Syafi'iyah/Abu Hanifah membatasi 3 hari; Hanabilah/Shahiban membolehkan, dan itu rajih. (hal. 99-101)"
+    },
+    {
+     "type": "pg",
+     "question": "اشتراط خيار الشرط في الصرف والسلم عند جمهور الفقهاء:",
+     "options": [
+      "لا يجوز لأن التقابض فيهما شرط والخيار ينافي تمام القبض",
+      "جائز",
+      "جائز ثلاثة أيام",
+      "جائز للبائع دون المشتري"
+     ],
+     "answer": "0",
+     "explanation": "Khiyar syarth disepakati masyru' asalnya dengan hadits Hibban ibn Munqidz. (hal. 98-99, 103-104)"
+    },
+    {
+     "type": "pg",
+     "question": "العيب الموجب لخيار العيب هو:",
+     "options": [
+      "كل عيب ولو لم ينقص القيمة",
+      "ما ينقص قيمة المبيع في عادة التجار أو يفوت غرضا صحيحا",
+      "العيب الحادث بعد التسليم",
+      "العيب الذي علمه المشتري ورضي به"
+     ],
+     "answer": "1",
+     "explanation": "Syaratnya: qadim, tidak diketahui pembeli, dan tidak ada syarth bara'ah yang sah. (hal. 104-106)"
+    },
+    {
+     "type": "pg",
+     "question": "إذا ظهر العيب ولم يتصرف المشتري في المبيع تصرفا يمنع الرد، فله:",
+     "options": [
+      "الرد فقط",
+      "الإمساك مع أرش العيب أو الرد واسترداد الثمن كاملا",
+      "الأرش فقط",
+      "فسخ العقد دون رد الثمن"
+     ],
+     "answer": "1",
+     "explanation": "Arsy = selisih nilai salim dan ma'ib; bila radd mustahil, kembali ke arsy. (hal. 106-107)"
+    },
+    {
+     "type": "pg",
+     "question": "حكم بيع المصراة إذا تم عند جمهور الفقهاء:",
+     "options": [
+      "يلزم المشتري ولا خيار له",
+      "له الخيار بعد حلبها: يمسكها أو يردها وصاعا من تمر",
+      "يردها دون شيء",
+      "يرجع بنقصان العيب فقط"
+     ],
+     "answer": "1",
+     "explanation": "Hanafiyah: hanya ruju' bi-nuqsan al-'ayb; rajih jumhur sesuai hadits. (hal. 107-110)"
+    },
+    {
+     "type": "pg",
+     "question": "خيار الرؤية يثبت عند الحنفية:",
+     "options": [
+      "للبائع وحده",
+      "للمشتري وحده دون البائع",
+      "للطرفين دائما",
+      "للقاضي"
+     ],
+     "answer": "1",
+     "explanation": "Waktunya saat ru'yah; tidak gugur sebelum ru'yah walau dinyatakan gugur. (hal. 110-114)"
+    },
+    {
+     "type": "pg",
+     "question": "رؤية بعض المبيع المثلي:",
+     "options": [
+      "تكفي عن رؤية كله لتماثل آحاده",
+      "لا تكفي أبدا",
+      "تكفي مع خيار الشرط",
+      "تكفي في الطعام فقط"
+     ],
+     "answer": "0",
+     "explanation": "Ru'yah mu'tabarah berbeda menurut barang; zhahir tsawb mathwi tidak cukup bila bathin yang dimaksud. (hal. 113-114)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر أنواع الخيارات الأربعة وحكمة مشروعيتها.",
+     "answer": "خيار المجلس، وخيار الشرط، وخيار الرؤية، وخيار العيب. وحكمتها دفع الضرر، وإعطاء فرصة للتروي والتثبت، وحماية الرضا أساس العقود، وقطع النزاع.",
+     "explanation": "Empat khiyar dalam kitab. (hal. 95)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما خيار المجلس؟ وما مذاهب الفقهاء فيه والترجيح؟",
+     "answer": "حق كل من المتبايعين في الفسخ أو الإمضاء ما داما في المجلس. الشافعية والحنابلة يثبتونه حتى التفرق بالأبدان بحديث «البيعان بالخيار ما لم يتفرقا» وعمل ابن عمر. الحنفية والمالكية ينفونه ويحملون التفرق على الأقوال. الراجح في الكتاب ثبوته.",
+     "explanation": "Khilaf tafarraq abdan vs aqwal. (hal. 95-98)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما أحكام خيار الشرط من حيث المدة والملك والانتهاء؟",
+     "answer": "مشروع اتفاقا بحديث حبان بن منقذ. مدته ثلاثة أيام اتفاقا، والراجح جواز ما اتفق عليه معلوما ولو زاد. ملك المبيع زمن الخيار مختلف فيه ويترتب عليه النماء والضمان (الخراج بالضمان). ينتهي بانتهاء المدة أو الإمضاء صراحة أو دلالة أو الفسخ في المدة. ولا يجوز اشتراطه في الصرف والسلم عند الجمهور.",
+     "explanation": "Ringkas ahkam khiyar syarth. (hal. 98-104)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما شروط العيب الموجب للخيار؟ وما حكم المصراة؟",
+     "answer": "أن يكون قديما قبل العقد أو التسليم، وألا يعلم به المشتري عند العقد أو القبض، وألا يشترط البائع البراءة ويقبلها المشتري (والراجح البراءة مما لا يعلمه دون ما كتمه). والمصراة: حبس لبن الناقة أو الشاة للتدليس، حرام، وللمشتري بعد حلبها الإمساك أو الرد وصاعا من تمر عند الجمهور.",
+     "explanation": "'Ayb dan tashriyah satu bab. (hal. 104-110)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: قال ﷺ لحبان بن منقذ: «إذا بايعت فقل: لا ______، ولك الخيار ثلاثة أيام».",
+     "answer": "خلابة",
+     "explanation": "Dalil khiyar syarth. (hal. 98-99)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: من اشترى شيئا لم يره فهو بالخيار إذا ______.",
+     "answer": "رآه",
+     "explanation": "Dalil khiyar ru'yah menurut Hanafiyah/Malikiyah. (hal. 111)"
+    }
+   ]
+  },
+  {
+   "bab": "As-Salam",
+   "judul": "'Aqd as-Salam: Ta'rifuhu, Hukmuhu, wa Syuruthuhu (hal. 115-120)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "السلم اصطلاحا هو:",
+     "options": [
+      "بيع عين حاضرة بثمن مؤجل",
+      "بيع موصوف في الذمة مؤجل بثمن معجل يدفع في مجلس العقد",
+      "بيع نقد بنقد مؤجلا",
+      "دفع مال لمن يتجر فيه والربح بينهما"
+     ],
+     "answer": "1",
+     "explanation": "Pembeli rabb as-salam, penjual muslam ilaih, harga ra's mal as-salam, barang muslam fih. (hal. 115)"
+    },
+    {
+     "type": "pg",
+     "question": "السلم شرع على خلاف القياس لأنه:",
+     "options": [
+      "بيع نقد بنقد",
+      "فيه خيار مجلس",
+      "ثمنه مؤجل",
+      "بيع معدوم أبيح للحاجة والضرورة"
+     ],
+     "answer": "3",
+     "explanation": "Qiyas melarang bay' al-ma'dum; salam dibolehkan karena hajat turun menempati dharurah. (hal. 116-117)"
+    },
+    {
+     "type": "pg",
+     "question": "دليل السلم من السنة:",
+     "options": [
+      "حديث حبان بن منقذ",
+      "قوله ﷺ: «من أسلف في شيء فليسلف في كيل معلوم ووزن معلوم إلى أجل معلوم»",
+      "حديث المصراة",
+      "حديث لا تبع ما ليس عندك"
+     ],
+     "answer": "1",
+     "explanation": "Dari Ibn 'Abbas tentang penduduk Madinah yang salaf buah 1-3 tahun. (hal. 116)"
+    },
+    {
+     "type": "pg",
+     "question": "قبض رأس مال السلم في مجلس العقد:",
+     "options": [
+      "لا يشترط عند أحد",
+      "يشترط عند الحنفية والشافعية والحنابلة، وأجاز المالكية تأخيره يوما أو يومين أو ثلاثة بلا شرط",
+      "يشترط تأخيره إلى الأجل",
+      "يجوز تأخيره شهرا اتفاقا"
+     ],
+     "answer": "1",
+     "explanation": "Agar tidak menjadi bay' al-kali' bil-kali' (dayn bi-dayn). (hal. 118)"
+    },
+    {
+     "type": "pg",
+     "question": "لا يصح السلم في:",
+     "options": [
+      "القمح الموصوف معلوم الكيل والأجل",
+      "الأرز الموصوف في الذمة",
+      "ثمر بستان بعينه قد يتلف",
+      "الثياب المنضبطة بالوصف"
+     ],
+     "answer": "2",
+     "explanation": "Muslam fih harus wujud saat hulul al-ajal agar bisa diserahkan. (hal. 117-118)"
+    },
+    {
+     "type": "pg",
+     "question": "أجل السلم عند جمهور الفقهاء وهو الراجح:",
+     "options": [
+      "لا يشترط أصلا",
+      "شرط أن يكون معلوما محددا كشهر أو سنة",
+      "يجوز إلى الحصاد أو قدوم الحاج",
+      "يحدد بعد العقد"
+     ],
+     "answer": "1",
+     "explanation": "Syafi'iyah membolehkan salam hal; rajih jumhur mensyaratkan ajal ma'lum. (hal. 118-119)"
+    },
+    {
+     "type": "pg",
+     "question": "وجود جنس المسلم فيه وقت العقد:",
+     "options": [
+      "شرط عند الجمهور",
+      "لا يشترط عند المالكية والشافعية والحنابلة ويكفي وجوده عند حلول الأجل غالبا، وهو الراجح",
+      "شرط في الثمار فقط",
+      "شرط إذا كان الثمن نقدا"
+     ],
+     "answer": "1",
+     "explanation": "Hanafiyah mensyaratkan wujud dari akad sampai mahal. (hal. 119-120)"
+    },
+    {
+     "type": "pg",
+     "question": "بيع المسلم فيه قبل قبضه عند جمهور الفقهاء:",
+     "options": [
+      "لا يجوز لأنه بيع ما لم يقبض وذريعة إلى الربا",
+      "جائز",
+      "جائز إذا كان طعاما",
+      "جائز برضا المسلم إليه"
+     ],
+     "answer": "0",
+     "explanation": "Termasuk larangan menjual makanan sebelum qabd. (hal. 120)"
+    },
+    {
+     "type": "flashcard",
+     "question": "عرّف السلم واذكر أطرافه وأدلة مشروعيته.",
+     "answer": "بيع موصوف في الذمة مؤجل بثمن معجل في مجلس العقد. المشتري رب السلم، والبائع المسلم إليه، والثمن رأس مال السلم، والمبيع المسلم فيه. أدلته: آية المداينة بقول ابن عباس، وحديث الكيل والوزن والأجل المعلوم، والإجماع، والمعقول لحاجة أرباب الزروع والتجارات إلى النفقة.",
+     "explanation": "Empat dalil salam. (hal. 115-117)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر شروط السلم المتفق عليها.",
+     "answer": "ألا يكون البدلان مما يجري فيه النساء؛ انضباط المسلم فيه بالوصف؛ معلومية قدره بكيل أو وزن أو عدد أو مقياس؛ وجوده عند حلول الأجل؛ معلومية الثمن وقبضه في مجلس العقد (مع إجازة المالكية تأخيرا يسيرا بلا شرط).",
+     "explanation": "Syarat muttafaq 'alaiha. (hal. 117-118)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما الشروط المختلف فيها في السلم مع الترجيح؟",
+     "answer": "الأجل: الجمهور يشترطونه معلوما وهو الراجح، والشافعية يجيزون الحال. وجود الجنس وقت العقد: الجمهور لا يشترطونه وهو الراجح، والحنفية يشترطونه. مكان الإيفاء: الراجح تعيينه إن كان لحمل المسلم فيه مؤنة وإلا فمكان العقد.",
+     "explanation": "Tiga khilaf salam. (hal. 118-120)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما آثار عقد السلم إذا حل الأجل ولم يوجد المسلم فيه؟",
+     "answer": "يخير رب السلم بين الصبر حتى يوجد وبين فسخ العقد والرجوع برأس ماله، ولا يجوز أخذ بدل عنه جنسا آخر عند الجمهور حتى لا يكون بيع دين بدين. وإن سلم على الصفة برئت ذمة المسلم إليه، والأجود حسن قضاء، والأردأ لا يلزم قبوله.",
+     "explanation": "Ahkam salam setelah akad. (hal. 120)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: نهى النبي ﷺ عن بيع الكالئ بالكالئ، أي ______ بالدين.",
+     "answer": "الدين",
+     "explanation": "Alasan qabd ra's al-mal di majlis. (hal. 118)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: سمي السلم سلما لتسليم ______ في مجلس العقد، وسلفا لتقديمه.",
+     "answer": "رأس المال",
+     "explanation": "Asal nama salam/salaf. (hal. 115)"
+    }
+   ]
+  },
+  {
+   "bab": "Al-Mudharabah",
+   "judul": "Syarikat al-Qiradh: Ta'rif al-Mudharabah, Shifatuhu, wa Hukmuhu (hal. 121-127)",
+   "timerSec": 25,
+   "cards": [
+    {
+     "type": "pg",
+     "question": "المضاربة في الاصطلاح في جملتها:",
+     "options": [
+      "بيع موصوف مؤجل بثمن معجل",
+      "مبادلة عين بعين",
+      "توكيل على حفظ المال دون تجارة",
+      "دفع مال إلى من يتجر فيه والربح بينهما على ما شرطا"
+     ],
+     "answer": "3",
+     "explanation": "Definisi Malikiyah dinilai arjah oleh penulis karena mencakup arkan qiradh. (hal. 122-123)"
+    },
+    {
+     "type": "pg",
+     "question": "أهل الحجاز يسمون المضاربة:",
+     "options": [
+      "سلفا",
+      "قراضا",
+      "مقايضة",
+      "مزايدة"
+     ],
+     "answer": "1",
+     "explanation": "Ahl al-'Iraq menyebut mudharabah; qiradh dari qath' sebagian harta/keuntungan. (hal. 121)"
+    },
+    {
+     "type": "pg",
+     "question": "في تعريف المالكية «توكيل على تجر في نقد مضروب مسلم بجزء من ربحه»، قيد «بجزء من ربحه» يدل على أن الربح:",
+     "options": [
+      "قدر معلوم كألف جنيه",
+      "كله لرب المال",
+      "جزء شائع كالنصف أو الثلث",
+      "كله للعامل"
+     ],
+     "answer": "2",
+     "explanation": "Keuntungan harus juz' sya'i', bukan qadr ma'lum. (hal. 123)"
+    },
+    {
+     "type": "pg",
+     "question": "صفة عقد المضاربة عند جمهور الفقهاء:",
+     "options": [
+      "عقد لازم لا يفسخ",
+      "عقد لازم بعد قبض المال مطلقا",
+      "عقد غير لازم يجوز فسخه قبل الشروع في العمل، وبعده ما لم ينض رأس المال",
+      "عقد جائز للعامل دون رب المال"
+     ],
+     "answer": "2",
+     "explanation": "Malikiyah: setelah syuru' tidak boleh fasakh sampai mal nadhdh dan ribh zhahir. (hal. 123-124)"
+    },
+    {
+     "type": "pg",
+     "question": "المضارب في مال المضاربة:",
+     "options": [
+      "ضامن مطلقا",
+      "ضامن للربح دون رأس المال",
+      "وكيل بأجرة معلومة",
+      "أمين لا يضمن إلا بالتعدي أو التقصير أو مخالفة الشروط"
+     ],
+     "answer": "3",
+     "explanation": "Yaduhu yad amanah seperti wakil. (hal. 124)"
+    },
+    {
+     "type": "pg",
+     "question": "الخسارة المالية في المضاربة على:",
+     "options": [
+      "رب المال وحده، ويخسر العامل جهده وعمله",
+      "العامل وحده",
+      "الطرفين بالتساوي",
+      "من اشترطها العقد ولو كان العامل"
+     ],
+     "answer": "0",
+     "explanation": "Ribh sesuai syarat, khasarah maliyah atas rabb al-mal. (hal. 124)"
+    },
+    {
+     "type": "pg",
+     "question": "من أدلة مشروعية المضاربة من السنة/الأثر:",
+     "options": [
+      "حديث المصراة",
+      "إجازة النبي ﷺ شرط العباس بن عبد المطلب على مضاربه، وقضاء عمر في مال ابنيه عبد الله وعبيد الله قراضا",
+      "حديث حبان بن منقذ",
+      "حديث الكيل المعلوم"
+     ],
+     "answer": "1",
+     "explanation": "Kisah 'Umar terjadi di hadapan sahabat tanpa inkār sehingga ijma'. (hal. 125-126)"
+    },
+    {
+     "type": "flashcard",
+     "question": "عرّف المضاربة لغة واصطلاحا، ولماذا رجح المؤلف تعريف المالكية؟",
+     "answer": "لغة من الضرب في الأرض للتجارة، وأهل الحجاز يسمونها قراضا. اصطلاحا دفع مال لمن يتجر فيه والربح بينهما على ما شرطا. ورجح تعريف المالكية «توكيل على تجر في نقد مضروب مسلم بجزء من ربحه» لشموله أركان القراض ودلالة قيوده على الوكالة والتجارة والنقد والتسليم والربح الشائع.",
+     "explanation": "Definisi arjah menurut penulis. (hal. 121-123)"
+    },
+    {
+     "type": "flashcard",
+     "question": "ما صفة عقد المضاربة وأحكام ضمان المضارب والربح والخسارة؟",
+     "answer": "عقد غير لازم عند الجمهور، يفسخ قبل الشروع، وبعده ما لم ينض المال؛ وعند المالكية لا فسخ بعد الشروع حتى ينض ويظهر الربح. المضارب أمين لا يضمن إلا بالتعدي أو التقصير أو المخالفة. الربح على ما شرطا جزءا شائعا، والخسارة المالية على رب المال ويخسر العامل جهده.",
+     "explanation": "Shifah 'aqd mudharabah. (hal. 123-124)"
+    },
+    {
+     "type": "flashcard",
+     "question": "اذكر أدلة مشروعية المضاربة الأربعة.",
+     "answer": "الكتاب: ﴿وَآخَرُونَ يَضْرِبُونَ فِي الْأَرْضِ يَبْتَغُونَ مِنْ فَضْلِ اللَّهِ﴾ وآية ابتغاء الفضل. السنة/الأثر: إجازة شرط العباس وقضاء عمر قراضا بحضرة الصحابة. الإجماع كما قال ابن المنذر وأحمد. المعقول: حاجة صاحب المال الذي لا يهتدي للتجارة ومن يهتدي ولا مال له.",
+     "explanation": "Arkan/syarat mudharabah setelah hal. 127 di luar kisi. (hal. 124-127)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: سميت المضاربة قراضا لأن رب المال يقطع للمضارب ______ من ماله ليتجر فيها.",
+     "answer": "قطعة",
+     "explanation": "Atau karena masing-masing memotong sebagian ribh untuk yang lain. (hal. 121)"
+    },
+    {
+     "type": "isian",
+     "question": "أكمل: قال ابن المنذر: أجمع أهل العلم على جواز ______ في الجملة.",
+     "answer": "القراض",
+     "explanation": "Dalil ijma' mudharabah. (hal. 126)"
+    }
+   ]
+  }
+ ]
+}

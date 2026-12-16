@@ -1,0 +1,1468 @@
+{
+  "kitabName": "✍️ Latihan — Mantiq",
+  "darsList": [
+    {
+      "bab": "Al-Qadhiyah",
+      "judul": "Definisi Qadhiyah dan Ihtirazatnya",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما تعريفُ القضيةِ عند المناطقة؟",
+          "options": [
+            "قولٌ يطلب به فعلٌ أو تركُه",
+            "قولٌ يحتمل الصدقَ والكذبَ لذاتِه",
+            "مركَّبٌ ناقصٌ يفيد معنى تامًّا",
+            "لفظٌ مفردٌ يدلّ على معنى"
+          ],
+          "answer": "1",
+          "explanation": "Definisi qadhiyah: qaul yahtamil ash-shidq wa al-kadzib li-dzatihi."
+        },
+        {
+          "type": "pg",
+          "question": "أيُّ الآتي قضيةٌ؟",
+          "options": [
+            "المطرُ نافعٌ للزرع",
+            "يا طالبُ اجتهدْ",
+            "هل حضرَ الأستاذُ؟",
+            "كتابُ الطالبِ الجديد"
+          ],
+          "answer": "0",
+          "explanation": "Hanya khabar yang mengandung hukum/nasbah yang bisa benar-salah; amr, istifham, dan murakkab naqish bukan qadhiyah."
+        },
+        {
+          "type": "pg",
+          "question": "لماذا لا يُعدُّ قولُنا: «اكتبِ الدرسَ» قضيةً؟",
+          "options": [
+            "لأنه مركَّبٌ ناقص",
+            "لأنه لا موضوعَ له",
+            "لأنه إنشاءٌ طلبيٌّ لا يحتمل الصدقَ والكذب",
+            "لأنه كلامٌ قصير"
+          ],
+          "answer": "2",
+          "explanation": "Amr adalah insya', bukan khabar, sehingga tidak dinilai shidq/kadzib."
+        },
+        {
+          "type": "pg",
+          "question": "ما وظيفةُ قيدِ «لذاتِه» في تعريف القضية؟",
+          "options": [
+            "إخراجُ القضايا الشرطية",
+            "إخراجُ القضايا السالبة",
+            "اشتراطُ أن يكون القائلُ صادقًا",
+            "إبقاءُ خبرِ اللهِ والبديهياتِ داخلَ القضايا رغم امتناع كذبها لسببٍ خارجي"
+          ],
+          "answer": "3",
+          "explanation": "Li-dzatihi dilihat dari dzat qaulnya; khabar Allah dan badihiyat tetap qadhiyah meski mustahil dusta karena sebab luar."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «الكلُّ أعظمُ من الجزء»...",
+          "options": [
+            "ليس قضيةً؛ لأنه لا يكذب أبدًا",
+            "قضيةٌ؛ لأن ذاتَها تحتمل الصدقَ والكذبَ وإن امتنع كذبُها لكونها بديهية",
+            "ليس قضيةً؛ لأنه لا موضوعَ له",
+            "قضيةٌ شرطيةٌ اتفاقية"
+          ],
+          "answer": "1",
+          "explanation": "Badihiyat tetap qadhiyah berkat qaid li-dzatihi."
+        },
+        {
+          "type": "pg",
+          "question": "أيُّ الآتي مركَّبٌ ناقصٌ لا قضية؟",
+          "options": [
+            "غلامُ زيدٍ",
+            "زيدٌ قائمٌ",
+            "ليس الجهلُ نافعًا",
+            "إن اجتهدتَ نجحتَ"
+          ],
+          "answer": "0",
+          "explanation": "Ghulam Zaid murakkab idhafi naqish, tidak ada hukum yang sempurna."
+        },
+        {
+          "type": "pg",
+          "question": "تنقسم القضيةُ أولًا إلى...",
+          "options": [
+            "كليةٍ وجزئيةٍ فقط",
+            "موجبةٍ وسالبةٍ فقط",
+            "حمليةٍ وشرطية",
+            "شخصيةٍ ومهملةٍ فقط"
+          ],
+          "answer": "2",
+          "explanation": "Pembagian pertama: hamliyah (tsubut/salb mahmul) dan syarthiyah (ittishal/infishal nasbah)."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «طلوعُ الشمسِ سببٌ لوجود النهار» قضيةٌ...",
+          "options": [
+            "شرطيةٌ متصلةٌ لزومية",
+            "حمليةٌ؛ موضوعُها «طلوع الشمس» ومحمولُها «سببٌ لوجود النهار»",
+            "شرطيةٌ منفصلةٌ حقيقية",
+            "ليست قضيةً لاشتمالها على سببٍ ومسبَّب"
+          ],
+          "answer": "1",
+          "explanation": "Gap Husen: yang dinilai bentuk hukumnya. Di sini mahmul 'sabab li-wujud an-nahar' ditetapkan untuk maudhu', jadi hamliyah."
+        },
+        {
+          "type": "flashcard",
+          "question": "عرِّفِ القضيةَ واذكر احترازاتِ تعريفِها.",
+          "answer": "قولٌ يحتمل الصدقَ والكذبَ لذاتِه؛ «قول» يخرج المفرد، و«يحتمل الصدق والكذب» يخرج المركَّب الناقص والإنشاء، و«لذاته» يُبقي خبرَ الله والبديهيات داخلَ القضايا.",
+          "explanation": "Tiga qaid, tiga fungsi: qaul, ihtimal shidq/kadzib, li-dzatihi."
+        },
+        {
+          "type": "flashcard",
+          "question": "ما الفرقُ بين الحملية والشرطية من حيث صورةُ الحكم؟",
+          "answer": "الحملية حُكِم فيها بثبوت محمولٍ لموضوعٍ أو سلبِه عنه، والشرطية حُكِم فيها باتصال نسبةٍ بنسبةٍ أو انفصالِها عنها.",
+          "explanation": "Kuncinya bentuk hukum, bukan panjang kalimat atau ada sebab-akibat."
+        },
+        {
+          "type": "flashcard",
+          "question": "مثِّل لقضيةٍ شرطيةٍ ولقضيةٍ حمليةٍ تشتمل على سببٍ ومسبَّب.",
+          "answer": "الشرطية: «إن طلعتِ الشمسُ فالنهارُ موجود»، والحملية: «طلوعُ الشمسِ سببٌ لوجود النهار».",
+          "explanation": "Contoh pasangan ini obat gap hamliyah vs syarthiyah."
+        },
+        {
+          "type": "isian",
+          "question": "القضيةُ: قولٌ يحتمل ______ والكذبَ لذاتِه.",
+          "answer": "الصدقَ",
+          "explanation": "Qaul yahtamil ash-shidq wa al-kadzib li-dzatihi."
+        },
+        {
+          "type": "isian",
+          "question": "المركَّبُ التامُّ ______ لا يُعدُّ قضيةً؛ لأنه لا يحتمل الصدقَ والكذب.",
+          "answer": "الإنشائي",
+          "explanation": "Insya' seperti amr dan istifham bukan qadhiyah."
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah al-Hamliyah",
+      "judul": "Hamliyah: Maudhu', Sur, Ma'dulah, Haqiqiyah",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما أجزاءُ القضيةِ الحملية؟",
+          "options": [
+            "الموضوعُ والمحمولُ والنسبةُ الحكميةُ والحكم",
+            "المقدَّمُ والتالي والأداة",
+            "الصغرى والكبرى والنتيجة",
+            "السورُ والرابطةُ فقط"
+          ],
+          "answer": "0",
+          "explanation": "Empat bagian: maudhu', mahmul, nisbah hukmiyah, hukum; lafazh nisbah disebut rabithah."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «مكةُ مدينةٌ مقدّسةٌ» قضيةٌ...",
+          "options": [
+            "كليةٌ مسوَّرة",
+            "مهملةٌ في قوّة الجزئية",
+            "شخصيةٌ في قوّة الكلية",
+            "طبيعيةٌ لا محصورة"
+          ],
+          "answer": "2",
+          "explanation": "Maudhu' juz'i haqiqi (Makkah) = syakhsiyah, hukumnya fi quwwah al-kulliyah."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «الإنسانُ نوعٌ» قضيةٌ...",
+          "options": [
+            "كليةٌ موجبة",
+            "طبيعيةٌ؛ لأن الحكمَ على ماهية الإنسان لا على أفراده",
+            "جزئيةٌ موجبة",
+            "شخصيةٌ في قوّة الكلية"
+          ],
+          "answer": "1",
+          "explanation": "Nau'iyah hanya untuk mahiyah, bukan Zaid/Amr, jadi thabi'iyah."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «الطالبُ مجتهدٌ» من غير سورٍ قضيةٌ...",
+          "options": [
+            "كليةٌ موجبة",
+            "شخصيةٌ",
+            "طبيعية",
+            "مهملةٌ في قوّة الجزئية"
+          ],
+          "answer": "3",
+          "explanation": "Tanpa sur dan maudhu' kulli = muhammalah, fi quwwah al-juz'iyah."
+        },
+        {
+          "type": "pg",
+          "question": "ما معنى قولِنا: «ليس كلُّ طالبٍ مجتهدًا»؟",
+          "options": [
+            "سلبُ الاجتهاد عن بعض الطلاب؛ فهي جزئيةٌ سالبة",
+            "سلبُ الاجتهاد عن جميع الطلاب؛ فهي كليةٌ سالبة",
+            "إثباتُ الاجتهاد لجميع الطلاب",
+            "إثباتُ الاجتهاد لبعض الطلاب"
+          ],
+          "answer": "0",
+          "explanation": "Gap lingkup salb: laysa sebelum kull = salb juz'i, naqidh kulliyah mujibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما معنى قولِنا: «كلُّ طالبٍ ليس بمجتهدٍ» في اصطلاح المناطقة؟",
+          "options": [
+            "جزئيةٌ سالبةٌ بمعنى: ليس بعضُ الطلابِ مجتهدًا",
+            "كليةٌ سالبةٌ بمعنى: لا شيءَ من الطلابِ بمجتهد",
+            "جزئيةٌ موجبة",
+            "مهملةٌ سالبة"
+          ],
+          "answer": "1",
+          "explanation": "Kull sebelum salb = salb meliputi semua individu, kulliyah salibah."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «الجوُّ غيرُ باردٍ» قضيةٌ...",
+          "options": [
+            "سالبةٌ محصَّلة",
+            "سالبةٌ معدولةُ الموضوع",
+            "موجبةٌ معدولةُ المحمول",
+            "شرطيةٌ اتفاقية"
+          ],
+          "answer": "2",
+          "explanation": "Gap ma'dulah: 'ghayr barid' satu mahmul 'adami yang ditetapkan, jadi mujibah ma'dulah al-mahmul."
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين «الإنسانُ ليس بكاتبٍ» و«الإنسانُ لا كاتبٌ»؟",
+          "options": [
+            "الأولى سالبةٌ محصَّلة، والثانية موجبةٌ معدولةُ المحمول",
+            "الأولى موجبةٌ معدولة، والثانية سالبةٌ محصَّلة",
+            "كلتاهما سالبةٌ محصَّلة",
+            "كلتاهما موجبةٌ محصَّلة"
+          ],
+          "answer": "0",
+          "explanation": "Laysa menafikan nisbah; la menjadi bagian mahmul sehingga hukumnya itsbat."
+        },
+        {
+          "type": "flashcard",
+          "question": "متى تكون الحمليةُ ثلاثيةً ومتى تكون ثنائية؟",
+          "answer": "ثلاثيةٌ إذا ذُكرت الرابطةُ كـ«هو» في «زيدٌ هو قائمٌ»، وثنائيةٌ إذا حُذفت كـ«زيدٌ قائم»؛ والفرق لفظيٌّ لا معنوي.",
+          "explanation": "Rabithah disebut = tsulatsiyah, dihapus = tsuna'iyah."
+        },
+        {
+          "type": "flashcard",
+          "question": "عرِّفِ القضيةَ الحقيقيةَ والخارجيةَ والذهنيةَ بمثال.",
+          "answer": "الحقيقية على الأفراد المقدَّرة الوجود: «كلُّ عنقاءَ طائر»؛ والخارجية على الموجودة فعلًا: «كلُّ طالبٍ في هذا الفصل حاضر»؛ والذهنية على الموجودة في الذهن فقط: «اجتماعُ النقيضين محال».",
+          "explanation": "Haqiqiyah muqaddarah, kharijiyah maujudah fi'lan, dzihniyah fi adz-dzihn."
+        },
+        {
+          "type": "flashcard",
+          "question": "ما السورُ؟ واذكر سورَ الكليةِ الموجبةِ والسالبة.",
+          "answer": "السور لفظٌ يدلّ على كمية الأفراد المحكوم عليها؛ سور الكلية الموجبة «كلّ» ونحوها، وسور الكلية السالبة «لا شيء» و«لا واحد».",
+          "explanation": "Sur menunjukkan kamiyah individu yang dihukumi."
+        },
+        {
+          "type": "isian",
+          "question": "«ليس كلُّ إنسانٍ كاتبًا» قضيةٌ ______ سالبة.",
+          "answer": "جزئيةٌ",
+          "explanation": "Laysa kull = juz'iyah salibah."
+        },
+        {
+          "type": "isian",
+          "question": "«الإنسانُ لا كاتبٌ» قضيةٌ موجبةٌ ______ المحمول.",
+          "answer": "معدولةُ",
+          "explanation": "La bagian dari mahmul, hukumnya itsbat mahmul 'adami."
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhiyah asy-Syarthiyah",
+      "judul": "Syarthiyah Muttashilah dan Munfashilah",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "في قولِنا: «إن لم تجتهدْ لم تنجحْ» الشرطيةُ...",
+          "options": [
+            "سالبةٌ لأن طرفيها سالبان",
+            "موجبةٌ وإن كان طرفاها سالبين؛ لأن الحكمَ بثبوت الاتصال",
+            "حمليةٌ معدولة",
+            "منفصلةٌ مانعةُ جمع"
+          ],
+          "answer": "1",
+          "explanation": "Kaif syarthiyah kembali pada itsbat/salb al-ittishal, bukan kaif kedua tharaf."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «إن توسطتِ الأرضُ بين الشمسِ والقمرِ حصل الخسوفُ» متصلةٌ...",
+          "options": [
+            "لزوميةٌ؛ لأن التوسّط علّةٌ للخسوف",
+            "اتفاقيةٌ لصدق الطرفين",
+            "منفصلةٌ حقيقية",
+            "حمليةٌ طبيعية"
+          ],
+          "answer": "0",
+          "explanation": "Ada hubungan 'illiyah yang mewajibkan ittishal = luzumiyah."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «إن كان أحمدُ في البيتِ فسيارتُه معه» متصلةٌ...",
+          "options": [
+            "لزوميةٌ علّية",
+            "لزوميةٌ تضايفية",
+            "اتفاقيةٌ؛ إذ لا يلزم عقلًا من وجوده في البيت وجودُ سيارتِه",
+            "منفصلةٌ مانعةُ خلو"
+          ],
+          "answer": "2",
+          "explanation": "Gap ittifaqiyah: hanya kebetulan bersamaan, tidak ada 'alaqah yang mewajibkan."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «إن كان زيدٌ أبا عمروٍ كان عمروٌ ابنَه» لزوميةٌ لعلاقةِ...",
+          "options": [
+            "العلّية بكون المقدَّم علّةً",
+            "الاتفاق والمصادفة",
+            "التنافي صدقًا وكذبًا",
+            "التضايف"
+          ],
+          "answer": "3",
+          "explanation": "Abuwwah-bunuwwah adalah tadhayuf."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «العددُ الصحيحُ إما زوجٌ وإما فردٌ» منفصلةٌ...",
+          "options": [
+            "مانعةُ جمعٍ فقط",
+            "حقيقيةٌ مانعةُ جمعٍ وخلوٍّ معًا",
+            "مانعةُ خلوٍّ فقط",
+            "اتفاقيةٌ سالبة"
+          ],
+          "answer": "1",
+          "explanation": "Tidak bisa berkumpul dan tidak bisa kosong dari keduanya = haqiqiyah."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «الثوبُ إما أبيضُ وإما أسودُ» منفصلةٌ...",
+          "options": [
+            "مانعةُ جمعٍ فقط؛ فقد يكون أحمر",
+            "حقيقيةٌ مانعةُ جمعٍ وخلو",
+            "مانعةُ خلوٍّ فقط",
+            "متصلةٌ لزومية"
+          ],
+          "answer": "0",
+          "explanation": "Tidak berkumpul dalam satu mahal, tapi bisa sama-sama tidak ada = mani'ah jam'."
+        },
+        {
+          "type": "pg",
+          "question": "قولُنا: «السبّاحُ إما أن ينزلَ الماءَ وإما أن لا يغرقَ» منفصلةٌ مانعةُ خلوٍّ؛ فما حكمُ اجتماعِ الطرفين وارتفاعِهما؟",
+          "options": [
+            "لا يجتمعان ولا يرتفعان",
+            "لا يجتمعان وقد يرتفعان",
+            "قد يجتمعان بأن ينزل الماءَ ولا يغرق، ولا يرتفعان بأن لا ينزل ويغرق",
+            "يجتمعان ويرتفعان دائمًا"
+          ],
+          "answer": "2",
+          "explanation": "Mani'ah khulu: tidak boleh kosong dari keduanya, boleh berkumpul."
+        },
+        {
+          "type": "pg",
+          "question": "ما سورُ المتصلةِ الكليةِ الموجبة؟",
+          "options": [
+            "قد يكون إذا",
+            "كلما / مهما / متى",
+            "ليس البتة إذا",
+            "قد لا يكون إذا"
+          ],
+          "answer": "1",
+          "explanation": "Sur kulli muttashilah: kullama, mahma, mata."
+        },
+        {
+          "type": "flashcard",
+          "question": "عرِّفِ المتصلةَ اللزوميةَ والاتفاقيةَ بمثالٍ لكلٍّ منهما.",
+          "answer": "اللزومية ما كان الاتصالُ فيها لعلاقةٍ علّيةٍ أو تضايفية: «إن طلعتِ الشمسُ فالنهارُ موجود»؛ والاتفاقية ما كان لمجرّد اتفاق الطرفين: «إن كان الإنسانُ ناطقًا فالحمارُ ناهق».",
+          "explanation": "Lihat sebab ittishal, bukan sekadar benar kedua tharaf."
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر أقسامَ المنفصلةِ الثلاثةَ مع مثال.",
+          "answer": "الحقيقية: «العدد إما زوج وإما فرد»؛ مانعة الجمع: «الجسم إما أبيض وإما أسود»؛ مانعة الخلو: «زيد إما في البحر وإما أن لا يغرق».",
+          "explanation": "Haqiqiyah mencegah jam' dan khulu; dua lainnya satu sisi."
+        },
+        {
+          "type": "flashcard",
+          "question": "متى تكون المنفصلةُ عناديةً ومتى تكون اتفاقية؟",
+          "answer": "عناديةٌ إذا كان التنافي لذات الطرفين وعلاقةٍ بينهما، واتفاقيةٌ إذا كان لمجرّد الاتفاق لا لعلاقة.",
+          "explanation": "'Inadiyah karena dzat tharaf, ittifaqiyah karena kebetulan."
+        },
+        {
+          "type": "isian",
+          "question": "المتصلةُ التي لا علاقةَ بين طرفيها توجب الاتصالَ تسمّى ______.",
+          "answer": "الاتفاقية",
+          "explanation": "Ittifaqiyah = mujarrad ittifaq ash-shidq."
+        },
+        {
+          "type": "isian",
+          "question": "أداةُ القضيةِ المنفصلةِ «إما» و______.",
+          "answer": "أو",
+          "explanation": "Adat munfashilah: imma / aw."
+        }
+      ]
+    },
+    {
+      "bab": "Al-Istighraq",
+      "judul": "Istighraq Maudhu' dan Mahmul",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما الاستغراق؟",
+          "options": [
+            "تناولُ الحكمِ جميعَ أفراد الكليّ إيجابًا أو سلبًا",
+            "الحكمُ على بعض الأفراد فقط",
+            "ذكرُ السور في القضية",
+            "تبديلُ طرفي القضية"
+          ],
+          "answer": "0",
+          "explanation": "Istighraq = hukum meliputi semua individu kulli."
+        },
+        {
+          "type": "pg",
+          "question": "في «كلُّ ذهبٍ معدنٌ» ما المستغرَق؟",
+          "options": [
+            "المحمولُ فقط",
+            "الموضوعُ فقط؛ لأن المعدن أعمُّ من الذهب",
+            "الموضوعُ والمحمولُ معًا",
+            "لا شيءَ منهما"
+          ],
+          "answer": "1",
+          "explanation": "Kulliyah mujibah: maudhu' mustaghriq, mahmul tidak."
+        },
+        {
+          "type": "pg",
+          "question": "في «لا شيءَ من المثلثِ بدائرةٍ» ما المستغرَق؟",
+          "options": [
+            "الموضوعُ فقط",
+            "المحمولُ فقط",
+            "الموضوعُ والمحمولُ معًا",
+            "لا شيءَ منهما"
+          ],
+          "answer": "2",
+          "explanation": "Kulliyah salibah mengistighraq kedua tharaf."
+        },
+        {
+          "type": "pg",
+          "question": "في «بعضُ الطلابِ مجتهدٌ» ما المستغرَق؟",
+          "options": [
+            "الموضوعُ فقط",
+            "المحمولُ فقط",
+            "كلاهما",
+            "لا الموضوعُ ولا المحمول"
+          ],
+          "answer": "3",
+          "explanation": "Juz'iyah mujibah tidak mengistighraq tharaf mana pun."
+        },
+        {
+          "type": "pg",
+          "question": "في «بعضُ الطلابِ ليس بمجتهدٍ» ما المستغرَق؟",
+          "options": [
+            "الموضوعُ فقط",
+            "المحمولُ فقط",
+            "كلاهما",
+            "لا شيءَ منهما"
+          ],
+          "answer": "1",
+          "explanation": "Juz'iyah salibah: mahmul mustaghriq, maudhu' tidak."
+        },
+        {
+          "type": "pg",
+          "question": "لماذا لا تستغرق الموجبةُ محمولَها؟",
+          "options": [
+            "لأن إثبات المحمول للموضوع لا يعني انحصارَ المحمول فيه؛ فقد يصدق على غيره",
+            "لأن محمولها دائمًا جزئي",
+            "لأن موضوعها غير مستغرَق دائمًا",
+            "لأن السور لا يدلّ على الكمية"
+          ],
+          "answer": "0",
+          "explanation": "Mahmul mujibah bisa lebih umum dari maudhu'."
+        },
+        {
+          "type": "pg",
+          "question": "لماذا تستغرق السالبةُ محمولَها؟",
+          "options": [
+            "لأنها كليةٌ دائمًا",
+            "لأن محمولها أخصُّ دائمًا",
+            "لأن سلب المحمول يقتضي مباينةَ كلِّ فردٍ من أفراد المحمول",
+            "لأن موضوعها شخصي"
+          ],
+          "answer": "2",
+          "explanation": "Salb menuntut mubayanah terhadap setiap individu mahmul."
+        },
+        {
+          "type": "pg",
+          "question": "الشخصيةُ السالبةُ «زيدٌ ليس بحجرٍ» تلحق في الاستغراق بـ...",
+          "options": [
+            "الجزئيةِ الموجبة",
+            "الكليةِ السالبة؛ فيستغرَق طرفاها",
+            "المهملةِ الموجبة",
+            "الطبيعية"
+          ],
+          "answer": "1",
+          "explanation": "Syakhsiyah fi quwwah al-kulliyah."
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر جدولَ الاستغراق في المحصورات الأربع.",
+          "answer": "كلية موجبة: الموضوع مستغرَق والمحمول غير مستغرَق؛ كلية سالبة: كلاهما مستغرَق؛ جزئية موجبة: لا شيء مستغرَق؛ جزئية سالبة: المحمول مستغرَق دون الموضوع.",
+          "explanation": "Dua kaidah: mujibah tidak mengistighraq mahmul, salibah mengistighraqnya; kulliyah mengistighraq maudhu'."
+        },
+        {
+          "type": "flashcard",
+          "question": "ما فائدةُ الاستغراق في العكس والقياس؟",
+          "answer": "لا يكون طرفٌ في المعكوسة أو النتيجة مستغرَقًا إلا إذا كان مستغرَقًا في الأصل أو في إحدى المقدّمتين؛ حتى لا يكون الحكمُ في الفرع أوسعَ منه في الأصل.",
+          "explanation": "Qaidah istighraq menjaga natijah/'aks tidak lebih luas dari asal."
+        },
+        {
+          "type": "flashcard",
+          "question": "بمَ تلحق المهملةُ في الاستغراق؟ ولماذا؟",
+          "answer": "تلحق بالجزئية؛ لأنها في قوّتها، فلا تستغرق موضوعَها، وتستغرق محمولَها إن كانت سالبة.",
+          "explanation": "Muhammalah fi quwwah al-juz'iyah."
+        },
+        {
+          "type": "isian",
+          "question": "القضيةُ ______ لا تستغرق محمولَها أبدًا.",
+          "answer": "الموجبة",
+          "explanation": "Al-mujibah la tastaghriq mahmulaha."
+        },
+        {
+          "type": "isian",
+          "question": "الجزئيةُ السالبةُ تستغرق ______ دون الموضوع.",
+          "answer": "المحمولَ",
+          "explanation": "Juz'iyah salibah: mahmul mustaghriq."
+        }
+      ]
+    },
+    {
+      "bab": "At-Tanaqudh",
+      "judul": "Tanaqudh: Syarat dan Naqidh",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما تعريفُ التناقض؟",
+          "options": [
+            "اختلافُ قضيتين بالإيجاب والسلب اختلافًا يلزم منه لذاته صدقُ إحداهما وكذبُ الأخرى",
+            "اختلافُ قضيتين في الموضوع والمحمول",
+            "اتفاقُ قضيتين في الصدق",
+            "تبديلُ طرفي القضية مع بقاء الصدق"
+          ],
+          "answer": "0",
+          "explanation": "Tanaqudh: ikhtilaf ijab/salb yang mewajibkan satu benar satu salah."
+        },
+        {
+          "type": "pg",
+          "question": "ما نقيضُ «كلُّ كتابٍ نافعٌ»؟",
+          "options": [
+            "لا شيءَ من الكتابِ بنافعٍ",
+            "ليس بعضُ الكتابِ بنافعٍ",
+            "بعضُ الكتابِ نافعٌ",
+            "كلُّ كتابٍ ليس بنافعٍ"
+          ],
+          "answer": "1",
+          "explanation": "Naqidh kulliyah mujibah = juz'iyah salibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما نقيضُ «لا شيءَ من الجهلِ بنافعٍ»؟",
+          "options": [
+            "ليس بعضُ الجهلِ بنافعٍ",
+            "كلُّ جهلٍ نافعٌ",
+            "بعضُ الجهلِ نافعٌ",
+            "لا شيءَ من النافعِ بجهلٍ"
+          ],
+          "answer": "2",
+          "explanation": "Naqidh kulliyah salibah = juz'iyah mujibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما نقيضُ «بعضُ الأدويةِ مرٌّ»؟",
+          "options": [
+            "ليس بعضُ الأدويةِ بمرٍّ",
+            "كلُّ دواءٍ مرٌّ",
+            "بعضُ المرِّ دواءٌ",
+            "لا شيءَ من الأدويةِ بمرٍّ"
+          ],
+          "answer": "3",
+          "explanation": "Naqidh juz'iyah mujibah = kulliyah salibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما نقيضُ «ليس بعضُ الطلابِ حاضرًا»؟",
+          "options": [
+            "لا شيءَ من الطلابِ بحاضرٍ",
+            "كلُّ طالبٍ حاضرٌ",
+            "بعضُ الطلابِ حاضرٌ",
+            "ليس كلُّ طالبٍ حاضرًا"
+          ],
+          "answer": "1",
+          "explanation": "Naqidh juz'iyah salibah = kulliyah mujibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما نقيضُ «الإنسانُ خاسرٌ» وهي مهملة؟",
+          "options": [
+            "لا شيءَ من الإنسانِ بخاسرٍ",
+            "ليس بعضُ الإنسانِ بخاسرٍ",
+            "كلُّ إنسانٍ خاسرٌ",
+            "بعضُ الإنسانِ خاسرٌ"
+          ],
+          "answer": "0",
+          "explanation": "Muhammalah fi quwwah al-juz'iyah, naqidhnya kulliyah mukhalifah fi al-kaif."
+        },
+        {
+          "type": "pg",
+          "question": "هل تتناقض «الجوُّ باردٌ في الشتاء» و«الجوُّ ليس بباردٍ في الصيف»؟",
+          "options": [
+            "نعم؛ لاختلافهما في الكيف فقط",
+            "نعم؛ لأنهما شخصيتان",
+            "لا؛ لاختلاف الزمان فلم تتحد النسبةُ الحكمية",
+            "لا؛ لأنهما مهملتان"
+          ],
+          "answer": "2",
+          "explanation": "Syarat wahdat: zaman harus sama; intinya wahdat an-nisbah al-hukmiyah."
+        },
+        {
+          "type": "pg",
+          "question": "ما حكمُ النقيضين؟",
+          "options": [
+            "قد يجتمعان صدقًا",
+            "لا يجتمعان صدقًا ولا يرتفعان كذبًا",
+            "قد يرتفعان كذبًا",
+            "يجتمعان إذا اتحد الموضوع"
+          ],
+          "answer": "1",
+          "explanation": "Naqidhain tidak berkumpul benar dan tidak sama-sama salah."
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر شروطَ اختلافِ النقيضين وشروطَ اتحادهما إجمالًا.",
+          "answer": "يختلفان في الكيف، وفي الكم إن كانتا محصورتين، ويتحدان في النسبة الحكمية: الموضوع والمحمول والزمان والمكان والشرط والإضافة والكل والجزء والقوة والفعل.",
+          "explanation": "Ikhtilaf kaif (+kam), wahdat nisbah hukmiyah."
+        },
+        {
+          "type": "flashcard",
+          "question": "ما نقيضُ الشخصية؟ مثِّل.",
+          "answer": "شخصيةٌ تخالفها في الكيف فقط: «زيدٌ قائمٌ» نقيضُها «زيدٌ ليس بقائم».",
+          "explanation": "Syakhsiyah tidak punya kam untuk dibedakan."
+        },
+        {
+          "type": "flashcard",
+          "question": "لماذا لا يكفي اختلافُ الكيف وحدَه في المحصورتين؟",
+          "answer": "لأن الكليتين الموجبة والسالبة قد ترتفعان معًا، والجزئيتين قد تصدقان معًا؛ فلا بدّ من اختلاف الكم أيضًا.",
+          "explanation": "Kulliyatain bisa sama-sama salah, juz'iyatain bisa sama-sama benar."
+        },
+        {
+          "type": "isian",
+          "question": "نقيضُ الكليةِ الموجبةِ ______ سالبة.",
+          "answer": "جزئيةٌ",
+          "explanation": "Kulliyah mujibah <-> juz'iyah salibah."
+        },
+        {
+          "type": "isian",
+          "question": "يرجع شروطُ الاتحادِ الثمانيةُ عند المتأخّرين إلى اتحادِ ______ الحكمية.",
+          "answer": "النسبةِ",
+          "explanation": "Wahdat an-nisbah al-hukmiyah."
+        }
+      ]
+    },
+    {
+      "bab": "Al-'Aks al-Mustawi",
+      "judul": "'Aks Mustawi dan Istidlal Mubasyir",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما العكسُ المستوي؟",
+          "options": [
+            "تبديلُ طرفي القضية مع بقاء الصدق والكيف",
+            "اختلافُ قضيتين بالإيجاب والسلب",
+            "انتقالُ الذهن بواسطة مقدّمتين",
+            "حذفُ الموضوع أو المحمول"
+          ],
+          "answer": "0",
+          "explanation": "Aks: tabdil tharafain, baqa' ash-shidq wa al-kaif."
+        },
+        {
+          "type": "pg",
+          "question": "ما عكسُ «كلُّ إنسانٍ حيوانٌ»؟",
+          "options": [
+            "كلُّ حيوانٍ إنسانٌ",
+            "بعضُ الحيوانِ إنسانٌ",
+            "لا شيءَ من الحيوانِ بإنسانٍ",
+            "بعضُ الحيوانِ ليس بإنسانٍ"
+          ],
+          "answer": "1",
+          "explanation": "Kulliyah mujibah berbalik juz'iyah mujibah karena mahmul tidak mustaghriq."
+        },
+        {
+          "type": "pg",
+          "question": "ما عكسُ «لا شيءَ من الإنسانِ بحجرٍ»؟",
+          "options": [
+            "بعضُ الحجرِ إنسانٌ",
+            "بعضُ الحجرِ ليس بإنسانٍ",
+            "لا شيءَ من الحجرِ بإنسانٍ",
+            "كلُّ حجرٍ إنسانٌ"
+          ],
+          "answer": "2",
+          "explanation": "Kulliyah salibah berbalik kulliyah salibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما عكسُ «بعضُ الطلابِ مجتهدٌ»؟",
+          "options": [
+            "كلُّ مجتهدٍ طالبٌ",
+            "لا شيءَ من المجتهدين بطلابٍ",
+            "بعضُ المجتهدين ليس بطلابٍ",
+            "بعضُ المجتهدين طلابٌ"
+          ],
+          "answer": "3",
+          "explanation": "Juz'iyah mujibah berbalik juz'iyah mujibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما عكسُ «بعضُ الحيوانِ ليس بإنسانٍ»؟",
+          "options": [
+            "بعضُ الإنسانِ ليس بحيوانٍ",
+            "لا عكسَ لها",
+            "لا شيءَ من الإنسانِ بحيوانٍ",
+            "كلُّ إنسانٍ حيوانٌ"
+          ],
+          "answer": "1",
+          "explanation": "Juz'iyah salibah tidak punya 'aks; contoh ini membuktikannya."
+        },
+        {
+          "type": "pg",
+          "question": "ما عكسُ «زيدٌ عالمٌ»؟",
+          "options": [
+            "بعضُ العالمِ زيدٌ",
+            "كلُّ عالمٍ زيدٌ",
+            "لا شيءَ من العالمِ بزيدٍ",
+            "بعضُ العالمِ ليس بزيدٍ"
+          ],
+          "answer": "0",
+          "explanation": "Syakhsiyah mujibah seperti kulliyah mujibah: berbalik juz'iyah mujibah."
+        },
+        {
+          "type": "pg",
+          "question": "في أيِّ القضايا لا يجري العكسُ المستوي؟",
+          "options": [
+            "الحملية",
+            "المتصلة",
+            "المنفصلة؛ إذ لا ترتيبَ طبيعيَّ بين طرفيها",
+            "الشخصية السالبة"
+          ],
+          "answer": "2",
+          "explanation": "Aks berlaku hamliyah dan muttashilah, bukan munfashilah."
+        },
+        {
+          "type": "pg",
+          "question": "التناقضُ والعكسُ المستوي من الاستدلالِ...",
+          "options": [
+            "غير المباشر؛ لأنهما يحتاجان مقدّمتين",
+            "المباشر؛ لأن الانتقال فيهما من قضيةٍ واحدة",
+            "الاقتراني الحملي",
+            "الاستثنائي"
+          ],
+          "answer": "1",
+          "explanation": "Istidlal mubasyir: dari satu qadhiyah."
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر شروطَ العكس المستوي.",
+          "answer": "بقاء الصدق، وبقاء الكيف، وألا يكون أحدُ طرفي المعكوسة مستغرَقًا إلا إذا كان مستغرَقًا في الأصل.",
+          "explanation": "Shidq, kaif, qaidah istighraq."
+        },
+        {
+          "type": "flashcard",
+          "question": "علِّل: لا عكسَ للجزئية السالبة.",
+          "answer": "لأن محمولها مستغرَق وموضوعها غير مستغرَق؛ فلو انعكست كليةً سالبةً استُغرِق موضوعُها وهو غير مستغرَق في الأصل، ولو انعكست جزئيةً سالبةً لم يطرّد صدقُها، كـ«بعض الحيوان ليس بإنسان» وعكسها الكاذب.",
+          "explanation": "Dua kemungkinan 'aks sama-sama mustahil."
+        },
+        {
+          "type": "flashcard",
+          "question": "ما عكسُ المهملةِ الموجبةِ والمهملةِ السالبة؟",
+          "answer": "الموجبة تنعكس جزئيةً موجبة؛ لأنها في قوّة الجزئية الموجبة، والسالبة لا عكسَ لها؛ لأنها في قوّة الجزئية السالبة.",
+          "explanation": "Muhammalah mengikuti juz'iyah."
+        },
+        {
+          "type": "isian",
+          "question": "الكليةُ السالبةُ تنعكس ______ سالبة.",
+          "answer": "كليةً",
+          "explanation": "Kulliyah salibah -> kulliyah salibah."
+        },
+        {
+          "type": "isian",
+          "question": "الاستدلالُ ______ انتقالُ الذهن من قضيةٍ واحدةٍ إلى ما يلزم عنها.",
+          "answer": "المباشر",
+          "explanation": "Mubasyir: tanaqudh dan 'aks."
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qiyas",
+      "judul": "Qiyas: Definisi, Pembagian, Syarat, Hadf Tharaf",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما تعريفُ القياس؟",
+          "options": [
+            "قولٌ مؤلَّفٌ من قضايا يلزم عنها لذاتها قولٌ آخر",
+            "قولٌ يحتمل الصدقَ والكذبَ لذاته",
+            "تبديلُ طرفي القضية مع بقاء الصدق",
+            "اختلافُ قضيتين بالإيجاب والسلب"
+          ],
+          "answer": "0",
+          "explanation": "Qiyas: qaul mu'allaf min qadhaya yalzam 'anha li-dzatiha qaul akhar."
+        },
+        {
+          "type": "pg",
+          "question": "في «كلُّ إنسانٍ حيوانٌ، وكلُّ حيوانٍ حسّاسٌ، فكلُّ إنسانٍ حسّاسٌ» الحدُّ الأوسط هو...",
+          "options": [
+            "إنسان",
+            "حيوان",
+            "حسّاس",
+            "كلّ"
+          ],
+          "answer": "1",
+          "explanation": "Had wasath yang berulang: hayawan."
+        },
+        {
+          "type": "pg",
+          "question": "القياسُ الذي ذُكرت فيه النتيجةُ بمادّتها لا بصورتها يسمّى...",
+          "options": [
+            "الاستثنائي",
+            "المباشر",
+            "الاقتراني",
+            "العكس المستوي"
+          ],
+          "answer": "2",
+          "explanation": "Iqtirani: natijah disebut bi-maddatiha, tharafnya terpisah di muqaddimatain."
+        },
+        {
+          "type": "pg",
+          "question": "«إن طلعتِ الشمسُ فالنهارُ موجودٌ، لكن الشمسَ طالعةٌ، فالنهارُ موجودٌ» قياسٌ...",
+          "options": [
+            "اقترانيٌّ حملي",
+            "عكسٌ مستوٍ",
+            "تناقض",
+            "استثنائيٌّ غير اقتراني؛ ذُكرت فيه النتيجةُ بصورتها"
+          ],
+          "answer": "3",
+          "explanation": "Natijah disebut bi-shuratiha sebagai tali, adatnya lakin."
+        },
+        {
+          "type": "pg",
+          "question": "أيُّ الآتي يمنع إنتاجَ القياس؟",
+          "options": [
+            "كونُ صغراه جزئيةً موجبة",
+            "كونُه من سالبتين",
+            "كونُ كبراه كليةً سالبة",
+            "تكرارُ الحدّ الأوسط بلفظٍ ومعنًى واحد"
+          ],
+          "answer": "1",
+          "explanation": "La natijah min salibatain."
+        },
+        {
+          "type": "pg",
+          "question": "النتيجةُ تتبع...",
+          "options": [
+            "أخسَّ المقدّمتين كمًّا وكيفًا",
+            "أشرفَ المقدّمتين دائمًا",
+            "الصغرى وحدها",
+            "الكبرى وحدها"
+          ],
+          "answer": "0",
+          "explanation": "Salb akhass dari ijab, juz'iyah akhass dari kulliyah."
+        },
+        {
+          "type": "pg",
+          "question": "جوابُ «من القائمُ؟» بقولِنا: «زيدٌ» حذفُ المحمول فيه...",
+          "options": [
+            "خطأٌ مطلقًا؛ لأن القضية لا تتمّ",
+            "صحيحٌ ولو بلا قرينة",
+            "صحيحٌ لفظًا مع القرينة، والمحذوف مقدَّرٌ في المعنى",
+            "يجعل القضية شرطية"
+          ],
+          "answer": "2",
+          "explanation": "Hadf salah satu tharaf lafzhan dengan qarinah sah; yang dihapus muqaddar."
+        },
+        {
+          "type": "pg",
+          "question": "حذفُ الموضوعِ والمحمولِ معًا...",
+          "options": [
+            "صحيحٌ إذا فُهم من المقام",
+            "خطأٌ؛ إذ لا يبقى قولٌ ولا حكم فلا قضية",
+            "صحيحٌ في الشخصية فقط",
+            "يجعلها ثلاثية"
+          ],
+          "answer": "1",
+          "explanation": "Hadf keduanya menghilangkan qaul dan hukum."
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر حدودَ القياس الحملي الثلاثةَ ومقدّمتيه.",
+          "answer": "الأصغر موضوع النتيجة، والأكبر محمولها، والأوسط المكرَّر الرابط بين المقدّمتين؛ والصغرى ما اشتملت على الأصغر، والكبرى ما اشتملت على الأكبر.",
+          "explanation": "Ashghar, akbar, wasath; shughra, kubra."
+        },
+        {
+          "type": "flashcard",
+          "question": "اذكر أربعةً من الشروط العامة لإنتاج القياس الاقتراني الحملي.",
+          "answer": "تكرار الأوسط بلفظٍ ومعنًى واحد، وألا يكون من سالبتين، ولا من جزئيتين، ولا من صغرى سالبة وكبرى جزئية، واستغراق الأوسط في إحدى المقدّمتين، وألا يستغرَق في النتيجة ما لم يستغرَق في مقدّمته.",
+          "explanation": "Syarat umum: wasath, bukan salibatain/juz'iyatain, istighraq, natijah tabi' akhass."
+        },
+        {
+          "type": "flashcard",
+          "question": "متى يصحّ حذفُ أحد طرفي الحملية ومتى يخطأ؟",
+          "answer": "يصحّ لفظًا مع قرينةٍ تدلّ عليه ويكون مقدَّرًا، ويخطأ حذفُهما معًا أو حذفُ أحدهما بلا دليل.",
+          "explanation": "Satu tharaf + qarinah sah; keduanya/tanpa dalil salah."
+        },
+        {
+          "type": "isian",
+          "question": "القياسُ غير الاقتراني يسمّى أيضًا ______.",
+          "answer": "الاستثنائي",
+          "explanation": "Ghayr iqtirani = istitsna'i."
+        },
+        {
+          "type": "isian",
+          "question": "المقدّمةُ المشتملةُ على الحدّ الأكبر تسمّى ______.",
+          "answer": "الكبرى",
+          "explanation": "Kubra memuat had akbar."
+        }
+      ]
+    },
+    {
+      "bab": "Al-Asykal",
+      "judul": "Syakl 1–3: Syarat dan Dharb Muntij (+ Syakl 4 Tambahan)",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "الحدُّ الأوسطُ محمولٌ في الصغرى موضوعٌ في الكبرى، فالشكلُ هو...",
+          "options": [
+            "الأول",
+            "الثاني",
+            "الثالث",
+            "الرابع"
+          ],
+          "answer": "0",
+          "explanation": "Syakl 1: wasath mahmul shughra, maudhu' kubra."
+        },
+        {
+          "type": "pg",
+          "question": "ما شرطا إنتاجِ الشكلِ الأول؟",
+          "options": [
+            "اختلافُ المقدّمتين في الكيف وكليةُ الكبرى",
+            "إيجابُ الصغرى وكليةُ الكبرى",
+            "إيجابُ الصغرى وكليةُ إحدى المقدّمتين",
+            "إيجابُ المقدّمتين مع كلية الصغرى"
+          ],
+          "answer": "1",
+          "explanation": "Syakl 1: ijab ash-shughra + kulliyat al-kubra."
+        },
+        {
+          "type": "pg",
+          "question": "«بعضُ الطلابِ مجتهدٌ، وكلُّ مجتهدٍ ناجحٌ» نتيجتُه...",
+          "options": [
+            "كلُّ طالبٍ ناجحٌ",
+            "بعضُ الطلابِ ليس بناجحٍ",
+            "بعضُ الطلابِ ناجحٌ",
+            "لا نتيجة"
+          ],
+          "answer": "2",
+          "explanation": "Syakl 1 dharb 3: juz'iyah mujibah + kulliyah mujibah -> juz'iyah mujibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما شرطا إنتاجِ الشكلِ الثاني؟",
+          "options": [
+            "إيجابُ الصغرى وكليةُ الكبرى",
+            "إيجابُ الصغرى وكليةُ إحدى المقدّمتين",
+            "كليةُ الصغرى فقط",
+            "اختلافُ المقدّمتين في الكيف وكليةُ الكبرى"
+          ],
+          "answer": "3",
+          "explanation": "Syakl 2: ikhtilaf kaif + kulliyat kubra; natijah selalu salibah."
+        },
+        {
+          "type": "pg",
+          "question": "«كلُّ مصريٍّ أفريقيٌّ، ولا واحدَ من الأمريكيِّ بأفريقيٍّ» نتيجتُه...",
+          "options": [
+            "كلُّ مصريٍّ أمريكيٌّ",
+            "لا واحدَ من المصريِّ بأمريكيٍّ",
+            "بعضُ المصريِّ أمريكيٌّ",
+            "لا نتيجة"
+          ],
+          "answer": "1",
+          "explanation": "Syakl 2 dharb 1: kulliyah mujibah + kulliyah salibah -> kulliyah salibah."
+        },
+        {
+          "type": "pg",
+          "question": "ما شرطا إنتاجِ الشكلِ الثالث؟",
+          "options": [
+            "إيجابُ الصغرى وكليةُ إحدى المقدّمتين",
+            "اختلافُ الكيف وكليةُ الكبرى",
+            "إيجابُ الصغرى وكليةُ الكبرى حتمًا",
+            "سلبُ الصغرى وكليةُ الكبرى"
+          ],
+          "answer": "0",
+          "explanation": "Syakl 3: ijab shughra + kulliyah salah satu muqaddimah; natijah selalu juz'iyah."
+        },
+        {
+          "type": "pg",
+          "question": "«كلُّ ذهبٍ معدنٌ، وكلُّ ذهبٍ موصِّلٌ للحرارةِ» نتيجتُه...",
+          "options": [
+            "كلُّ معدنٍ موصِّلٌ للحرارةِ",
+            "بعضُ المعدنِ ليس بموصِّلٍ للحرارةِ",
+            "بعضُ المعدنِ موصِّلٌ للحرارةِ",
+            "لا نتيجة"
+          ],
+          "answer": "2",
+          "explanation": "Syakl 3: wasath maudhu' keduanya, natijah juz'iyah mujibah."
+        },
+        {
+          "type": "pg",
+          "question": "«[إضافي] الشكلُ الرابعُ وضعُ الأوسطِ فيه أنه...",
+          "options": [
+            "محمولٌ فيهما",
+            "موضوعٌ في الصغرى محمولٌ في الكبرى، وهو عكس الأول",
+            "موضوعٌ فيهما",
+            "محمولٌ في الصغرى موضوعٌ في الكبرى"
+          ],
+          "answer": "1",
+          "explanation": "Syakl 4 tambahan/ihtiyathi: 'aks syakl 1, statusnya belum pasti masuk kisi."
+        },
+        {
+          "type": "flashcard",
+          "question": "كم ضروبُ كلِّ شكلٍ عقلًا؟ وكم المنتجُ منها في الأشكال الثلاثة؟",
+          "answer": "ستةَ عشرَ ضربًا عقلًا لكلِّ شكل؛ المنتج في الأول أربعة، وفي الثاني أربعة، وفي الثالث ستة.",
+          "explanation": "16 dharb 'aqlan; muntij 4-4-6."
+        },
+        {
+          "type": "flashcard",
+          "question": "لماذا كان الشكلُ الأول أكملَ الأشكال؟",
+          "answer": "لأنه بديهيُّ الإنتاج، وينتج المحصوراتِ الأربعَ ومنها الكلية الموجبة أشرف القضايا، وترتيبُه طبيعيُّ الاندراج.",
+          "explanation": "Badihi al-intaj dan menghasilkan empat mahshurat."
+        },
+        {
+          "type": "flashcard",
+          "question": "[إضافي] ما شرطُ إنتاجِ الشكلِ الرابع؟",
+          "answer": "إيجابُ المقدّمتين مع كلية الصغرى، أو اختلافُهما في الكيف مع كلية إحداهما؛ وضروبه المنتجة ثمانيةٌ عند المتأخّرين وخمسةٌ عند المتقدّمين.",
+          "explanation": "Syakl 4 hanya tambahan cadangan, belum pasti masuk ujian."
+        },
+        {
+          "type": "isian",
+          "question": "الشكلُ الثاني لا ينتج إلا ______؛ لاشتراط اختلافِ مقدّمتيه في الكيف.",
+          "answer": "السلبَ",
+          "explanation": "Natijah syakl 2 selalu salibah."
+        },
+        {
+          "type": "isian",
+          "question": "الشكلُ الثالث لا ينتج إلا ______ ولو كانت مقدّمتاه كليتين موجبتين.",
+          "answer": "الجزئيةَ",
+          "explanation": "Natijah syakl 3 selalu juz'iyah."
+        }
+      ]
+    },
+    {
+      "bab": "'Allil Ma Ya'ti",
+      "judul": "Soal 'Allil: Alasan Kaidah Mantiq",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "علِّل: الشخصيةُ في قوّة الكلية.",
+          "options": [
+            "لأن الحكمَ فيها على فردٍ معيَّنٍ بجميع ذاته فلا يبقى منه شيءٌ خارج الحكم",
+            "لأن موضوعها كليٌّ مسوَّر",
+            "لأنها مهملةٌ لا سورَ لها",
+            "لأن محمولها مستغرَق دائمًا"
+          ],
+          "answer": "0",
+          "explanation": "Syakhsiyah dihukumi seluruh dzatnya, seperti kulliyah."
+        },
+        {
+          "type": "pg",
+          "question": "علِّل: المهملةُ في قوّة الجزئية.",
+          "options": [
+            "لأن موضوعها جزئيٌّ حقيقي",
+            "لأن الحكمَ على الطبيعة بلا سورٍ يصدق بثبوته لبعض الأفراد ولا يلزم لجميعهم",
+            "لأنها تستغرق موضوعَها",
+            "لأن نقيضَها جزئية"
+          ],
+          "answer": "1",
+          "explanation": "Muhammalah minimal membuktikan sebagian individu."
+        },
+        {
+          "type": "pg",
+          "question": "ما وجهُ عدمِ وجودِ عكسٍ مستوٍ للجزئية السالبة؟",
+          "options": [
+            "لأنها موجبةُ المحمول",
+            "لأن موضوعها مستغرَق",
+            "لأن عكسَها كليةً سالبةً يستغرق موضوعًا غير مستغرَق في الأصل، وعكسَها جزئيةً سالبةً لا يطرّد صدقُه",
+            "لأنها لا كيفَ لها"
+          ],
+          "answer": "2",
+          "explanation": "Contoh: ba'dh al-hayawan laysa bi-insan, 'aksnya dusta."
+        },
+        {
+          "type": "pg",
+          "question": "علِّل: لا نتيجةَ من سالبتين.",
+          "options": [
+            "لأن السالبة لا تستغرق محمولَها",
+            "لأن النتيجة تتبع أشرفَ المقدّمتين",
+            "لأن الأوسط لا يتكرّر فيهما",
+            "لأن المباينةَ لشيءٍ واحدٍ لا تقتضي اجتماعَ المبايِنَين ولا افتراقَهما"
+          ],
+          "answer": "3",
+          "explanation": "Dua mubayanah terhadap wasath tidak menentukan hubungan ashghar-akbar."
+        },
+        {
+          "type": "pg",
+          "question": "علِّل: الشكلُ الأول أكملُ الأشكال وأشرفُها.",
+          "options": [
+            "لأنه لا ينتج إلا السلب",
+            "لأنه بديهيُّ الإنتاج وينتج المحصوراتِ الأربعَ ومنها الكلية الموجبة",
+            "لأنه أبعدُ الأشكال عن الطبع",
+            "لأنه يحتاج إلى الخلف دائمًا"
+          ],
+          "answer": "1",
+          "explanation": "Syakl 1 badihi dan paling lengkap natijahnya."
+        },
+        {
+          "type": "pg",
+          "question": "علِّل: الشكلُ الثاني جميعُ نتائجِه سالبة.",
+          "options": [
+            "لاشتراط اختلافِ مقدّمتيه في الكيف، فإحداهما سالبة، والنتيجة تتبع أخسَّهما",
+            "لأن صغراه موجبةٌ دائمًا",
+            "لأن كبراه جزئيةٌ دائمًا",
+            "لأن أوسطَه موضوعٌ فيهما"
+          ],
+          "answer": "0",
+          "explanation": "Ada salb di muqaddimah, natijah mengikuti yang akhass."
+        },
+        {
+          "type": "pg",
+          "question": "علِّل: الشكلُ الثالث جميعُ نتائجِه جزئية.",
+          "options": [
+            "لأن مقدّمتيه جزئيتان دائمًا",
+            "لأن نتيجتَه سالبةٌ دائمًا",
+            "لأن محمول الصغرى وهو الأصغر غير مستغرَق فيها لكونها موجبة، فلا يستغرَق موضوعًا في النتيجة",
+            "لأن أوسطَه محمولٌ فيهما"
+          ],
+          "answer": "2",
+          "explanation": "Ashghar tidak mustaghriq di shughra mujibah, jadi natijah juz'iyah."
+        },
+        {
+          "type": "pg",
+          "question": "علِّل: لا بدّ من كليةِ الكبرى في الشكل الأول.",
+          "options": [
+            "لأن الصغرى سالبةٌ دائمًا",
+            "لئلا يكون البعضُ المحكوم عليه بالأكبر غيرَ البعض المحكوم به على الأصغر",
+            "لأن الأوسط محمولٌ في الكبرى",
+            "لأن النتيجة جزئيةٌ دائمًا"
+          ],
+          "answer": "1",
+          "explanation": "Kubra juz'iyah membuat sebagian yang dihukumi bisa berbeda."
+        },
+        {
+          "type": "flashcard",
+          "question": "علِّل بمثالٍ: لا نتيجةَ من سالبتين.",
+          "answer": "«لا شيءَ من الإنسانِ بحجر، ولا شيءَ من الفرسِ بحجر» لا يلزم منه اجتماعُ الإنسان والفرس ولا افتراقُهما على وجه النتيجة المطرّدة.",
+          "explanation": "Mubayanah yang sama tidak mewajibkan ijtima'/iftiraq."
+        },
+        {
+          "type": "flashcard",
+          "question": "علِّل بمثالٍ: الشكلُ الثالث لا ينتج الكلية.",
+          "answer": "«كلُّ مصريٍّ أفريقي، وكلُّ مصريٍّ عربي» لا يلزم «كلُّ أفريقيٍّ عربي» بل «بعضُ الأفريقيِّ عربي»؛ لأن الأفريقي أعمُّ من العربي.",
+          "explanation": "Ashghar bisa lebih umum dari akbar."
+        },
+        {
+          "type": "flashcard",
+          "question": "علِّل: اشتراطُ إيجابِ الصغرى في الشكل الأول.",
+          "answer": "لأنها لو كانت سالبةً لم يندرج الأصغرُ في الأوسط فلم ينتقل إليه حكمُ الأكبر، كـ«لا شيءَ من الفضةِ بذهب، وكلُّ ذهبٍ معدن» لا يلزم منه سلبُ المعدنية عن الفضة.",
+          "explanation": "Shughra salibah memutus indiraj ashghar dalam wasath."
+        },
+        {
+          "type": "isian",
+          "question": "الشخصيةُ في قوّة ______ والمهملةُ في قوّة الجزئية.",
+          "answer": "الكليةِ",
+          "explanation": "Syakhsiyah fi quwwah al-kulliyah."
+        },
+        {
+          "type": "isian",
+          "question": "لا عكسَ للجزئيةِ ______؛ لاختلال قاعدة الاستغراق وعدم اطراد الصدق.",
+          "answer": "السالبةِ",
+          "explanation": "Juz'iyah salibah la 'aksa laha."
+        }
+      ]
+    },
+    {
+      "bab": "Farq Ma Ya'ti",
+      "judul": "Soal Farq: Membedakan Istilah",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين الثنائية والثلاثية؟",
+          "options": [
+            "الثنائية حُذفت رابطتُها فظهر طرفان، والثلاثية ذُكرت رابطتُها فهي ثلاثةُ أجزاءٍ لفظية؛ والفرق لفظي",
+            "الثنائية شرطيةٌ والثلاثية حملية",
+            "الثنائية سالبةٌ والثلاثية موجبة",
+            "الثنائية كليةٌ والثلاثية جزئية"
+          ],
+          "answer": "0",
+          "explanation": "Rabithah disebut/dihapus, makna sama."
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين مانعةِ الجمع ومانعةِ الخلو؟",
+          "options": [
+            "مانعةُ الجمع لا يرتفعان، ومانعةُ الخلو لا يجتمعان",
+            "مانعةُ الجمع لا يجتمع طرفاها وقد يرتفعان، ومانعةُ الخلو لا يرتفعان وقد يجتمعان",
+            "كلتاهما تمنع الجمعَ والخلوَّ معًا",
+            "لا فرقَ بينهما إلا في الأداة"
+          ],
+          "answer": "1",
+          "explanation": "Jam': tidak berkumpul boleh kosong; khulu: tidak kosong boleh berkumpul."
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين الاستدلال المباشر وغير المباشر؟",
+          "options": [
+            "المباشر بالقياس، وغير المباشر بالعكس",
+            "المباشر يحتاج حدًّا أوسط، وغير المباشر لا يحتاج",
+            "المباشر من قضيةٍ واحدة كالتناقض والعكس، وغير المباشر بواسطة أكثرَ من قضية كالقياس",
+            "لا فرقَ إلا في التسمية"
+          ],
+          "answer": "2",
+          "explanation": "Beda jumlah muqaddimah dan wasithah."
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين الاقتراني والاستثنائي؟",
+          "options": [
+            "الاقتراني ذُكرت نتيجتُه بصورتها، والاستثنائي بمادّتها",
+            "الاقتراني من قضيةٍ واحدة، والاستثنائي من قضيتين",
+            "الاقتراني لا نتيجةَ له",
+            "الاقتراني ذُكرت نتيجتُه بمادّتها، والاستثنائي ذُكرت نتيجتُه أو نقيضُها بصورتها وأداتُه «لكن»"
+          ],
+          "answer": "3",
+          "explanation": "Iqtirani bi-maddatiha, istitsna'i bi-shuratiha."
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين الشكل والضرب؟",
+          "options": [
+            "الشكل باعتبار كمّ المقدّمتين، والضرب باعتبار وضع الأوسط",
+            "الشكل باعتبار وضع الأوسط عند الأصغر والأكبر، والضرب باعتبار كمّ المقدّمتين وكيفيهما",
+            "الشكل أربعةٌ والضرب أربعةٌ أيضًا",
+            "الشكل للنتيجة والضرب للمقدّمتين فقط"
+          ],
+          "answer": "1",
+          "explanation": "Syakl posisi wasath; dharb kam/kaif muqaddimatain."
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين الموضوع والمحمول؟",
+          "options": [
+            "الموضوع ما حُكِم عليه، والمحمول ما حُكِم به عليه",
+            "الموضوع ما حُكِم به، والمحمول ما حُكِم عليه",
+            "الموضوع صفةٌ والمحمول ذاتٌ دائمًا",
+            "لا فرقَ إلا في التقديم والتأخير"
+          ],
+          "answer": "0",
+          "explanation": "Maudhu' mahkum 'alayh, mahmul mahkum bih."
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين المقدَّم والتالي في المتصلة والمنفصلة؟",
+          "options": [
+            "في المتصلة الترتيبُ غير معتبَر، وفي المنفصلة معتبَر",
+            "كلاهما لا يجوز تقديمُ التالي فيه",
+            "في المتصلة الترتيبُ معتبَرٌ فالمقدَّم ملزومٌ والتالي لازم، وفي المنفصلة الترتيبُ غير معتبَرٍ فتقديمُ أحد الطرفين لا يغيّر المعنى",
+            "كلاهما يجوز فيه التقديمُ بلا تغيّر"
+          ],
+          "answer": "2",
+          "explanation": "Muttashilah tartib mu'tabar; munfashilah tidak."
+        },
+        {
+          "type": "pg",
+          "question": "ما الفرقُ بين النسبة الحكمية والنسبة الخارجية؟",
+          "options": [
+            "الحكمية في الواقع، والخارجية في الذهن",
+            "الحكمية ثبوتُ المحمول للموضوع أو انتفاؤه عنه في الذهن، والخارجية ثبوتُه أو انتفاؤه في الواقع؛ وبمطابقتهما يكون الصدق",
+            "الحكمية للشرطية، والخارجية للحملية",
+            "لا فرقَ بينهما"
+          ],
+          "answer": "1",
+          "explanation": "Shidq = muthabaqah hukmiyah dengan kharijiyah."
+        },
+        {
+          "type": "flashcard",
+          "question": "فرِّق بين المنفصلة الحقيقية ومانعة الجمع ومانعة الخلو بمثال.",
+          "answer": "الحقيقية لا يجتمعان ولا يرتفعان: «العدد إما زوج وإما فرد»؛ مانعة الجمع لا يجتمعان وقد يرتفعان: «الجسم إما أبيض وإما أسود»؛ مانعة الخلو لا يرتفعان وقد يجتمعان: «زيد إما في البحر وإما أن لا يغرق».",
+          "explanation": "Haqiqiyah mengumpulkan dua man'."
+        },
+        {
+          "type": "flashcard",
+          "question": "فرِّق بين الشكل والضرب مع العدد.",
+          "answer": "الشكل هيئةُ وضع الأوسط وهو أربعة، والضرب هيئةُ كمّ المقدّمتين وكيفيهما وهو ستةَ عشرَ عقلًا لكلِّ شكل.",
+          "explanation": "4 asykal, 16 dharb per syakl."
+        },
+        {
+          "type": "flashcard",
+          "question": "فرِّق بين الموضوع والمحمول من حيث العموم والخصوص غالبًا.",
+          "answer": "الموضوع في الغالب ذاتٌ أخصُّ يُخبَر عنها، والمحمول معنىً أعمُّ يُخبَر به؛ ولذلك كان موضوعُ النتيجة أصغرَ ومحمولُها أكبر.",
+          "explanation": "Maudhu' akhashsh, mahmul a'amm ghaliban."
+        },
+        {
+          "type": "isian",
+          "question": "القياسُ الذي ذُكرت نتيجتُه بصورتها يسمّى ______ أو غير الاقتراني.",
+          "answer": "الاستثنائي",
+          "explanation": "Istitsna'i: natijah bi-shuratiha."
+        },
+        {
+          "type": "isian",
+          "question": "مطابقةُ النسبةِ الحكميةِ للنسبةِ ______ هي الصدق.",
+          "answer": "الخارجيةِ",
+          "explanation": "Ash-shidq muthabaqah al-hukm li al-waqi'."
+        }
+      ]
+    },
+    {
+      "bab": "Sahh wa Khatha'",
+      "judul": "Benar/Salah dengan Koreksi",
+      "timerSec": 25,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "«الأمرُ والاستفهامُ قضيتان؛ لأنهما مركَّبان تامّان» الحكمُ والتصحيح:",
+          "options": [
+            "خطأ؛ هما إنشاءٌ لا يحتمل الصدقَ والكذب فليسا بقضيتين",
+            "صحيح؛ كلُّ مركَّبٍ تامٍّ قضية",
+            "خطأ؛ لأنهما مركَّبان ناقصان",
+            "صحيح؛ لأن لهما موضوعًا ومحمولًا"
+          ],
+          "answer": "0",
+          "explanation": "Insya' bukan qadhiyah meski murakkab tamm."
+        },
+        {
+          "type": "pg",
+          "question": "«ليس كلُّ إنسانٍ كاتبًا» كليةٌ سالبة. الحكمُ والتصحيح:",
+          "options": [
+            "صحيح؛ لأن فيها لفظ «كلّ»",
+            "خطأ؛ هي جزئيةٌ سالبةٌ نقيضُ «كلُّ إنسانٍ كاتب»",
+            "خطأ؛ هي كليةٌ موجبة",
+            "صحيح؛ لأن السلب عمَّ جميع الأفراد"
+          ],
+          "answer": "1",
+          "explanation": "Gap salb: laysa kull = juz'iyah salibah."
+        },
+        {
+          "type": "pg",
+          "question": "«الجوُّ غيرُ باردٍ» سالبةٌ محصَّلة. الحكمُ والتصحيح:",
+          "options": [
+            "صحيح؛ لأن «غير» حرفُ سلبٍ يسلب النسبة",
+            "خطأ؛ هي شرطيةٌ اتفاقية",
+            "خطأ؛ هي موجبةٌ معدولةُ المحمول",
+            "صحيح؛ لأنها لا رابطةَ فيها"
+          ],
+          "answer": "2",
+          "explanation": "Gap ma'dulah: ghayr barid mahmul 'adami."
+        },
+        {
+          "type": "pg",
+          "question": "«إن كان الإنسانُ ناطقًا فالحمارُ ناهقٌ» لزوميةٌ لصدق طرفيها. الحكمُ والتصحيح:",
+          "options": [
+            "صحيح؛ كلُّ متصلةٍ صادقةِ الطرفين لزومية",
+            "خطأ؛ هي منفصلةٌ حقيقية",
+            "صحيح؛ لأنها تضايفية",
+            "خطأ؛ هي اتفاقيةٌ إذ لا علاقةَ توجب الاتصال"
+          ],
+          "answer": "3",
+          "explanation": "Gap ittifaqiyah: benar kedua tharaf tidak cukup untuk luzum."
+        },
+        {
+          "type": "pg",
+          "question": "«الكليةُ الموجبةُ تستغرق موضوعَها ومحمولَها» الحكمُ والتصحيح:",
+          "options": [
+            "صحيح؛ لأن سورها كلي",
+            "خطأ؛ تستغرق موضوعَها دون محمولها",
+            "خطأ؛ لا تستغرق شيئًا منهما",
+            "صحيح؛ لأنها أشرف القضايا"
+          ],
+          "answer": "1",
+          "explanation": "Mujibah tidak mengistighraq mahmul."
+        },
+        {
+          "type": "pg",
+          "question": "«نقيضُ كلِّ إنسانٍ كاتبٍ هو لا شيءَ من الإنسانِ بكاتبٍ» الحكمُ والتصحيح:",
+          "options": [
+            "خطأ؛ نقيضُها «ليس بعضُ الإنسانِ بكاتب»، وأما «لا شيء...» فضدُّها",
+            "صحيح؛ لأنهما مختلفتان في الكيف",
+            "خطأ؛ نقيضُها «بعضُ الإنسانِ كاتب»",
+            "صحيح؛ لأنهما لا يجتمعان"
+          ],
+          "answer": "0",
+          "explanation": "Kulliyatain bisa sama-sama salah, jadi bukan naqidh."
+        },
+        {
+          "type": "pg",
+          "question": "«عكسُ كلِّ إنسانٍ حيوانٍ هو كلُّ حيوانٍ إنسانٍ» الحكمُ والتصحيح:",
+          "options": [
+            "صحيح؛ بتبديل الطرفين مع بقاء الكم",
+            "خطأ؛ لا عكسَ لها أصلًا",
+            "خطأ؛ عكسُها «بعضُ الحيوانِ إنسان»",
+            "صحيح؛ لأن الطرفين مستغرَقان"
+          ],
+          "answer": "2",
+          "explanation": "Mahmul kulliyah mujibah tidak mustaghriq."
+        },
+        {
+          "type": "pg",
+          "question": "«الشكلُ الثالثُ ينتج الكليةَ إذا كانت مقدّمتاه كليتين موجبتين» الحكمُ والتصحيح:",
+          "options": [
+            "صحيح؛ لأن مقدّمتيه كليتان",
+            "خطأ؛ لا ينتج إلا الجزئيةَ مطلقًا",
+            "خطأ؛ لا ينتج إلا السلب",
+            "صحيح؛ لأنه أكمل الأشكال"
+          ],
+          "answer": "1",
+          "explanation": "Syakl 3 natijahnya selalu juz'iyah."
+        },
+        {
+          "type": "flashcard",
+          "question": "صحِّح: «طلوعُ الشمسِ سببٌ لوجود النهار» قضيةٌ شرطية.",
+          "answer": "خطأ؛ هي حمليةٌ موضوعُها «طلوع الشمس» ومحمولُها «سببٌ لوجود النهار»، والعبرة بصورة الحكم لا بالمادة.",
+          "explanation": "Gap hamliyah vs syarthiyah."
+        },
+        {
+          "type": "flashcard",
+          "question": "صحِّح: «الجسمُ إما أبيضُ وإما أسودُ» منفصلةٌ حقيقية.",
+          "answer": "خطأ؛ هي مانعةُ جمعٍ فقط؛ إذ قد يرتفعان بأن يكون الجسم أحمر.",
+          "explanation": "Mani'ah jam' saja."
+        },
+        {
+          "type": "flashcard",
+          "question": "صحِّح: يجوز حذفُ الموضوع والمحمول معًا إذا فُهم المعنى.",
+          "answer": "خطأ؛ لا يجوز حذفهما معًا إذ لا يبقى قولٌ ولا حكم، وإنما يجوز حذفُ أحدهما لفظًا مع قرينة.",
+          "explanation": "Hadf satu tharaf dengan qarinah saja."
+        },
+        {
+          "type": "isian",
+          "question": "«الإنسانُ نوعٌ» قضيةٌ ______ لا كلية؛ لأن الحكمَ على الماهية.",
+          "answer": "طبيعيةٌ",
+          "explanation": "Thabi'iyah: hukum atas mahiyah."
+        },
+        {
+          "type": "isian",
+          "question": "النتيجةُ تتبع ______ المقدّمتين كمًّا وكيفًا.",
+          "answer": "أخسَّ",
+          "explanation": "Natijah tabi' akhass al-muqaddimatain."
+        }
+      ]
+    }
+  ]
+}
