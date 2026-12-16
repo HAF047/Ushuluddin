@@ -7,7 +7,7 @@ Kuis dan flashcard sistem Leitner 6 kotak untuk mahasiswa Ushuluddin:
 Fitur: soal pilihan ganda, flashcard bolak-balik, isian, target harian,
 streak, speed run, latihan soal lemah, review per level, pencarian kartu,
 dan pengelolaan kitab/dars/kartu dari dalam aplikasi (mode admin, PIN
-bawaan `1234`, ganti lewat Pengaturan).
+bawaan `123456`, ganti lewat Pengaturan).
 
 Database awal: **Kitab al-Khithabah, bab al-madkhal** — 3 dars, 42 kartu
 (lihat `data/seed-al-khithabah-madkhal.json`). Kitab lain menyusul.
