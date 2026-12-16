@@ -21,7 +21,7 @@ Ditambah 10 kitab dari rangkuman Arab ujian fashl awwal tingkat 2
 - **📖 Baca** (Falsafah Ammah, Fiqh Muamalat, Mantiq, Khithabah, Ulum
   al-Quran): rangkuman utuh per bab untuk dibaca santai — tanpa soal,
   tanpa timer, tanpa Leitner, tidak masuk statistik/jatuh tempo.
-  Total 45 bab, 237 bagian bacaan (`data/seed-baca-*.json`).
+  Total 39 bab, 221 bagian bacaan (bab soal-jawab hanya di versi Latihan) (`data/seed-baca-*.json`).
 - **✍️ Latihan** (lima mata kuliah yang sama): kartu Leitner seperti
   biasa, pertanyaan bahasa Arab, hanya dari isi rangkuman/kisi.
   Total 46 dars, 623 kartu (`data/seed-latihan-*.json`).
