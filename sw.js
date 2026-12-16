@@ -2,13 +2,16 @@
 // Menyimpan shell aplikasi agar bisa dibuka lagi; data kuis dan progres
 // hidup di localStorage, bukan di cache ini. Path relatif supaya aman
 // di subpath GitHub Pages (username.github.io/nama-repo/).
-var CACHE = 'ushuluddin-quiz-v1';
+var CACHE = 'ushuluddin-quiz-v2';
 var SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
-    caches.open(CACHE).then(function (c) { return c.addAll(SHELL); })
-      .then(function () { return self.skipWaiting(); })
+    caches.open(CACHE).then(function (c) {
+      return Promise.all(SHELL.map(function (u) {
+        return fetch(u, { cache: 'reload' }).then(function (r) { return c.put(u, r); });
+      }));
+    }).then(function () { return self.skipWaiting(); })
   );
 });
 
