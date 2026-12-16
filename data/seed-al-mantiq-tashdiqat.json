@@ -1,0 +1,1027 @@
+{
+  "kitabName": "Al-Mantiq",
+  "darsList": [
+    {
+      "bab": "Al-Muqaddimah",
+      "judul": "Al-Mabadi' al-'Asyrah Ilmu Mantiq",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Definisi ilmu mantiq bil-hadd menurut muqarrar adalah...",
+          "options": [
+            "آلة قانونية تعصم مراعاتها الذهن عن الخطأ في الفكر",
+            "علم يبحث عن المعلومات التصورية والتصديقية التي توصل إلى المجهول التصوري والتصديقي",
+            "علم يبحث عن أحوال الكلمة إعرابا وبناء",
+            "فن مخاطبة الجماهير بطريقة إلقائية"
+          ],
+          "answer": "1",
+          "explanation": "Bil-hadd: ilmu yang membahas al-ma'lumat at-tashawwuriyah wa at-tashdiqiyah yang mengantarkan kepada yang majhul. Pilihan pertama adalah definisi bir-rasm. (hal. 2)"
+        },
+        {
+          "type": "pg",
+          "question": "Definisi ilmu mantiq bir-rasm adalah...",
+          "options": [
+            "حصول صورة الشيء في العقل مع الحكم عليه بإثبات أو نفي",
+            "تقدير شيء بشيء",
+            "آلة قانونية تعصم مراعاتها الذهن عن الخطأ في الفكر",
+            "قول يحتمل الصدق والكذب لذاته"
+          ],
+          "answer": "2",
+          "explanation": "Bir-rasm mantiq adalah alat qanuniyah yang bila dijaga memelihara dzihn dari kesalahan dalam berpikir. (hal. 2)"
+        },
+        {
+          "type": "pg",
+          "question": "Maudhu' ilmu mantiq adalah...",
+          "options": [
+            "Al-ma'lumat at-tashawwuriyah wa at-tashdiqiyah dari sisi mengantarkannya kepada al-majhul",
+            "Alfazh dari sisi dalalah-nya saja",
+            "Hukum syar'i yang diambil dari dalil terperinci",
+            "Gerak dan diamnya benda"
+          ],
+          "answer": "0",
+          "explanation": "Maudhu'-nya: al-ma'lumat at-tashawwuriyah wa at-tashdiqiyah min haitsu innaha tushil ila al-majhul at-tashawwuri wa at-tashdiqi. (hal. 2)"
+        },
+        {
+          "type": "pg",
+          "question": "حصول صورة الشيء في العقل مع الحكم عليه بإثبات أو نفي adalah definisi...",
+          "options": [
+            "At-tashawwur",
+            "At-tashdiq",
+            "Al-'ilm menurut mutakallimin",
+            "Al-jahl al-murakkab"
+          ],
+          "answer": "1",
+          "explanation": "Dengan hukm itsbat atau nafy namanya tashdiq; tanpa hukm namanya tashawwur. Contoh tashdiq nazhari: al-'alam hadits. (hal. 2)"
+        },
+        {
+          "type": "pg",
+          "question": "العالم حادث termasuk tashdiq nazhari karena...",
+          "options": [
+            "Tidak butuh dalil, ta'ammul, dan nazhar",
+            "Butuh dalil, nazhar, ta'ammul, dan fikr",
+            "Hanya berupa gambaran tanpa hukm",
+            "Selalu salah menurut akal"
+          ],
+          "answer": "1",
+          "explanation": "Nazhari adalah yang membutuhkan dalil dan nazhar; dharuri tidak membutuhkannya, misalnya an-nar harrah. (hal. 2-3)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Al-mabadi' al-'asyrah ilmu mantiq (sebutkan sepuluhnya)",
+          "answer": "1) Ta'rif (bil-hadd dan bir-rasm), 2) maudhu', 3) faidah, 4) nisbah kepada ilmu lain (at-tabayun), 5) fadhl, 6) wadhi' (Aristoteles), 7) nama-nama (antara lain 'ilm al-mizan, mi'yar al-'ulum, 'ilm al-istidlal wa al-istinbath), 8) istimdad, 9) hukum mempelajarinya, 10) masail (antara lain mabahits ad-dalalah wa al-alfazh, al-kulli wa al-juz'i, at-ta'rif wa al-qadhaya, al-istidlal).",
+          "explanation": "Sepuluh mabadi' ini dibahas hal. 2-4; sebagian diambil dari kitab al-Muhimmat min al-Mantiq karya Dr. Awwad Mahmud Awwad. (hal. 2-4)"
+        },
+        {
+          "type": "pg",
+          "question": "At-tashawwur mengantarkan kepada..., sedangkan at-tashdiq mengantarkan kepada...",
+          "options": [
+            "Al-qiyas; al-qadhiyah",
+            "Al-qaul asy-syarih/at-ta'rif; ad-dalil/al-hujjah/al-burhan/al-qiyas",
+            "Al-hadd; ar-rasm saja",
+            "Al-istidlal al-mubasyir; al-istidlal ghair al-mubasyir"
+          ],
+          "answer": "1",
+          "explanation": "Tashawwur jalannya al-qaul asy-syarih atau ta'rif; tashdiq jalannya dalil, hujjah, burhan, atau qiyas. (hal. 3)"
+        },
+        {
+          "type": "pg",
+          "question": "Wadhi' ilmu mantiq menurut muqarrar adalah...",
+          "options": [
+            "Al-Ghazali, dengan kitab al-Mustashfa",
+            "Aristoteles, orang pertama yang menulis kitab khusus mantiq bernama al-Organon (alat al-ma'rifah)",
+            "Al-Akhdhari, penulis as-Sullam al-Munawraq",
+            "Ibn ash-Shalah, yang mengharamkan mantiq"
+          ],
+          "answer": "1",
+          "explanation": "Kitab menyebut Aristoteles sebagai wadhi' dan kitabnya al-Organon, artinya alat pengetahuan. (hal. 3)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Faidah ilmu mantiq menurut muqarrar",
+          "answer": "'Ishmah adz-dzihn 'an al-khatha' fil-fikr: membuat manusia berpikir benar dan logis, mengenal dalil yang shahih dari yang fasid, membedakan al-haqq dari al-bathil, dan membantu menolak syubhat dan abathil yang dipegang al-mubthilun wa al-mujadilun.",
+          "explanation": "Fadhl-nya: termasuk ilmu yang paling mulia karena manfaatnya umum, masuk ke semua ilmu sebagai qanun al-fikr. (hal. 3)"
+        },
+        {
+          "type": "pg",
+          "question": "Hukum mempelajari mantiq: pendapat al-Ghazali adalah...",
+          "options": [
+            "Haram, karena muqaddimah filsafat",
+            "Wajib; man la 'ilm lahu bil-mantiq fala yutsaq bi'ilmihi",
+            "Jaiz hanya untuk yang kamil al-qarihah",
+            "Makruh mutlak"
+          ],
+          "answer": "1",
+          "explanation": "An-Nawawi dan Ibn ash-Shalah mengharamkan (mantiq yang bercampur filsafat yang meragukan akidah); al-Ghazali mewajibkan; al-mu'tadilun membolehkan dan memandang bermanfaat bagi yang cerdas akalnya dan tsabit imannya. (hal. 3-4)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi: يستمد علم المنطق من القوانين العقلية المركوزة في العقل بـ...",
+          "answer": "الفطرة (al-fithrah)",
+          "explanation": "Istimdad mantiq dari al-qawanin al-'aqliyah yang tertanam dalam akal secara fithrah. (hal. 3)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi: نسبة المنطق إلى غيره من العلوم هي...",
+          "answer": "التباين (at-tabayun)",
+          "explanation": "Mantiq mubayin dan mughayir bagi ilmu lain karena maudhu' khusus dan qadhaya yang membedakannya. (hal. 3)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhaya",
+      "judul": "Definisi Qadhiyah dan Qadhiyah Hamliyah",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Apa definisi al-qadhiyah menurut muqarrar?",
+          "options": [
+            "Qaulun yahtamil ash-shidq wa al-kadzib li-dzatihi",
+            "Qaulun la yahtamil ash-shidq wa al-kadzib li-dzatihi",
+            "Lafazh yang menunjukkan makna tunggal",
+            "Kalimat perintah yang menuntut sesuatu"
+          ],
+          "answer": "0",
+          "explanation": "Al-qadhiyah: قول يحتمل الصدق والكذب لذاته (hal. 5)."
+        },
+        {
+          "type": "pg",
+          "question": "Manakah yang termasuk qadhiyah hamliyah?",
+          "options": [
+            "إن جاء زيد أكرمته",
+            "زيد كريم",
+            "إما أن يكون العدد زوجا أو فردا",
+            "لو كانت الشمس طالعة فالنهار موجود"
+          ],
+          "answer": "1",
+          "explanation": "Hamliyah dihukumi thubut sesuatu bagi sesuatu atau nafy-nya tanpa syarat (hal. 7-8). Tiga lainnya syarthiyah: ada rabth antara dua tharaf dengan adat syarth atau 'inad (hal. 18)."
+        },
+        {
+          "type": "pg",
+          "question": "Kenapa اِسْقِنِي مَاءً (beri aku air) bukan qadhiyah, padahal menyiratkan pembicaranya haus?",
+          "options": [
+            "Karena tidak ada maudhu' di dalamnya",
+            "Karena kemungkinan benar-salahnya hanya pada lazimnya, bukan pada dzat kalimat itu",
+            "Karena kalimatnya terlalu pendek",
+            "Karena air adalah benda yang nyata"
+          ],
+          "answer": "1",
+          "explanation": "Kata li-dzatihi mengeluarkan kalimat yang benar-salahnya hanya lewat lazimnya. اسقني ماء insya'i thalabi; yang qadhiyah adalah lazimnya: أنا عطشان (hal. 6-7)."
+        },
+        {
+          "type": "pg",
+          "question": "Al-qadhiyah al-hamliyah adalah qadhiyah yang...",
+          "options": [
+            "Dihukumi adanya hubungan syarat antara dua kalimat",
+            "Dihukumi tetapnya sesuatu bagi sesuatu atau tertolaknya sesuatu dari sesuatu, tanpa syarat",
+            "Selalu diawali kata إن atau إذا",
+            "Hanya terdiri dari satu kata"
+          ],
+          "answer": "1",
+          "explanation": "Hamliyah: حكم فيها بثبوت شيء لشيء أو نفي شيء عن شيء من غير اشتراك (hal. 7)."
+        },
+        {
+          "type": "flashcard",
+          "question": "Bedanya al-qadhiyah al-hamliyah dan asy-syarthiyah",
+          "answer": "Hamliyah: dihukumi bi-tsubut syai' li-syai' au nafy syai' 'an syai' min ghair isytirak/syarth, misalnya Zaid karim. Syarthiyah: dihukumi bir-rabth baina tharafaiha 'ala jihat al-ittishal au al-'inad itsbatan au nafyan, dan kedua tharafnya murakkab bil-fi'l (dua qadhiyah hamliyah dihubungkan adat ittishal إن/إذا/لو atau adat 'inad إما/أو).",
+          "explanation": "Jangkarnya: thubut/nafy tanpa syarat lawan rabth antara dua tharaf. (hal. 7 dan 18)"
+        },
+        {
+          "type": "pg",
+          "question": "اللهُ أَحَدٌ pasti benar. Kenapa tetap disebut qadhiyah?",
+          "options": [
+            "Karena semua kalimat Arab adalah qadhiyah",
+            "Karena diucapkan dengan suara keras",
+            "Karena kemungkinan benar-salah dinilai dari dzat kalimatnya, lepas dari siapa pengucapnya",
+            "Karena kata أحد adalah ism"
+          ],
+          "answer": "2",
+          "explanation": "Li-dzatihi memasukkan ucapan yang dipastikan benar karena pengucapnya atau karena badihi (hal. 7)."
+        },
+        {
+          "type": "pg",
+          "question": "عمر كان عادلا: kata كان di sini berkedudukan sebagai...",
+          "options": [
+            "Maudhu'",
+            "Mahmul",
+            "Rabithah fi'liyah yang menghubungkan mahmul dengan maudhu'",
+            "Sur al-ijab al-kulli"
+          ],
+          "answer": "2",
+          "explanation": "An-nisbah al-hukmiyah menghubungkan mahmul-maudhu'; lafazh penunjuknya rabithah, bisa ismiyah (هو) atau fi'liyah (كان). (hal. 8)"
+        },
+        {
+          "type": "pg",
+          "question": "Manakah yang termasuk murakkab tam insya'i thalabi?",
+          "options": [
+            "الشمس طالعة",
+            "زيد عالم",
+            "الجو بارد",
+            "ليت الشباب يعود"
+          ],
+          "answer": "3",
+          "explanation": "At-tamanni dengan ليت adalah insya'i thalabi, tidak mengandung benar-salah li-dzatihi (hal. 5)."
+        },
+        {
+          "type": "pg",
+          "question": "زيدٌ هو مجتهدٌ disebut qadhiyah tsulatsiyah karena...",
+          "options": [
+            "Terdiri dari tiga kalimat",
+            "Rabithah-nya (هو) disebutkan",
+            "Maudhu'-nya tiga orang",
+            "Mahmul-nya berupa fi'il"
+          ],
+          "answer": "1",
+          "explanation": "Bila rabithah disebutkan disebut tsulatsiyah, bila tidak disebut tsuna'iyah (hal. 8)."
+        },
+        {
+          "type": "flashcard",
+          "question": "Maudhu' dan mahmul dalam qadhiyah hamliyah",
+          "answer": "Maudhu': mahkum 'alaih, rutbah-nya at-taqdim, wajib berupa ism, dinamai maudhu' karena diletakkan untuk di-haml-kan yang lain atasnya. Mahmul: mahkum bih, rutbah-nya at-ta'khir, bisa ism atau kalimah (fi'l). Unsur lainnya an-nisbah al-hukmiyah/rabithah dan al-hukm (idrak anna an-nisbah waqi'ah au laisat waqi'ah).",
+          "explanation": "Hamliyah tersusun dari empat hal: maudhu', mahmul, nisbah hukmiyah, hukm. (hal. 8)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi definisi: القضية قول يحتمل ... والكذب لذاته",
+          "answer": "الصدق (ash-shidq)",
+          "explanation": "Qaul yahtamil ash-shidq wa al-kadzib li-dzatihi. (hal. 5)"
+        },
+        {
+          "type": "isian",
+          "question": "زيد مجتهد tanpa rabithah yang disebutkan disebut qadhiyah...",
+          "answer": "ثنائية (tsuna'iyah)",
+          "explanation": "Bila rabithah disebutkan tsulatsiyah, bila tidak disebutkan tsuna'iyah. (hal. 8)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhaya",
+      "judul": "Pembagian Hamliyah: Maudhu', Sur, Ma'dulah, Haqiqiyah",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "عليٌّ مجتهدٌ termasuk qadhiyah apa menurut maudhu'-nya?",
+          "options": [
+            "Kulliyah mujabah",
+            "Muhmalah mujabah",
+            "Syakhshiyah mujabah",
+            "Thabi'iyah mujabah"
+          ],
+          "answer": "2",
+          "explanation": "Maudhu'-nya juz'i haqiqi, yaitu orang tertentu, maka syakhshiyah (hal. 10)."
+        },
+        {
+          "type": "pg",
+          "question": "الإنسانُ نوعٌ termasuk qadhiyah thabi'iyah karena hukumnya...",
+          "options": [
+            "Pada semua individu manusia",
+            "Pada sebagian individu manusia",
+            "Pada satu orang tertentu",
+            "Pada hakikat atau thabi'at al-maudhu', bukan individunya"
+          ],
+          "answer": "3",
+          "explanation": "Thabi'iyah: dihukumi atas thabi'at al-maudhu' tanpa melihat individunya (hal. 10)."
+        },
+        {
+          "type": "pg",
+          "question": "الإنسانُ كاتبٌ adalah qadhiyah muhmalah. Menurut manathiqah, muhmalah berada dalam kekuatan...",
+          "options": [
+            "Al-kulliyah",
+            "Al-juz'iyah",
+            "Asy-syakhshiyah",
+            "Ath-thabi'iyah"
+          ],
+          "answer": "1",
+          "explanation": "Al-muhmalah fi quwwat al-juz'iyah, karena hukum atas sebagian individu adalah yang pasti (hal. 11)."
+        },
+        {
+          "type": "pg",
+          "question": "كلُّ الطلابِ ناجحونَ termasuk...",
+          "options": [
+            "Kulliyah mujabah (ك م)",
+            "Kulliyah salibah (ك س)",
+            "Juz'iyah mujabah (ج م)",
+            "Juz'iyah salibah (ج س)"
+          ],
+          "answer": "0",
+          "explanation": "Sur كل dan hukum tetap bagi semua individu: kulliyah mujabah (hal. 11)."
+        },
+        {
+          "type": "flashcard",
+          "question": "ليس كل lawan كل ... ليس (lingkup salb)",
+          "answer": "كل الطلاب ليسوا حاضرين: sur as-salb al-kulli, mahmul ditolak dari SEMUA individu (semua tidak hadir). ليس كل الطلاب حاضرين: sur as-salb al-juz'i, mahmul ditolak dari SEBAGIAN individu (tidak semua hadir, sebagian mungkin hadir). Muqarrar memperingatkan khusus: wajib membedakan keduanya.",
+          "explanation": "Posisi ليس menentukan lingkup: setelah كل berarti salb kulli, sebelum كل berarti salb juz'i. (hal. 12-13)"
+        },
+        {
+          "type": "pg",
+          "question": "ليس كلُّ الطلابِ مجتهدينَ, sur-nya adalah sur...",
+          "options": [
+            "Al-ijab al-kulli",
+            "As-salb al-kulli",
+            "Al-ijab al-juz'i",
+            "As-salb al-juz'i"
+          ],
+          "answer": "3",
+          "explanation": "ليس كل adalah sur as-salb al-juz'i, hukumnya juz'iyah salibah (hal. 13)."
+        },
+        {
+          "type": "pg",
+          "question": "Apa beda كلُّ الطلابِ ليسوا حاضرينَ dengan ليس كلُّ الطلابِ حاضرينَ?",
+          "options": [
+            "Yang pertama salb kulli, yang kedua salb juz'i",
+            "Yang pertama salb juz'i, yang kedua salb kulli",
+            "Keduanya sama persis",
+            "Yang pertama mujabah, yang kedua salibah"
+          ],
+          "answer": "0",
+          "explanation": "كل ... ليس sur as-salb al-kulli, sedangkan ليس كل sur as-salb al-juz'i (hal. 13)."
+        },
+        {
+          "type": "pg",
+          "question": "كل الطلاب ناجحون هذا العام, bila hukumnya dibatasi pada individu yang ada bil-fi'l di luar saat hukm, termasuk qadhiyah...",
+          "options": [
+            "Dzihniyah",
+            "Kharijiyah",
+            "Thabi'iyah",
+            "Muhmalah"
+          ],
+          "answer": "1",
+          "explanation": "Kharijiyah: dihukumi atas afrad al-maudhu' yang maujudah bil-fi'l fil-kharij hal al-hukm, tidak mencakup yang muqaddar al-wujud. (hal. 17)"
+        },
+        {
+          "type": "pg",
+          "question": "الجوُّ غيرُ باردٍ termasuk qadhiyah...",
+          "options": [
+            "Muhasshalah salibah",
+            "Ma'dulah al-mahmul mujabah",
+            "Ma'dulah al-maudhu' mujabah",
+            "Syarthiyah munfashilah"
+          ],
+          "answer": "1",
+          "explanation": "Adat salb غير menjadi bagian mahmul dan hukumnya menetapkan غير البرودة bagi al-jaww (hal. 14 dan 16)."
+        },
+        {
+          "type": "flashcard",
+          "question": "Ma'dulah al-mahmul mujabah lawan muhasshalah salibah",
+          "answer": "الجو غير بارد: ma'dulah al-mahmul mujabah, adat salb غير menjadi bagian mahmul, hukumnya itsbat 'adam al-mahmul (menetapkan bukan-dingin) dan maudhu'-nya disyaratkan maujud. الجو ليس باردا: muhasshalah salibah, hukumnya salb al-mahmul 'an al-maudhu' (menolak dingin), maudhu' tidak disyaratkan maujud. Manathiqah berpegang: ليس untuk salb, لا/غير untuk 'udul.",
+          "explanation": "Keduanya mirip karena adat salb sebelum mahmul; bedanya di lafazh dan makna. As-salibah a'amm min al-mujabah. (hal. 15-16)"
+        },
+        {
+          "type": "pg",
+          "question": "اللَّاحَيُّ جمادٌ termasuk qadhiyah...",
+          "options": [
+            "Ma'dulah al-mahmul salibah",
+            "Muhasshalah salibah",
+            "Ma'dulah al-maudhu' mujabah",
+            "Thabi'iyah salibah"
+          ],
+          "answer": "2",
+          "explanation": "Adat salb لا menjadi bagian maudhu' (اللاحي) dan al-jamad ditetapkan baginya (hal. 14)."
+        },
+        {
+          "type": "pg",
+          "question": "كلُّ عنقاءَ طائرٌ adalah qadhiyah haqiqiyah karena individu maudhu'-nya...",
+          "options": [
+            "Wajib ada di luar saat ini juga",
+            "Mustahil ada di luar",
+            "Muqaddarat al-wujud, mungkin ada walau sekarang tidak ada",
+            "Hanya ada dalam pikiran dan mustahil di luar"
+          ],
+          "answer": "2",
+          "explanation": "Haqiqiyah mencakup individu yang ada bil-fi'l dan yang muqaddar al-wujud atau mumkin al-wujud (hal. 16-17)."
+        },
+        {
+          "type": "pg",
+          "question": "شريكُ الباري معدومٌ adalah qadhiyah dzihniyah karena individu maudhu'-nya...",
+          "options": [
+            "Ada di luar secara nyata",
+            "Hanya ada di dzihn dan mustahil ada di luar",
+            "Mungkin ada di masa depan",
+            "Sebagian ada dan sebagian tidak"
+          ],
+          "answer": "1",
+          "explanation": "Dzihniyah: individu maudhu' hanya di dzihn, mustahil di luar, dan tidak dianggap manathiqah (hal. 17)."
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi: ليس كل الطلاب حاضرين, sur-nya adalah sur as-salb al-...",
+          "answer": "جزئي (juz'i)",
+          "explanation": "ليس كل termasuk lafazh sur as-salb al-juz'i bersama بعض ... ليس dan ما كل. (hal. 13)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qadhaya",
+      "judul": "Qadhiyah Syarthiyah Muttashilah dan Munfashilah",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "لو كانت الشمسُ طالعةً فالنهارُ موجودٌ termasuk syarthiyah muttashilah...",
+          "options": [
+            "Ittifaqiyah salibah",
+            "Luzumiyah mujabah",
+            "Munfashilah haqiqiyah",
+            "Hamliyah kulliyah"
+          ],
+          "answer": "1",
+          "explanation": "Ada hubungan yang mengharuskan: terbitnya matahari adalah 'illah bagi adanya siang (hal. 20)."
+        },
+        {
+          "type": "pg",
+          "question": "إذا كان حسين طالبا فمحمود أستاذ جامعي, sebagai syarthiyah muttashilah jenisnya...",
+          "options": [
+            "Luzumiyah, karena muqaddam 'illah bagi tali",
+            "Ittifaqiyah, karena tidak ada 'alaqah yang mengharuskan, hanya ittifaq wa mushadafah",
+            "Ma'dulah al-mahmul",
+            "Munfashilah haqiqiyah"
+          ],
+          "answer": "1",
+          "explanation": "Ittifaqiyah: ittishal bukan karena 'alaqah yang mengharuskan, hanya kebetulan. Contoh ini contoh kitab sendiri. (hal. 20)"
+        },
+        {
+          "type": "pg",
+          "question": "إذا كان القطارُ سريعًا فالوردُ جميلٌ, bila dinilai sebagai syarthiyah muttashilah, jenisnya...",
+          "options": [
+            "Luzumiyah",
+            "Haqiqiyah",
+            "Ittifaqiyah",
+            "Ma'dulah"
+          ],
+          "answer": "2",
+          "explanation": "Tidak ada hubungan yang mengharuskan antara dua pihaknya, hanya kebetulan (hal. 20-21)."
+        },
+        {
+          "type": "flashcard",
+          "question": "Luzumiyah lawan ittifaqiyah (muttashilah)",
+          "answer": "Luzumiyah: dihukumi ittishal atau tidaknya karena 'alaqah yang mengharuskan, misalnya muqaddam 'illah tali, ma'lul tali, keduanya ma'lul 'illah ketiga, atau mutadhayifain. Ittifaqiyah: ittishal bukan karena 'alaqah, hanya ittifaq wa mushadafah. Uji-nya: tanya apakah ada hubungan yang mengharuskan tali mengikuti muqaddam.",
+          "explanation": "Luzumiyah shadiqah bila tali shadiq dan 'alaqah ada; ittifaqiyah shadiqah bila hukm terwujud di kenyataan tanpa 'alaqah. (hal. 20-21)"
+        },
+        {
+          "type": "pg",
+          "question": "إذا كان محمود ابنا لمحمد فمحمد أبوه adalah luzumiyah karena 'alaqah-nya...",
+          "options": [
+            "Muqaddam 'illah tali",
+            "At-tadhayuf: dua hal wujudiyah yang tidak terbayang satu tanpa yang lain, seperti al-ubuwwah wa al-bunuwwah",
+            "Keduanya ma'lul 'illah ketiga",
+            "Tidak ada 'alaqah, hanya kebetulan"
+          ],
+          "answer": "1",
+          "explanation": "At-tadhayuf adalah 'alaqah keempat luzumiyah setelah 'illah, ma'lul, dan ma'lulain li-'illah tsalitsah. (hal. 20)"
+        },
+        {
+          "type": "pg",
+          "question": "العددُ إمّا زوجٌ أو فردٌ adalah munfashilah haqiqiyah, mani'at al-jam' wa al-khulu, artinya kedua pihaknya...",
+          "options": [
+            "Bisa berkumpul dan bisa sama-sama tidak ada",
+            "Tidak bisa berkumpul, tapi bisa sama-sama tidak ada",
+            "Bisa berkumpul, tapi tidak bisa sama-sama tidak ada",
+            "Tidak bisa berkumpul dan tidak bisa sama-sama tidak ada"
+          ],
+          "answer": "3",
+          "explanation": "Haqiqiyah mujabah: la yajtami'an wa la yartafi'an, la yashduqan wa la yakdziban (hal. 22)."
+        },
+        {
+          "type": "pg",
+          "question": "إما أن يكون الثوب غير أبيض أو غير أسود adalah mani'at al-khulu mujabah karena kedua tharafnya...",
+          "options": [
+            "La yajtami'an wa la yartafi'an",
+            "La yartafi'an wa qad yajtami'an (tidak sama-sama hilang, tapi bisa berkumpul, misalnya kain merah)",
+            "Yajtami'an wa yartafi'an",
+            "La yashduqan wa la yakdziban"
+          ],
+          "answer": "1",
+          "explanation": "Mani'at al-khulu mujabah: 'inad fil-kadzib saja, tersusun dari asy-syai' wa al-a'amm min naqidhihi. (hal. 23)"
+        },
+        {
+          "type": "pg",
+          "question": "إمّا أن يكون الثوبُ أبيضَ أو أسودَ adalah mani'at al-jam' mujabah karena kedua pihaknya...",
+          "options": [
+            "La yajtami'an wa qad yartafi'an",
+            "La yartafi'an wa qad yajtami'an",
+            "Yajtami'an wa yartafi'an",
+            "La yajtami'an wa la yartafi'an"
+          ],
+          "answer": "0",
+          "explanation": "Putih dan hitam tidak berkumpul pada satu kain, tapi keduanya bisa hilang bila kainnya merah (hal. 22)."
+        },
+        {
+          "type": "flashcard",
+          "question": "Haqiqiyah, mani'at al-jam', mani'at al-khulu (munfashilah mujabah)",
+          "answer": "Haqiqiyah (mani'at al-jam' wa al-khulu): la yajtami'an wa la yartafi'an, dari asy-syai' wa naqidhihi atau al-musawi li-naqidhihi. Mani'at al-jam': la yajtami'an wa qad yartafi'an, dari asy-syai' wa al-akhass min naqidhihi (tadhadd). Mani'at al-khulu: la yartafi'an wa qad yajtami'an, dari asy-syai' wa al-a'amm min naqidhihi.",
+          "explanation": "Ringkasan enam hukum jam'/khulu mujabah dan salibah ada di hal. 23. (hal. 22-23)"
+        },
+        {
+          "type": "pg",
+          "question": "Sur al-kulliyah al-mujabah untuk syarthiyah muttashilah antara lain...",
+          "options": [
+            "إذا، إن، لو",
+            "كلما، مهما، متى، حيثما، أيان",
+            "قد يكون",
+            "ليس البتة"
+          ],
+          "answer": "1",
+          "explanation": "كلما/مهما/متى/حيثما/أيان kulliyah mujabah; إذا/إن/لو muhmalah mujabah; قد يكون juz'iyah mujabah; ليس البتة kulliyah salibah. (hal. 24)"
+        },
+        {
+          "type": "isian",
+          "question": "إذا كان النهار موجودا فالشمس طالعة: muqaddam adalah ma'lul, tali adalah...",
+          "answer": "علة / سبب ('illah/sabab)",
+          "explanation": "Terbitnya matahari 'illah adanya siang; dibalik, muqaddam ma'lul dan tali 'illah-nya. (hal. 20)"
+        },
+        {
+          "type": "isian",
+          "question": "إما أن يكون العدد زوجا أو غير زوج adalah munfashilah...",
+          "answer": "عنادية ('inadiyah)",
+          "explanation": "'Inad-nya li-dzat ath-tharafain karena tanaqudh (asy-syai' wa naqidhihi), bukan sekadar ittifaq. (hal. 24)"
+        }
+      ]
+    },
+    {
+      "bab": "At-Tanaqudh",
+      "judul": "Tanaqudh: Definisi, Syarat Wahdat, dan Naqidh",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Definisi at-tanaqudh menurut muqarrar adalah...",
+          "options": [
+            "Ikhtilaf dua qadhiyah bil-ijab wa as-salb sehingga lazim dari ikhtilaf itu li-dzatihi shidq salah satu dan kadzib yang lain",
+            "Tabdil tharafai al-qadhiyah ma'a baqa' ash-shidq wa al-kaif",
+            "Rabth antara dua tharaf 'ala jihat al-'inad",
+            "Ikhtilaf dua mufrad seperti hadid dan ward"
+          ],
+          "answer": "0",
+          "explanation": "Tanaqudh: la yashduqan ma'an wa la yakdziban ma'an; shidq al-ula yastazlim kadzib ats-tsaniyah dan sebaliknya. (hal. 25)"
+        },
+        {
+          "type": "pg",
+          "question": "زيد إنسان dan زيد ليس ناطقا bukan tanaqudh karena...",
+          "options": [
+            "Maudhu'-nya berbeda",
+            "Shidq/kadzib-nya bukan li-dzat al-ikhtilaf, melainkan bi-wasithah amr akhar (nafy al-lazim al-musawi)",
+            "Keduanya mujabah",
+            "Keduanya syakhshiyah"
+          ],
+          "answer": "1",
+          "explanation": "Kata li-dzatihi mengeluarkan yang lewat wasithah, misalnya nafy al-lazim al-musawi, dan khushush maddah. (hal. 25-26)"
+        },
+        {
+          "type": "pg",
+          "question": "محمد في الجامعة نهارا dan محمد ليس في الجامعة ليلا tidak bertanaqudh karena tidak ada...",
+          "options": [
+            "Ittihad al-maudhu'",
+            "Ittihad az-zaman",
+            "Ittihad al-mahmul",
+            "Ikhtilaf al-kaif"
+          ],
+          "answer": "1",
+          "explanation": "Syarat wahdat antara lain ittihad az-zaman; nهارا lawan ليلا membatalkannya. (hal. 26)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Delapan syarat wahdat tanaqudh dan ringkasannya",
+          "answer": "Al-mutaqaddimun mensyaratkan delapan: ittihad al-maudhu', al-mahmul, az-zaman, al-makan, asy-syarth, al-idhafah, al-kull au al-juz', al-quwwah au al-fi'l. Al-muta'akhkhirun mengembalikannya ke dua: ittihad al-maudhu' (di bawahnya syarth dan kull/juz') dan ittihad al-mahmul (di bawahnya zaman, makan, idhafah, quwwah/fi'l). Al-Farabi mengembalikannya ke satu: an-nisbah al-hukmiyah.",
+          "explanation": "Tanpa wahdat, dua qadhiyah bisa sama-sama shadiq atau kadzib. (hal. 26-27)"
+        },
+        {
+          "type": "pg",
+          "question": "Naqidh كل الطلاب حاضرون (ك م) adalah...",
+          "options": [
+            "كل الطلاب ليسوا حاضرين",
+            "بعض الطلاب ليس بحاضر (ج س)",
+            "بعض الطلاب حاضر",
+            "لا واحد من الطلاب بحاضر"
+          ],
+          "answer": "1",
+          "explanation": "Mahshurah berbeda fil-kam wa al-kaif ma'an: KM naqidh-nya JS. (hal. 27-28)"
+        },
+        {
+          "type": "pg",
+          "question": "Naqidh لا واحد من الطلاب بنائم (ك س) adalah...",
+          "options": [
+            "بعض الطلاب نائم (ج م)",
+            "كل الطلاب نائمون",
+            "بعض الطلاب ليس بنائم",
+            "الطلاب نائمون"
+          ],
+          "answer": "0",
+          "explanation": "KS naqidh-nya JM; pasangan diagonal murabba' Aristoteles. (hal. 27-28)"
+        },
+        {
+          "type": "pg",
+          "question": "Naqidh محمد عالم (syakhshiyah mujabah) adalah...",
+          "options": [
+            "بعض الناس ليس بعالم",
+            "محمد ليس بعالم",
+            "كل الناس ليسوا علماء",
+            "محمد مجتهد"
+          ],
+          "answer": "1",
+          "explanation": "Syakhshiyah berbeda fil-kaif faqat, tidak perlu ikhtilaf kam. (hal. 28)"
+        },
+        {
+          "type": "pg",
+          "question": "Naqidh الطالب حاضرون (muhmalah mujabah) adalah...",
+          "options": [
+            "بعض الطالب ليس بحاضر",
+            "كل الطالب ليس بحاضر (ك س)",
+            "الطالب ليسوا حاضرين",
+            "بعض الطالب حاضر"
+          ],
+          "answer": "1",
+          "explanation": "Muhmalah mujabah naqidh-nya kulliyah salibah; muhmalah salibah naqidh-nya kulliyah mujabah. (hal. 28)"
+        },
+        {
+          "type": "pg",
+          "question": "Kenapa manathiqah mensyaratkan ikhtilaf fil-kam pada mahshurah? Contoh كل حيوان إنسان dan كل حيوان ليس بإنسان menunjukkan...",
+          "options": [
+            "Keduanya shadiq",
+            "Keduanya kadzib, padahal tanaqudh menuntut satu shadiq satu kadzib",
+            "Keduanya mujabah",
+            "Maudhu'-nya tidak sama"
+          ],
+          "answer": "1",
+          "explanation": "Sama-sama kulli bisa sama-sama kadzib; sama-sama juz'i bisa sama-sama shadiq, misalnya بعض الحيوان إنسان dan بعض الحيوان ليس بإنسان. (hal. 28)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Khulashah naqidh tiap qadhiyah",
+          "answer": "KM x JS, KS x JM, JM x KS, JS x KM; syakhshiyah mujabah x syakhshiyah salibah; muhmalah mujabah x KS, muhmalah salibah x KM. Mahshurah/muhmalah berbeda kam dan kaif, syakhshiyah berbeda kaif saja.",
+          "explanation": "Digambarkan kitab dengan murabba' Aristoteles. (hal. 28)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi naqidh-nya: بعض الطالب حاضر, naqidh-nya كل الطالب ... بحاضر",
+          "answer": "ليس (laisa)",
+          "explanation": "JM naqidh-nya KS: كل الطالب ليس بحاضر. (hal. 28)"
+        },
+        {
+          "type": "isian",
+          "question": "Dua qadhiyah mahshurah bertanaqudh bila berbeda fil-kam wa al-...",
+          "answer": "كيف (kaif)",
+          "explanation": "Ikhtilaf kam dan kaif bersama untuk mahshurah dan muhmalah. (hal. 27)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-'Aks al-Mustawi",
+      "judul": "'Aks Mustawi: Syarat dan Ahkamnya",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Definisi al-'aks al-mustawi adalah...",
+          "options": [
+            "Ikhtilaf dua qadhiyah bil-ijab wa as-salb li-dzatihi",
+            "Tabdil tharafai al-qadhiyah dzat at-tartib ath-thabi'i ma'a baqa' ash-shidq wa al-kaif",
+            "Qaul mu'allaf min qadhaya lazima 'anha qaul akhar",
+            "Rabth tharafain 'ala jihat al-ittishal"
+          ],
+          "answer": "1",
+          "explanation": "Bagian pertama dijadikan kedua dan sebaliknya, dengan baqa' ash-shidq wa al-kaif. Syair as-Sullam: al-'aks qalb juz'ai al-qadhiyah ma'a baqa' ash-shidq wa al-kaifiyah. (hal. 29-30)"
+        },
+        {
+          "type": "pg",
+          "question": "'Aks كل إنسان حيوان adalah...",
+          "options": [
+            "كل حيوان إنسان",
+            "بعض الحيوان إنسان",
+            "بعض الإنسان ليس حيوانا",
+            "لا شيء من الحيوان بإنسان"
+          ],
+          "answer": "1",
+          "explanation": "KM ber-'aks ke JM, bukan KM, karena syarat istighraq: hadd tidak boleh mustaghriq di 'aks kecuali mustaghriq di ashl. (hal. 29-30)"
+        },
+        {
+          "type": "pg",
+          "question": "'Aks لا واحد من الإنسان بحجر (ك س) adalah...",
+          "options": [
+            "بعض الحجر ليس إنسانا",
+            "لا واحد من الحجر بإنسان (ك س)",
+            "كل حجر إنسان",
+            "بعض الإنسان حجر"
+          ],
+          "answer": "1",
+          "explanation": "KS ber-'aks ke KS karena tiga syarat 'aks terpenuhi. (hal. 31)"
+        },
+        {
+          "type": "pg",
+          "question": "بعض الحيوان ليس إنسانا (ج س) tidak punya 'aks karena bila di-'aks ke dirinya...",
+          "options": [
+            "Kaif-nya berubah",
+            "Melanggar baqa' ash-shidq dan istighraq: بعض الإنسان ليس حيوانا kadzib tatan",
+            "Mahmul-nya kulli",
+            "Maudhu'-nya juz'i haqiqi"
+          ],
+          "answer": "1",
+          "explanation": "JS dan muhmalah salibah la 'aks lahuma; contoh lain بعض الحديد ليس ذهبا 'aks-nya shadiq tatan, jadi tidak muththarid. (hal. 32)"
+        },
+        {
+          "type": "pg",
+          "question": "Al-'aks al-mustawi hanya berjalan pada...",
+          "options": [
+            "Hamliyah dan syarthiyah muttashilah, bukan munfashilah",
+            "Semua qadhiyah termasuk munfashilah",
+            "Syakhshiyah saja",
+            "Mahshurah saja"
+          ],
+          "answer": "0",
+          "explanation": "Dzat at-tartib ath-thabi'i: hamliyah dan muttashilah; munfashilah tidak. Contoh muttashilah: كلما كانت الشمس طالعة كان النهار موجودا 'aks-nya قد يكون إذا كان النهار موجودا كانت الشمس طالعة. (hal. 29)"
+        },
+        {
+          "type": "pg",
+          "question": "زيد إنسان (syakhshiyah mujabah, mahmul kulli) 'aks-nya...",
+          "options": [
+            "كل إنسان زيد",
+            "بعض الإنسان زيد (ج م)",
+            "زيد ليس إنسانا",
+            "لا واحد من الإنسان بزيد"
+          ],
+          "answer": "1",
+          "explanation": "Syakhshiyah mujabah ber-'aks ke JM bila mahmul kulli; bila mahmul juz'i haqiqi ke syakhshiyah mujabah, misalnya علي هذا 'aks-nya هذا علي. (hal. 31)"
+        },
+        {
+          "type": "pg",
+          "question": "كل حديد معدن 'aks-nya كل معدن حديد batil karena...",
+          "options": [
+            "Kaif berubah dari ijab ke salb",
+            "Hadd معدن mustaghriq di 'aks padahal tidak mustaghriq di ashl sebagai mahmul KM",
+            "Ashl-nya kadzib",
+            "Maudhu'-nya juz'i"
+          ],
+          "answer": "1",
+          "explanation": "Syarat ketiga: 'adam istighraq hadd fil-'aks illa idza kana mustaghriqan fil-ashl. 'Aks yang benar بعض معدن حديد. (hal. 30)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Ahkam al-'aks al-mustawi (ringkasan)",
+          "answer": "KM -> JM, JM -> JM, muhmalah mujabah -> JM, syakhshiyah mujabah -> JM (semua bila mahmul kulli; bila mahmul juz'i haqiqi menjadi syakhshiyah mujabah). KS -> KS, syakhshiyah salibah -> KS (mahmul kulli; bila juz'i haqiqi menjadi syakhshiyah salibah). JS dan muhmalah salibah tidak punya 'aks.",
+          "explanation": "Muhmalah mujabah mengikuti JM karena muhmalah fi quwwat al-juz'iyah; syakhshiyah salibah mengikuti KS karena syakhshiyah fi quwwat al-kulliyah. (hal. 30-32)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Thuruq itsbat al-'aks al-mustawi",
+          "answer": "1) Burhan al-khulf: ambil naqidh al-'aks, gabungkan dengan ashl dalam qiyas syakl awwal; natijah mahalnya (salb asy-syai' 'an nafsihi) menunjukkan naqidh al-'aks kadzib, maka 'aks shadiq. 2) Burhan al-'aks: 'aks-kan naqidh al-'aks; bila menyalahi ashl yang shadiq, terbukti 'aks benar.",
+          "explanation": "Contoh kitab: كل عنب فاكهة 'aks-nya بعض الفاكهة عنب. (hal. 32-33)"
+        },
+        {
+          "type": "pg",
+          "question": "Ashl kadzib tidak mengharuskan 'aks kadzib, misalnya كل حيوان إنسان 'aks-nya بعض إنسان حيوان yang shadiq. Alasannya...",
+          "options": [
+            "Ashl malzum dan 'aks lazim; nafy al-malzum la yu'addi ila nafy al-lazim",
+            "Kaif 'aks selalu berubah",
+            "Istighraq tidak berlaku",
+            "Keduanya tanaqudh"
+          ],
+          "answer": "0",
+          "explanation": "Yang disyaratkan hanya baqa' ash-shidq: shidq al-ashl yastazlim shidq al-'aks. (hal. 29)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi syair as-Sullam: العكس قلب جزأي القضية مع بقاء الصدق و...",
+          "answer": "الكيفية (al-kaifiyah)",
+          "explanation": "Baqa' ash-shidq wa al-kaifiyah adalah dua dari tiga syarat 'aks. (hal. 30)"
+        },
+        {
+          "type": "isian",
+          "question": "بعض الطالب زيد, 'aks-nya: ... طالب",
+          "answer": "زيد (Zaid)",
+          "explanation": "JM yang mahmul-nya juz'i haqiqi ber-'aks ke syakhshiyah mujabah: زيد طالب. (hal. 30)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qiyas",
+      "judul": "Qiyas: Definisi, Pembagian, Syarat, dan Asykal",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Definisi al-qiyas ishthilahan menurut muqarrar adalah...",
+          "options": [
+            "Qaul mu'allaf min qadhaya (qadhiyatain au aktsar) mata sullimat lazima 'anha li-dzatiha qaul akhar",
+            "Taqdir syai' bi-syai'",
+            "Ilhaq far' bi-ashl fi hukm li-amr jami' bainahuma",
+            "Tatabbu' ba'dh al-juz'iyat lil-wushul ila hukm 'amm"
+          ],
+          "answer": "0",
+          "explanation": "Lughah-nya taqdir syai' bi-syai'; ishthilahan definisi di atas. Yang mu'tabar taslim al-khashm bil-muqaddimat, bukan shidq-nya fil-waqi'. (hal. 34)"
+        },
+        {
+          "type": "pg",
+          "question": "العالم متغير، وكل متغير حادث، فالعالم حادث adalah qiyas bashith karena...",
+          "options": [
+            "Natijah-nya disebut bil-fi'l di muqaddimah",
+            "Tersusun dari dua qadhiyah saja",
+            "Kedua muqaddimah-nya syarthiyah",
+            "Hadd awsath-nya tidak diulang"
+          ],
+          "answer": "1",
+          "explanation": "Bashith dari qadhiyatain; murakkab lebih dari dua, misalnya ditambah وكل حادث لا بد له من محدث. (hal. 35)"
+        },
+        {
+          "type": "pg",
+          "question": "كلما كان هذا نباتا كان ناميا، لكنه نبات، إذن هو نام termasuk qiyas...",
+          "options": [
+            "Iqtirani hamli",
+            "Istitsna'i, karena natijah disebut bi-'ainiha bil-fi'l di salah satu muqaddimah",
+            "Iqtirani syarthi",
+            "Qiyas al-musawah"
+          ],
+          "answer": "1",
+          "explanation": "Iqtirani: natijah atau naqidh-nya tidak disebut bil-fi'l; istitsna'i: disebut bi-'ainiha atau bi-naqidhha. (hal. 37)"
+        },
+        {
+          "type": "pg",
+          "question": "كلما كان الإنسان مؤمنا كان متقنا في عمله، وكلما كان متقنا في عمله كان محبوبا adalah iqtirani...",
+          "options": [
+            "Hamli, dari dua hamliyah",
+            "Syarthi, dari dua muqaddimah syarthiyah (atau salah satunya syarthiyah)",
+            "Istitsna'i",
+            "Bashith salib"
+          ],
+          "answer": "1",
+          "explanation": "Iqtirani hamli tersusun dari qadhiyatain hamliyatain; syarthi dari syarthiyatain atau salah satunya syarthiyah. (hal. 37)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Muhtarazat definisi qiyas: yang keluar dari definisi",
+          "answer": "Mu'allaf min qadhaya mengeluarkan tanaqudh dan 'aks mustawi (dari satu qadhiyah). Mata sullimat mengeluarkan yang tidak ditaslim khashm, shadiq atau kadzib fil-waqi'. Lazima 'anha mengeluarkan al-istiqra' an-naqish dan at-tamtsil (hanya yufid azh-zhann). Li-dzatiha mengeluarkan qiyas al-musawah (natijah lewat muqaddimah ajnabiyah). Qaul akhar: natijah tidak boleh salah satu muqaddimah bi-tamamiha, boleh juz' darinya seperti istitsna'i.",
+          "explanation": "Definisi dan muhtarazat-nya hal. 34-36. (hal. 34-36)"
+        },
+        {
+          "type": "pg",
+          "question": "Dalam الحديد معدن، وكل معدن يتمدد بالحرارة, hadd awsath-nya adalah...",
+          "options": [
+            "الحديد",
+            "معدن, diulang di dua muqaddimah, menghubungkan ashghar-akbar, dan dihapus di natijah",
+            "يتمدد بالحرارة",
+            "Natijah itu sendiri"
+          ],
+          "answer": "1",
+          "explanation": "Ashghar الحديد (maudhu' natijah), akbar يتمدد بالحرارة (mahmul natijah), awsath معدن. (hal. 38)"
+        },
+        {
+          "type": "pg",
+          "question": "الفرار من الحرب جبن (khauf)، وكل جبن يصنع من اللبن adalah qiyas fasid karena...",
+          "options": [
+            "Natijah mengikuti al-akhas",
+            "Hadd awsath dipakai dengan dua makna sehingga qiyas menjadi empat hudud",
+            "Kedua muqaddimah salibah",
+            "Kubra-nya juz'iyah"
+          ],
+          "answer": "1",
+          "explanation": "Awsath wajib satu makna di dua muqaddimah; جبن khauf lawan جبن makanan adalah isytirak lafzhi. Contoh lain عين. (hal. 38)"
+        },
+        {
+          "type": "pg",
+          "question": "لا إنتاج من سالبتين dan لا إنتاج من جزئيتين adalah syarat iqtirani dari sisi...",
+          "options": [
+            "At-tarkib",
+            "Al-kaif (dan kam)",
+            "Al-istighraq",
+            "Asy-syakl"
+          ],
+          "answer": "1",
+          "explanation": "Dari sisi kaif/kam: tidak menghasilkan dari dua salibah dan tidak dari dua juz'iyah, karena natijah tidak muththarid ash-shidq. (hal. 39)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Syarat istighraq qiyas iqtirani dan qawa'id al-istighraq",
+          "answer": "Qawa'id: KM mustaghriq maudhu' saja; KS mustaghriq maudhu' dan mahmul; JM tidak mustaghriq keduanya; JS tidak mustaghriq maudhu', mustaghriq mahmul. Syarat: hadd awsath wajib mustaghriq di minimal satu muqaddimah; dan tidak ada hadd mustaghriq di natijah kecuali mustaghriq di muqaddimah asalnya.",
+          "explanation": "Contoh fasid: كل حديد معدن، بعض معدن ذهب karena awsath tidak mustaghriq. (hal. 39-40)"
+        },
+        {
+          "type": "pg",
+          "question": "Hadd awsath mahmul di shughra dan maudhu' di kubra adalah...",
+          "options": [
+            "Syakl tsani",
+            "Syakl awwal, yang terkuat karena badihi al-intaj dan menghasilkan al-mathalib al-arba'ah",
+            "Syakl tsalits",
+            "Syakl rabi', yang terlemah"
+          ],
+          "answer": "1",
+          "explanation": "Tsani awsath mahmul di keduanya, tsalits maudhu' di keduanya, rabi' maudhu' di shughra mahmul di kubra. Tiap syakl 16 dhurub. (hal. 40)"
+        },
+        {
+          "type": "isian",
+          "question": "Al-qiyas lughah artinya taqdir syai' bi-...",
+          "answer": "شيء (syai')",
+          "explanation": "Taqdir syai' bi-syai'. (hal. 34)"
+        },
+        {
+          "type": "isian",
+          "question": "Natijah qiyas mengikuti al-... : dalam kaif salb lebih rendah dari ijab, dalam kam juz'i lebih rendah dari kulli",
+          "answer": "أخس (akhas)",
+          "explanation": "An-natijah tatba' al-akhas: salb akhas min ijab, juz'i akhas min kulli. (hal. 38)"
+        }
+      ]
+    },
+    {
+      "bab": "Al-Qiyas",
+      "judul": "Syakl Awwal dan Syakl Tsani (Tambahan, Bukan Muqarrar Inti)",
+      "timerSec": 20,
+      "cards": [
+        {
+          "type": "pg",
+          "question": "Syarat intaj syakl awwal adalah...",
+          "options": [
+            "Ikhtilaf al-muqaddimatain fil-kaif dan kulliyat al-kubra",
+            "Ijab ash-shughra dan kulliyat al-kubra",
+            "Ijab al-kubra dan juz'iyat ash-shughra",
+            "Kedua muqaddimah mujabah kulliyah"
+          ],
+          "answer": "1",
+          "explanation": "Syair as-Sullam: wa syarthuhu al-ijab fi shughrahu, wa an tara kulliyat kubrahu. (hal. 41)"
+        },
+        {
+          "type": "pg",
+          "question": "Dhurub muntijah syakl awwal ada empat. Manakah pasangan yang muntij?",
+          "options": [
+            "KM + KM = KM, misalnya كل عنب فاكهة، كل فاكهة لذيذ، فكل عنب لذيذ",
+            "JS + KM",
+            "KM + JM",
+            "KS + KS"
+          ],
+          "answer": "0",
+          "explanation": "Empatnya: KM+KM=KM, KM+KS=KS, JM+KM=JM, JM+KS=JS. (hal. 43)"
+        },
+        {
+          "type": "pg",
+          "question": "Shughra salibah pada syakl awwal membuat qiyas fasid karena...",
+          "options": [
+            "Natijah tidak muththarid ash-shidq dan hadd mustaghriq di natijah padahal tidak di muqaddimah asalnya",
+            "Awsath tidak diulang",
+            "Natijah sama dengan muqaddimah",
+            "Kubra menjadi juz'iyah"
+          ],
+          "answer": "0",
+          "explanation": "Contoh kitab: لا شيء من الإنسان بفرس، كل الفرس حيوان menghasilkan لا شيء من الإنسان بحيوان yang kadzib. (hal. 41-42)"
+        },
+        {
+          "type": "pg",
+          "question": "Thariqat al-isqath untuk memilah dhurub muntijah caranya...",
+          "options": [
+            "Menetapkan yang memenuhi dua syarat sekaligus",
+            "Melewatkan syarat pertama pada 16 dhurub lalu menggugurkan yang tidak memenuhinya, lalu syarat kedua dengan cara sama; sisanya muntij",
+            "Meng-'aks kubra",
+            "Mengambil naqidh natijah"
+          ],
+          "answer": "1",
+          "explanation": "Isqath mengambil muntij talmihan dan 'aqim tashrihan; tahshil sebaliknya. (hal. 42)"
+        },
+        {
+          "type": "flashcard",
+          "question": "Empat keistimewaan syakl awwal",
+          "answer": "Satu-satunya syakl yang natijah-nya yaqiniyah tidak butuh dalil; satu-satunya yang menghasilkan al-mathalib al-arba'ah (KM, KS, JM, JS); satu-satunya yang menghasilkan al-ijab al-kulli; dan shihhah syakl lain dengan radd-nya ke syakl awwal.",
+          "explanation": "Karena itu syakl awwal aqwa al-asykal. (hal. 40-41)"
+        },
+        {
+          "type": "isian",
+          "question": "Lengkapi syair as-Sullam: وشرطه الإيجاب في صغراه وأن ترى كلية...",
+          "answer": "كبراه (kubrahu)",
+          "explanation": "Ijab ash-shughra dan kulliyat al-kubra. (hal. 41)"
+        },
+        {
+          "type": "pg",
+          "question": "[Tambahan] Syarat intaj syakl tsani adalah...",
+          "options": [
+            "Ijab ash-shughra dan kulliyat al-kubra",
+            "Ikhtilaf al-muqaddimatain bil-ijab wa as-salb dan kulliyat al-kubra",
+            "Kedua muqaddimah mujabah",
+            "Juz'iyat al-kubra"
+          ],
+          "answer": "1",
+          "explanation": "Tambahan, bukan muqarrar inti: kitab mencatat syakl tsani laysa muqarraran 'indana. Syair: wa ats-tsan an yakhtalifa fil-kaif ma'a kulliyat al-kubra lahu syarth waqa'. (hal. 43)"
+        },
+        {
+          "type": "pg",
+          "question": "[Tambahan] Syakl tsani hanya menghasilkan...",
+          "options": [
+            "Ijab kulli",
+            "Salb, kulliyah salibah atau juz'iyah salibah, karena natijah mengikuti al-akhas",
+            "Empat mathalib",
+            "JM saja"
+          ],
+          "answer": "1",
+          "explanation": "Tambahan, bukan muqarrar inti. Dhurub muntijah-nya empat dan semuanya salibah. (hal. 43 dan 45)"
+        },
+        {
+          "type": "flashcard",
+          "question": "[Tambahan] Dalil shihhah intaj syakl tsani",
+          "answer": "Dengan radd ke syakl awwal lewat tiga dalil: dalil al-khulf (berlaku di empat dhurub), 'aks al-kubra (hanya dhurub pertama dan ketiga karena kubra-nya KS yang ber-'aks ke KS), dan 'aks ash-shughra/'aks at-tartib yang dicatat ghair al-muqarrar.",
+          "explanation": "Tambahan, bukan muqarrar inti: syakl tsani laysa muqarraran 'indana. (hal. 43 dan 45-47)"
+        },
+        {
+          "type": "isian",
+          "question": "[Tambahan] Syakl tsani: hadd awsath mahmul di...",
+          "answer": "المقدمتين (al-muqaddimatain)",
+          "explanation": "Mahmul fish-shughra wa al-kubra ma'an. Tambahan, bukan muqarrar inti. (hal. 43)"
+        }
+      ]
+    }
+  ]
+}

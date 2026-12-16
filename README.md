@@ -9,8 +9,11 @@ streak, speed run, latihan soal lemah, review per level, pencarian kartu,
 dan pengelolaan kitab/dars/kartu dari dalam aplikasi (mode admin, PIN
 bawaan `123456`, ganti lewat Pengaturan).
 
-Database awal: **Kitab al-Khithabah, bab al-madkhal** — 3 dars, 42 kartu
-(lihat `data/seed-al-khithabah-madkhal.json`). Kitab lain menyusul.
+Database: **Kitab al-Khithabah, bab al-madkhal** — 3 dars, 42 kartu
+(lihat `data/seed-al-khithabah-madkhal.json`), dan **Al-Mantiq,
+qism at-tashdiqat** (seluruh muqarrar 47 halaman: al-muqaddimah,
+al-qadhaya, at-tanaqudh, al-'aks al-mustawi, al-qiyas) — 8 dars, 96 kartu
+(lihat `data/seed-al-mantiq-tashdiqat.json`).
 
 ## Cara menjalankan
 
