@@ -2679,8 +2679,40 @@ var LocalBackend = (function () {
     return true;
   }
 
-  function askAiChat() {
-    return 'AI Syarah tidak aktif di versi GitHub Pages ini. Penjelasan tiap kartu tetap tersedia di kolom syarah kartu; untuk chat AI, gunakan versi Apps Script dengan API key Gemini Anda sendiri.';
+  async function askAiChat(history, cardContext) {
+    var db = loadDb();
+    var apiKey = (db.settings && db.settings.geminiApiKey) || '';
+    if (!apiKey) {
+      throw new Error('API Key Gemini belum disetel. Buka menu Pengaturan (ikon gir) lalu masukkan API Key Gemini Anda. Key hanya tersimpan di perangkat ini.');
+    }
+    cardContext = cardContext || {};
+    var systemPrompt = 'Kamu adalah asisten ustadz / guru ilmu turats Islam dan fiqih yang alim, santun, ringkas, dan mendidik.\n' +
+      'Konteks Pertanyaan Kuis Saat Ini:\n' +
+      '- Materi / Kitab: ' + (cardContext.darsLabel || '-') + '\n' +
+      '- Pertanyaan: ' + (cardContext.question || '-') + '\n' +
+      '- Kunci Jawaban Benar: ' + (cardContext.correctAnswer || '-') + '\n\n' +
+      'Aturan Menjawab:\n' +
+      '1. Berikan penjelasan ringkas dan padat mengapa jawaban tersebut benar.\n' +
+      '2. Sertakan ibarat kitab / kaidah syar\'i ringkas jika relevan.\n' +
+      '3. Jawab pertanyaan santri dengan bahasa Indonesia yang santun dan mudah dipahami.';
+    var contents = [];
+    if (history && history.length) {
+      for (var i = 0; i < history.length; i++) {
+        contents.push({ role: history[i].role === 'user' ? 'user' : 'model', parts: [{ text: history[i].text }] });
+      }
+    }
+    var resp = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
+      body: JSON.stringify({ system_instruction: { parts: [{ text: systemPrompt }] }, contents: contents })
+    });
+    var text = await resp.text();
+    if (!resp.ok) throw new Error('Gagal menghubungi Gemini AI (' + resp.status + '). Periksa API key di Pengaturan.');
+    var json = JSON.parse(text);
+    if (json.candidates && json.candidates[0] && json.candidates[0].content && json.candidates[0].content.parts[0]) {
+      return json.candidates[0].content.parts[0].text;
+    }
+    throw new Error('Format balasan Gemini tidak dikenali.');
   }
 
   function saveCardExplanation(darsId, cardId, explanation) {
@@ -2797,7 +2829,12 @@ function runServer(fnName, args, onSuccess, onError) {
       var action = LocalBackend.actions[fnName];
       if (!action) throw new Error('Aksi tidak dikenal: ' + fnName);
       var result = action(args);
-      if (onSuccess) onSuccess(result);
+      if (result && typeof result.then === 'function') {
+        result.then(function (r) { if (onSuccess) onSuccess(r); }, function (err) {
+          if (onError) onError(err);
+          else if (typeof app !== 'undefined' && app.showToast) app.showToast(err && err.message ? err.message : String(err), 'error');
+        });
+      } else if (onSuccess) onSuccess(result);
     } catch (err) {
       if (onError) onError(err);
       else if (typeof app !== 'undefined' && app.showToast) {
