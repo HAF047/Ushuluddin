@@ -13162,41 +13162,38 @@ const app = {
       else { audio.pause(); btn.innerHTML = '<i class="fas fa-play mr-1"></i> LANJUTKAN'; }
       return;
     }
-    const total = 12;
-    let bab = 0;
-    const muat = (n) => {
-      bab = n;
-      btn.disabled = true;
-      btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1"></i> MEMUAT BAB ' + n + '...';
-      const path = 'audio/mantiq-tashdiqot/bab-' + String(n).padStart(2, '0') + '.mp3.b64';
-      fetch(path).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }).then(b64 => {
-        const bin = atob(b64.replace(/\s/g, ''));
-        const bytes = new Uint8Array(bin.length);
-        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-        if (audio.src) URL.revokeObjectURL(audio.src);
-        audio.src = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
-        audio.classList.remove('hidden');
-        status.classList.remove('hidden');
-        status.textContent = 'Memutar bab ' + n + ' dari ' + total;
-        btn.disabled = false;
-        btn.innerHTML = '<i class="fas fa-pause mr-1"></i> JEDA';
-        audio.play();
-      }).catch(err => {
-        btn.disabled = false;
-        btn.innerHTML = '<i class="fas fa-triangle-exclamation mr-1"></i> GAGAL MEMUAT BAB ' + n + ', COBA LAGI';
-      });
+    const total = 10;
+    btn.disabled = true;
+    status.classList.remove('hidden');
+    const ambil = (n, acc) => {
+      if (n >= total) return Promise.resolve(acc);
+      status.textContent = 'Memuat audio utuh... ' + Math.round(n / total * 100) + '%';
+      return fetch('audio/mantiq-tashdiqot/full-' + String(n).padStart(2, '0') + '.b64')
+        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+        .then(t => ambil(n + 1, acc + t));
     };
+    ambil(0, '').then(b64 => {
+      const bin = atob(b64.replace(/\s/g, ''));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      audio.src = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+      audio.classList.remove('hidden');
+      status.textContent = 'Memutar audio utuh, 12 bab tanpa putus.';
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fas fa-pause mr-1"></i> JEDA';
+      audio.play();
+    }).catch(err => {
+      btn.disabled = false;
+      status.textContent = 'Gagal memuat audio, periksa koneksi lalu coba lagi.';
+      btn.innerHTML = '<i class="fas fa-play mr-1"></i> DENGARKAN SEMUA';
+    });
     audio.onended = () => {
-      if (bab < total) muat(bab + 1);
-      else {
-        status.textContent = 'Selesai, semua bab sudah diputar.';
-        btn.innerHTML = '<i class="fas fa-play mr-1"></i> DENGARKAN SEMUA';
-        audio.removeAttribute('src');
-      }
+      status.textContent = 'Selesai.';
+      btn.innerHTML = '<i class="fas fa-play mr-1"></i> DENGARKAN SEMUA';
+      audio.removeAttribute('src');
     };
     audio.onpause = () => { if (!audio.ended && audio.src) btn.innerHTML = '<i class="fas fa-play mr-1"></i> LANJUTKAN'; };
     audio.onplay = () => { btn.innerHTML = '<i class="fas fa-pause mr-1"></i> JEDA'; };
-    muat(1);
   },
   playCardAudio(btn, path){
     const audio = btn.parentElement.querySelector('audio');
