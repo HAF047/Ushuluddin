@@ -13156,7 +13156,7 @@ const app = {
     runServer('getDarsCards', [darsId], (cards) => {
       const arabic = /[\u0600-\u06FF]/;
       box.innerHTML = (cards || []).map(c => {
-        const dir = arabic.test(c.question + c.answer) ? 'rtl' : 'ltr';
+        const dir = ((d.kitab || '').indexOf('🎧') === 0) ? 'ltr' : (arabic.test(c.question + c.answer) ? 'rtl' : 'ltr');
         const paras = String(c.answer || '').split(/\n\s*\n/).map(p =>
           '<p>' + this.esc(p).replace(/\n/g, '<br>') + '</p>').join('');
         const player = c.audio ? '<div class="neo-box p-3 my-3"><button class="neo-button w-full py-2.5 text-xs bg-neo-green" onclick="app.playCardAudio(this, \'' + this.esc(c.audio) + '\')"><i class="fas fa-play mr-1"></i> PUTAR AUDIO BAB INI</button><audio controls preload="none" class="w-full mt-2 hidden"></audio></div>' : '';
