@@ -12763,6 +12763,18 @@ const app = {
 
     kitabGrid.innerHTML = kitabNames.map((kName, idx) => {
       const g = groups[kName];
+      if (kName.indexOf('🎧') === 0) {
+        return '<div class="neo-box p-4 flex flex-col gap-3 cursor-pointer hover:bg-black/5 transition-colors list-item-enter overflow-hidden" style="animation-delay:' + Math.min(idx * 40, 240) + 'ms" onclick="app.selectKitab(\'' + this.esc(kName) + '\')">' +
+          '<div class="flex items-start justify-between gap-2"><div class="min-w-0 flex-1">' +
+            '<span class="type-badge bg-neo-green">AUDIO · TANPA SOAL</span>' +
+            '<h3 class="font-black text-lg mt-1.5 leading-snug">' + this.esc(kName) + '</h3>' +
+            '<p class="text-xs font-semibold opacity-60 mt-0.5">' + g.totalDars + ' Bab · ketuk kartu untuk pilih bab</p>' +
+          '</div><div class="w-9 h-9 rounded-full border-2 border-black bg-white flex items-center justify-center shrink-0"><i class="fas fa-headphones text-xs"></i></div></div>' +
+          '<button class="neo-button flex-1 py-2 text-[11px] bg-neo-green" onclick="event.stopPropagation(); app.playAllAudio(this)"><i class="fas fa-play mr-1"></i> DENGARKAN SEMUA</button>' +
+          '<audio controls preload="none" class="w-full hidden" onclick="event.stopPropagation()"></audio>' +
+          '<p class="text-[11px] font-bold opacity-60 hidden audio-all-status"></p>' +
+        '</div>';
+      }
       if (kName.indexOf('📖') === 0) {
         return '<div class="neo-box p-4 flex flex-col gap-3 cursor-pointer hover:bg-black/5 transition-colors list-item-enter overflow-hidden" style="animation-delay:' + Math.min(idx * 40, 240) + 'ms" onclick="app.selectKitab(\'' + this.esc(kName) + '\')">' +
           '<div class="flex items-start justify-between gap-2"><div class="min-w-0 flex-1">' +
@@ -13140,6 +13152,51 @@ const app = {
     }, (err) => {
       box.innerHTML = '<p class="text-sm font-bold text-red-600">Gagal memuat: ' + this.esc(err && err.message ? err.message : String(err)) + '</p>';
     });
+  },
+  playAllAudio(btn){
+    const box = btn.parentElement;
+    const audio = box.querySelector('audio');
+    const status = box.querySelector('.audio-all-status');
+    if (audio.src && !audio.ended) {
+      if (audio.paused) { audio.play(); btn.innerHTML = '<i class="fas fa-pause mr-1"></i> JEDA'; }
+      else { audio.pause(); btn.innerHTML = '<i class="fas fa-play mr-1"></i> LANJUTKAN'; }
+      return;
+    }
+    const total = 12;
+    let bab = 0;
+    const muat = (n) => {
+      bab = n;
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1"></i> MEMUAT BAB ' + n + '...';
+      const path = 'audio/mantiq-tashdiqot/bab-' + String(n).padStart(2, '0') + '.mp3.b64';
+      fetch(path).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }).then(b64 => {
+        const bin = atob(b64.replace(/\s/g, ''));
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        if (audio.src) URL.revokeObjectURL(audio.src);
+        audio.src = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+        audio.classList.remove('hidden');
+        status.classList.remove('hidden');
+        status.textContent = 'Memutar bab ' + n + ' dari ' + total;
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fas fa-pause mr-1"></i> JEDA';
+        audio.play();
+      }).catch(err => {
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fas fa-triangle-exclamation mr-1"></i> GAGAL MEMUAT BAB ' + n + ', COBA LAGI';
+      });
+    };
+    audio.onended = () => {
+      if (bab < total) muat(bab + 1);
+      else {
+        status.textContent = 'Selesai, semua bab sudah diputar.';
+        btn.innerHTML = '<i class="fas fa-play mr-1"></i> DENGARKAN SEMUA';
+        audio.removeAttribute('src');
+      }
+    };
+    audio.onpause = () => { if (!audio.ended && audio.src) btn.innerHTML = '<i class="fas fa-play mr-1"></i> LANJUTKAN'; };
+    audio.onplay = () => { btn.innerHTML = '<i class="fas fa-pause mr-1"></i> JEDA'; };
+    muat(1);
   },
   playCardAudio(btn, path){
     const audio = btn.parentElement.querySelector('audio');
